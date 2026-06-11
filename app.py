@@ -20,7 +20,7 @@ def carica_tutti_i_file():
             nome_categoria = file.replace("tmp556F.xlsx - ", "").replace(".csv", "")
             
             # Legge il file
-            df = pd.read_csv(file, on_bad_lines='skip')
+            df = pd.read_csv(file, encoding='latin-1', sep=',', on_bad_lines='skip')
             
             # Controlla se il file contiene la colonna 'Denominazione' (ignora file vuoti)
             if 'Denominazione' in df.columns:
