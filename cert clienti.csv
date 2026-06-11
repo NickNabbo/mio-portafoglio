@@ -1,0 +1,1189 @@
+<?xml version="1.0"?>
+<?mso-application progid="Excel.Sheet"?>
+<Workbook xmlns="urn:schemas-microsoft-com:office:spreadsheet" xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:x="urn:schemas-microsoft-com:office:excel" xmlns:ss="urn:schemas-microsoft-com:office:spreadsheet" xmlns:html="http://www.w3.org/TR/REC-html40">
+  <DocumentProperties xmlns="urn:schemas-microsoft-com:office:office">
+    <Created>2026-06-11T14:51:34Z</Created>
+  </DocumentProperties>
+  <Styles>
+    <Style ss:ID="Header" ss:Name="Header">
+      <Alignment ss:Vertical="Bottom" ss:Horizontal="Center" />
+      <Font ss:Family="Swiss" ss:Bold="1" />
+    </Style>
+    <Style ss:ID="ShortDateStyle" ss:Name="ShortDateStyle">
+      <NumberFormat ss:Format="Short Date" />
+    </Style>
+    <Style ss:ID="LongDateStyle" ss:Name="LongDateStyle">
+      <NumberFormat ss:Format="Long Date" />
+    </Style>
+    <Style ss:ID="StandardTime" ss:Name="StandardTime">
+      <NumberFormat ss:Format="hh:mm:ss" />
+    </Style>
+    <Style ss:ID="Date_HH:mm:ss" ss:Name="Date_HH:mm:ss">
+      <NumberFormat ss:Format="HH:mm:ss" />
+    </Style>
+  </Styles>
+  <Worksheet ss:Name="Sheet1">
+    <Table ss:ExpandedColumnCount="78" ss:ExpandedRowCount="19">
+      <Row>
+        <Cell ss:StyleID="Header">
+          <Data ss:Type="String">Denominazione</Data>
+        </Cell>
+        <Cell ss:StyleID="Header">
+          <Data ss:Type="String">Ultimo</Data>
+        </Cell>
+        <Cell ss:StyleID="Header">
+          <Data ss:Type="String">Var.%</Data>
+        </Cell>
+        <Cell ss:StyleID="Header">
+          <Data ss:Type="String">Q.Den.</Data>
+        </Cell>
+        <Cell ss:StyleID="Header">
+          <Data ss:Type="String">Denaro</Data>
+        </Cell>
+        <Cell ss:StyleID="Header">
+          <Data ss:Type="String">Lettera</Data>
+        </Cell>
+        <Cell ss:StyleID="Header">
+          <Data ss:Type="String">Q.Let.</Data>
+        </Cell>
+        <Cell ss:StyleID="Header">
+          <Data ss:Type="String">Min</Data>
+        </Cell>
+        <Cell ss:StyleID="Header">
+          <Data ss:Type="String">Max</Data>
+        </Cell>
+        <Cell ss:StyleID="Header">
+          <Data ss:Type="String">Descr.sottostante</Data>
+        </Cell>
+        <Cell ss:StyleID="Header">
+          <Data ss:Type="String">Isin</Data>
+        </Cell>
+        <Cell ss:StyleID="Header">
+          <Data ss:Type="String">Ora</Data>
+        </Cell>
+        <Cell ss:StyleID="Header">
+          <Data ss:Type="String">Divisa</Data>
+        </Cell>
+        <Cell ss:StyleID="Header">
+          <Data ss:Type="String">Controval.</Data>
+        </Cell>
+        <Cell ss:StyleID="Header">
+          <Data ss:Type="String">Simbolo mercato</Data>
+        </Cell>
+        <Cell ss:StyleID="Header">
+          <Data ss:Type="String">Mercato</Data>
+        </Cell>
+        <Cell ss:StyleID="Header">
+          <Data ss:Type="String">Rendimento Eff. Lordo Denaro</Data>
+        </Cell>
+        <Cell ss:StyleID="Header">
+          <Data ss:Type="String">Rendimento Eff. Lordo Ultimo</Data>
+        </Cell>
+        <Cell ss:StyleID="Header">
+          <Data ss:Type="String">Isin sottostante</Data>
+        </Cell>
+      </Row>
+      <Row>
+        <Cell ss:Index="1" ss:Formula="=DDESXT|PR!'MCW;I06994;DESCRIPTION'">
+          <Data ss:Type="String">Is Ep Solactive Dig Ente 279.725  230228</Data>
+        </Cell>
+        <Cell ss:Index="2" ss:Formula="=DDESXT|PR!'MCW;I06994;LAST'">
+          <Data ss:Type="Number">0</Data>
+        </Cell>
+        <Cell ss:Index="3" ss:Formula="=DDESXT|PR!'MCW;I06994;VARIATION'">
+          <Data ss:Type="Number">0</Data>
+        </Cell>
+        <Cell ss:Index="4" ss:Formula="=DDESXT|PR!'MCW;I06994;BID_QTY_1'">
+          <Data ss:Type="Number">300</Data>
+        </Cell>
+        <Cell ss:Index="5" ss:Formula="=DDESXT|PR!'MCW;I06994;BID_PRICE_1'">
+          <Data ss:Type="Number">930.43</Data>
+        </Cell>
+        <Cell ss:Index="6" ss:Formula="=DDESXT|PR!'MCW;I06994;ASK_PRICE_1'">
+          <Data ss:Type="Number">940.43</Data>
+        </Cell>
+        <Cell ss:Index="7" ss:Formula="=DDESXT|PR!'MCW;I06994;ASK_QTY_1'">
+          <Data ss:Type="Number">300</Data>
+        </Cell>
+        <Cell ss:Index="8" ss:Formula="=DDESXT|PR!'MCW;I06994;MIN_PRICE'">
+          <Data ss:Type="Number">934.99</Data>
+        </Cell>
+        <Cell ss:Index="9" ss:Formula="=DDESXT|PR!'MCW;I06994;MAX_PRICE'">
+          <Data ss:Type="Number">935.97</Data>
+        </Cell>
+        <Cell ss:Index="10" ss:Formula="=DDESXT|PR!'MCW;I06994;UNDERLYING_DESCRIPTION'">
+          <Data ss:Type="String">Solactive Dig Enterta 14%Risk Control 5% Decr Net</Data>
+        </Cell>
+        <Cell ss:Index="11" ss:Formula="=DDESXT|PR!'MCW;I06994;ISIN_CODE'">
+          <Data ss:Type="String">XS2282091474</Data>
+        </Cell>
+        <Cell ss:Index="12" ss:Formula="=DDESXT|PR!'MCW;I06994;TIME_LAST'">
+          <Data ss:Type="String">
+          </Data>
+        </Cell>
+        <Cell ss:Index="13" ss:Formula="=DDESXT|PR!'MCW;I06994;CURRENCY'">
+          <Data ss:Type="String">EUR</Data>
+        </Cell>
+        <Cell ss:Index="14" ss:Formula="=DDESXT|PR!'MCW;I06994;COUNTERVALUE'">
+          <Data ss:Type="Number">0</Data>
+        </Cell>
+        <Cell ss:Index="15" ss:Formula="=DDESXT|PR!'MCW;I06994;MARKET_SYMBOL'">
+          <Data ss:Type="String">41\12440\1243488462</Data>
+        </Cell>
+        <Cell ss:Index="16" ss:Formula="=DDESXT|PR!'MCW;I06994;MARKET_DESCRIPTION'">
+          <Data ss:Type="String">SEDEX</Data>
+        </Cell>
+        <Cell ss:Index="17" ss:Formula="=DDESXT|PR!'MCW;I06994;GROSS_INTERNAL_RATE_BID'">
+          <Data ss:Type="Number">0</Data>
+        </Cell>
+        <Cell ss:Index="18" ss:Formula="=DDESXT|PR!'MCW;I06994;GROSS_INTERNAL_RATE_LAST'">
+          <Data ss:Type="Number">0</Data>
+        </Cell>
+        <Cell ss:Index="19" ss:Formula="=DDESXT|PR!'MCW;I06994;UNDERLYING_ISIN'">
+          <Data ss:Type="String">DE000SL0BNN8</Data>
+        </Cell>
+      </Row>
+      <Row>
+        <Cell ss:Index="1" ss:Formula="=DDESXT|PR!'MCW;P21AV5;DESCRIPTION'">
+          <Data ss:Type="String">Bpa Cc Bami/dia/stlam/ucg 35 210428</Data>
+        </Cell>
+        <Cell ss:Index="2" ss:Formula="=DDESXT|PR!'MCW;P21AV5;LAST'">
+          <Data ss:Type="Number">36.16</Data>
+        </Cell>
+        <Cell ss:Index="3" ss:Formula="=DDESXT|PR!'MCW;P21AV5;VARIATION'">
+          <Data ss:Type="Number">-0.82</Data>
+        </Cell>
+        <Cell ss:Index="4" ss:Formula="=DDESXT|PR!'MCW;P21AV5;BID_QTY_1'">
+          <Data ss:Type="Number">2,000</Data>
+        </Cell>
+        <Cell ss:Index="5" ss:Formula="=DDESXT|PR!'MCW;P21AV5;BID_PRICE_1'">
+          <Data ss:Type="Number">35.09</Data>
+        </Cell>
+        <Cell ss:Index="6" ss:Formula="=DDESXT|PR!'MCW;P21AV5;ASK_PRICE_1'">
+          <Data ss:Type="Number">36.09</Data>
+        </Cell>
+        <Cell ss:Index="7" ss:Formula="=DDESXT|PR!'MCW;P21AV5;ASK_QTY_1'">
+          <Data ss:Type="Number">2,000</Data>
+        </Cell>
+        <Cell ss:Index="8" ss:Formula="=DDESXT|PR!'MCW;P21AV5;MIN_PRICE'">
+          <Data ss:Type="Number">35.23</Data>
+        </Cell>
+        <Cell ss:Index="9" ss:Formula="=DDESXT|PR!'MCW;P21AV5;MAX_PRICE'">
+          <Data ss:Type="Number">36.16</Data>
+        </Cell>
+        <Cell ss:Index="10" ss:Formula="=DDESXT|PR!'MCW;P21AV5;UNDERLYING_DESCRIPTION'">
+          <Data ss:Type="String">Banco Bpm/Diasorin/Stellantis/Unicredit</Data>
+        </Cell>
+        <Cell ss:Index="11" ss:Formula="=DDESXT|PR!'MCW;P21AV5;ISIN_CODE'">
+          <Data ss:Type="String">NLBNPIT21AV5</Data>
+        </Cell>
+        <Cell ss:Index="12" ss:Formula="=DDESXT|PR!'MCW;P21AV5;TIME_LAST'" ss:StyleID="Date_HH:mm:ss">
+          <Data ss:Type="DateTime">1899-12-31T10:54:37.850</Data>
+        </Cell>
+        <Cell ss:Index="13" ss:Formula="=DDESXT|PR!'MCW;P21AV5;CURRENCY'">
+          <Data ss:Type="String">EUR</Data>
+        </Cell>
+        <Cell ss:Index="14" ss:Formula="=DDESXT|PR!'MCW;P21AV5;COUNTERVALUE'">
+          <Data ss:Type="Number">21,447.00</Data>
+        </Cell>
+        <Cell ss:Index="15" ss:Formula="=DDESXT|PR!'MCW;P21AV5;MARKET_SYMBOL'">
+          <Data ss:Type="String">41\12441\1243819466</Data>
+        </Cell>
+        <Cell ss:Index="16" ss:Formula="=DDESXT|PR!'MCW;P21AV5;MARKET_DESCRIPTION'">
+          <Data ss:Type="String">SEDEX</Data>
+        </Cell>
+        <Cell ss:Index="17" ss:Formula="=DDESXT|PR!'MCW;P21AV5;GROSS_INTERNAL_RATE_BID'">
+          <Data ss:Type="Number">0</Data>
+        </Cell>
+        <Cell ss:Index="18" ss:Formula="=DDESXT|PR!'MCW;P21AV5;GROSS_INTERNAL_RATE_LAST'">
+          <Data ss:Type="Number">0</Data>
+        </Cell>
+        <Cell ss:Index="19" ss:Formula="=DDESXT|PR!'MCW;P21AV5;UNDERLYING_ISIN'">
+          <Data ss:Type="String">
+          </Data>
+        </Cell>
+      </Row>
+      <Row>
+        <Cell ss:Index="1" ss:Formula="=DDESXT|PR!'EUROTLX;XS2761994479;DESCRIPTION'">
+          <Data ss:Type="String">Bar Exp Stm/stla/dias/bpm 50 310527</Data>
+        </Cell>
+        <Cell ss:Index="2" ss:Formula="=DDESXT|PR!'EUROTLX;XS2761994479;LAST'">
+          <Data ss:Type="Number">0</Data>
+        </Cell>
+        <Cell ss:Index="3" ss:Formula="=DDESXT|PR!'EUROTLX;XS2761994479;VARIATION'">
+          <Data ss:Type="Number">0</Data>
+        </Cell>
+        <Cell ss:Index="4" ss:Formula="=DDESXT|PR!'EUROTLX;XS2761994479;BID_QTY_1'">
+          <Data ss:Type="Number">1,000</Data>
+        </Cell>
+        <Cell ss:Index="5" ss:Formula="=DDESXT|PR!'EUROTLX;XS2761994479;BID_PRICE_1'">
+          <Data ss:Type="Number">30.86</Data>
+        </Cell>
+        <Cell ss:Index="6" ss:Formula="=DDESXT|PR!'EUROTLX;XS2761994479;ASK_PRICE_1'">
+          <Data ss:Type="Number">0.00</Data>
+        </Cell>
+        <Cell ss:Index="7" ss:Formula="=DDESXT|PR!'EUROTLX;XS2761994479;ASK_QTY_1'">
+          <Data ss:Type="Number">0</Data>
+        </Cell>
+        <Cell ss:Index="8" ss:Formula="=DDESXT|PR!'EUROTLX;XS2761994479;MIN_PRICE'">
+          <Data ss:Type="Number">30.53</Data>
+        </Cell>
+        <Cell ss:Index="9" ss:Formula="=DDESXT|PR!'EUROTLX;XS2761994479;MAX_PRICE'">
+          <Data ss:Type="Number">31.04</Data>
+        </Cell>
+        <Cell ss:Index="10" ss:Formula="=DDESXT|PR!'EUROTLX;XS2761994479;UNDERLYING_DESCRIPTION'">
+          <Data ss:Type="String">
+          </Data>
+        </Cell>
+        <Cell ss:Index="11" ss:Formula="=DDESXT|PR!'EUROTLX;XS2761994479;ISIN_CODE'">
+          <Data ss:Type="String">XS2761994479</Data>
+        </Cell>
+        <Cell ss:Index="12" ss:Formula="=DDESXT|PR!'EUROTLX;XS2761994479;TIME_LAST'">
+          <Data ss:Type="String">
+          </Data>
+        </Cell>
+        <Cell ss:Index="13" ss:Formula="=DDESXT|PR!'EUROTLX;XS2761994479;CURRENCY'">
+          <Data ss:Type="String">EUR</Data>
+        </Cell>
+        <Cell ss:Index="14" ss:Formula="=DDESXT|PR!'EUROTLX;XS2761994479;COUNTERVALUE'">
+          <Data ss:Type="Number">0</Data>
+        </Cell>
+        <Cell ss:Index="15" ss:Formula="=DDESXT|PR!'EUROTLX;XS2761994479;MARKET_SYMBOL'">
+          <Data ss:Type="String">43\12440\1243874626</Data>
+        </Cell>
+        <Cell ss:Index="16" ss:Formula="=DDESXT|PR!'EUROTLX;XS2761994479;MARKET_DESCRIPTION'">
+          <Data ss:Type="String">EUROTLX</Data>
+        </Cell>
+        <Cell ss:Index="17" ss:Formula="=DDESXT|PR!'EUROTLX;XS2761994479;GROSS_INTERNAL_RATE_BID'">
+          <Data ss:Type="Number">0</Data>
+        </Cell>
+        <Cell ss:Index="18" ss:Formula="=DDESXT|PR!'EUROTLX;XS2761994479;GROSS_INTERNAL_RATE_LAST'">
+          <Data ss:Type="Number">0</Data>
+        </Cell>
+        <Cell ss:Index="19" ss:Formula="=DDESXT|PR!'EUROTLX;XS2761994479;UNDERLYING_ISIN'">
+          <Data ss:Type="String">
+          </Data>
+        </Cell>
+      </Row>
+      <Row>
+        <Cell ss:Index="1" ss:Formula="=DDESXT|PR!'EUROTLX;IT0006764150;DESCRIPTION'">
+          <Data ss:Type="String">Mrx Exp Stm/sg/ucg/stla 50 230627</Data>
+        </Cell>
+        <Cell ss:Index="2" ss:Formula="=DDESXT|PR!'EUROTLX;IT0006764150;LAST'">
+          <Data ss:Type="Number">0</Data>
+        </Cell>
+        <Cell ss:Index="3" ss:Formula="=DDESXT|PR!'EUROTLX;IT0006764150;VARIATION'">
+          <Data ss:Type="Number">0</Data>
+        </Cell>
+        <Cell ss:Index="4" ss:Formula="=DDESXT|PR!'EUROTLX;IT0006764150;BID_QTY_1'">
+          <Data ss:Type="Number">100</Data>
+        </Cell>
+        <Cell ss:Index="5" ss:Formula="=DDESXT|PR!'EUROTLX;IT0006764150;BID_PRICE_1'">
+          <Data ss:Type="Number">364.83</Data>
+        </Cell>
+        <Cell ss:Index="6" ss:Formula="=DDESXT|PR!'EUROTLX;IT0006764150;ASK_PRICE_1'">
+          <Data ss:Type="Number">0.00</Data>
+        </Cell>
+        <Cell ss:Index="7" ss:Formula="=DDESXT|PR!'EUROTLX;IT0006764150;ASK_QTY_1'">
+          <Data ss:Type="Number">0</Data>
+        </Cell>
+        <Cell ss:Index="8" ss:Formula="=DDESXT|PR!'EUROTLX;IT0006764150;MIN_PRICE'">
+          <Data ss:Type="Number">358.58</Data>
+        </Cell>
+        <Cell ss:Index="9" ss:Formula="=DDESXT|PR!'EUROTLX;IT0006764150;MAX_PRICE'">
+          <Data ss:Type="Number">366.11</Data>
+        </Cell>
+        <Cell ss:Index="10" ss:Formula="=DDESXT|PR!'EUROTLX;IT0006764150;UNDERLYING_DESCRIPTION'">
+          <Data ss:Type="String">
+          </Data>
+        </Cell>
+        <Cell ss:Index="11" ss:Formula="=DDESXT|PR!'EUROTLX;IT0006764150;ISIN_CODE'">
+          <Data ss:Type="String">IT0006764150</Data>
+        </Cell>
+        <Cell ss:Index="12" ss:Formula="=DDESXT|PR!'EUROTLX;IT0006764150;TIME_LAST'">
+          <Data ss:Type="String">
+          </Data>
+        </Cell>
+        <Cell ss:Index="13" ss:Formula="=DDESXT|PR!'EUROTLX;IT0006764150;CURRENCY'">
+          <Data ss:Type="String">EUR</Data>
+        </Cell>
+        <Cell ss:Index="14" ss:Formula="=DDESXT|PR!'EUROTLX;IT0006764150;COUNTERVALUE'">
+          <Data ss:Type="Number">0</Data>
+        </Cell>
+        <Cell ss:Index="15" ss:Formula="=DDESXT|PR!'EUROTLX;IT0006764150;MARKET_SYMBOL'">
+          <Data ss:Type="String">43\12441\1243890567</Data>
+        </Cell>
+        <Cell ss:Index="16" ss:Formula="=DDESXT|PR!'EUROTLX;IT0006764150;MARKET_DESCRIPTION'">
+          <Data ss:Type="String">EUROTLX</Data>
+        </Cell>
+        <Cell ss:Index="17" ss:Formula="=DDESXT|PR!'EUROTLX;IT0006764150;GROSS_INTERNAL_RATE_BID'">
+          <Data ss:Type="Number">0</Data>
+        </Cell>
+        <Cell ss:Index="18" ss:Formula="=DDESXT|PR!'EUROTLX;IT0006764150;GROSS_INTERNAL_RATE_LAST'">
+          <Data ss:Type="Number">0</Data>
+        </Cell>
+        <Cell ss:Index="19" ss:Formula="=DDESXT|PR!'EUROTLX;IT0006764150;UNDERLYING_ISIN'">
+          <Data ss:Type="String">
+          </Data>
+        </Cell>
+      </Row>
+      <Row>
+        <Cell ss:Index="1" ss:Formula="=DDESXT|PR!'MCW;P25H57;DESCRIPTION'">
+          <Data ss:Type="String">Bpa Cc G/bmps/bami/stlam 55 050826</Data>
+        </Cell>
+        <Cell ss:Index="2" ss:Formula="=DDESXT|PR!'MCW;P25H57;LAST'">
+          <Data ss:Type="Number">0</Data>
+        </Cell>
+        <Cell ss:Index="3" ss:Formula="=DDESXT|PR!'MCW;P25H57;VARIATION'">
+          <Data ss:Type="Number">0</Data>
+        </Cell>
+        <Cell ss:Index="4" ss:Formula="=DDESXT|PR!'MCW;P25H57;BID_QTY_1'">
+          <Data ss:Type="Number">100</Data>
+        </Cell>
+        <Cell ss:Index="5" ss:Formula="=DDESXT|PR!'MCW;P25H57;BID_PRICE_1'">
+          <Data ss:Type="Number">35.31</Data>
+        </Cell>
+        <Cell ss:Index="6" ss:Formula="=DDESXT|PR!'MCW;P25H57;ASK_PRICE_1'">
+          <Data ss:Type="Number">40.00</Data>
+        </Cell>
+        <Cell ss:Index="7" ss:Formula="=DDESXT|PR!'MCW;P25H57;ASK_QTY_1'">
+          <Data ss:Type="Number">43</Data>
+        </Cell>
+        <Cell ss:Index="8" ss:Formula="=DDESXT|PR!'MCW;P25H57;MIN_PRICE'">
+          <Data ss:Type="Number">34.49</Data>
+        </Cell>
+        <Cell ss:Index="9" ss:Formula="=DDESXT|PR!'MCW;P25H57;MAX_PRICE'">
+          <Data ss:Type="Number">35.05</Data>
+        </Cell>
+        <Cell ss:Index="10" ss:Formula="=DDESXT|PR!'MCW;P25H57;UNDERLYING_DESCRIPTION'">
+          <Data ss:Type="String">Generali/Bmps/Banco Bpm/Stellantis</Data>
+        </Cell>
+        <Cell ss:Index="11" ss:Formula="=DDESXT|PR!'MCW;P25H57;ISIN_CODE'">
+          <Data ss:Type="String">NLBNPIT25H57</Data>
+        </Cell>
+        <Cell ss:Index="12" ss:Formula="=DDESXT|PR!'MCW;P25H57;TIME_LAST'">
+          <Data ss:Type="String">
+          </Data>
+        </Cell>
+        <Cell ss:Index="13" ss:Formula="=DDESXT|PR!'MCW;P25H57;CURRENCY'">
+          <Data ss:Type="String">EUR</Data>
+        </Cell>
+        <Cell ss:Index="14" ss:Formula="=DDESXT|PR!'MCW;P25H57;COUNTERVALUE'">
+          <Data ss:Type="Number">0</Data>
+        </Cell>
+        <Cell ss:Index="15" ss:Formula="=DDESXT|PR!'MCW;P25H57;MARKET_SYMBOL'">
+          <Data ss:Type="String">41\12441\1243937552</Data>
+        </Cell>
+        <Cell ss:Index="16" ss:Formula="=DDESXT|PR!'MCW;P25H57;MARKET_DESCRIPTION'">
+          <Data ss:Type="String">SEDEX</Data>
+        </Cell>
+        <Cell ss:Index="17" ss:Formula="=DDESXT|PR!'MCW;P25H57;GROSS_INTERNAL_RATE_BID'">
+          <Data ss:Type="Number">0</Data>
+        </Cell>
+        <Cell ss:Index="18" ss:Formula="=DDESXT|PR!'MCW;P25H57;GROSS_INTERNAL_RATE_LAST'">
+          <Data ss:Type="Number">0</Data>
+        </Cell>
+        <Cell ss:Index="19" ss:Formula="=DDESXT|PR!'MCW;P25H57;UNDERLYING_ISIN'">
+          <Data ss:Type="String">
+          </Data>
+        </Cell>
+      </Row>
+      <Row>
+        <Cell ss:Index="1" ss:Formula="=DDESXT|PR!'EUROTLX;XS2395099166;DESCRIPTION'">
+          <Data ss:Type="String">Sgi Cc A2a/amzn/stlam/ten 50 020827</Data>
+        </Cell>
+        <Cell ss:Index="2" ss:Formula="=DDESXT|PR!'EUROTLX;XS2395099166;LAST'">
+          <Data ss:Type="Number">0</Data>
+        </Cell>
+        <Cell ss:Index="3" ss:Formula="=DDESXT|PR!'EUROTLX;XS2395099166;VARIATION'">
+          <Data ss:Type="Number">0</Data>
+        </Cell>
+        <Cell ss:Index="4" ss:Formula="=DDESXT|PR!'EUROTLX;XS2395099166;BID_QTY_1'">
+          <Data ss:Type="Number">1,000</Data>
+        </Cell>
+        <Cell ss:Index="5" ss:Formula="=DDESXT|PR!'EUROTLX;XS2395099166;BID_PRICE_1'">
+          <Data ss:Type="Number">43.25</Data>
+        </Cell>
+        <Cell ss:Index="6" ss:Formula="=DDESXT|PR!'EUROTLX;XS2395099166;ASK_PRICE_1'">
+          <Data ss:Type="Number">44.25</Data>
+        </Cell>
+        <Cell ss:Index="7" ss:Formula="=DDESXT|PR!'EUROTLX;XS2395099166;ASK_QTY_1'">
+          <Data ss:Type="Number">1,000</Data>
+        </Cell>
+        <Cell ss:Index="8" ss:Formula="=DDESXT|PR!'EUROTLX;XS2395099166;MIN_PRICE'">
+          <Data ss:Type="Number">43.10</Data>
+        </Cell>
+        <Cell ss:Index="9" ss:Formula="=DDESXT|PR!'EUROTLX;XS2395099166;MAX_PRICE'">
+          <Data ss:Type="Number">43.92</Data>
+        </Cell>
+        <Cell ss:Index="10" ss:Formula="=DDESXT|PR!'EUROTLX;XS2395099166;UNDERLYING_DESCRIPTION'">
+          <Data ss:Type="String">
+          </Data>
+        </Cell>
+        <Cell ss:Index="11" ss:Formula="=DDESXT|PR!'EUROTLX;XS2395099166;ISIN_CODE'">
+          <Data ss:Type="String">XS2395099166</Data>
+        </Cell>
+        <Cell ss:Index="12" ss:Formula="=DDESXT|PR!'EUROTLX;XS2395099166;TIME_LAST'">
+          <Data ss:Type="String">
+          </Data>
+        </Cell>
+        <Cell ss:Index="13" ss:Formula="=DDESXT|PR!'EUROTLX;XS2395099166;CURRENCY'">
+          <Data ss:Type="String">EUR</Data>
+        </Cell>
+        <Cell ss:Index="14" ss:Formula="=DDESXT|PR!'EUROTLX;XS2395099166;COUNTERVALUE'">
+          <Data ss:Type="Number">0</Data>
+        </Cell>
+        <Cell ss:Index="15" ss:Formula="=DDESXT|PR!'EUROTLX;XS2395099166;MARKET_SYMBOL'">
+          <Data ss:Type="String">43\12440\1243944521</Data>
+        </Cell>
+        <Cell ss:Index="16" ss:Formula="=DDESXT|PR!'EUROTLX;XS2395099166;MARKET_DESCRIPTION'">
+          <Data ss:Type="String">EUROTLX</Data>
+        </Cell>
+        <Cell ss:Index="17" ss:Formula="=DDESXT|PR!'EUROTLX;XS2395099166;GROSS_INTERNAL_RATE_BID'">
+          <Data ss:Type="Number">0</Data>
+        </Cell>
+        <Cell ss:Index="18" ss:Formula="=DDESXT|PR!'EUROTLX;XS2395099166;GROSS_INTERNAL_RATE_LAST'">
+          <Data ss:Type="Number">0</Data>
+        </Cell>
+        <Cell ss:Index="19" ss:Formula="=DDESXT|PR!'EUROTLX;XS2395099166;UNDERLYING_ISIN'">
+          <Data ss:Type="String">
+          </Data>
+        </Cell>
+      </Row>
+      <Row>
+        <Cell ss:Index="1" ss:Formula="=DDESXT|PR!'MCW;F52961;DESCRIPTION'">
+          <Data ss:Type="String">Von Exp Bmps/stlam/stmpa 50 120826</Data>
+        </Cell>
+        <Cell ss:Index="2" ss:Formula="=DDESXT|PR!'MCW;F52961;LAST'">
+          <Data ss:Type="Number">40.61</Data>
+        </Cell>
+        <Cell ss:Index="3" ss:Formula="=DDESXT|PR!'MCW;F52961;VARIATION'">
+          <Data ss:Type="Number">-4.00</Data>
+        </Cell>
+        <Cell ss:Index="4" ss:Formula="=DDESXT|PR!'MCW;F52961;BID_QTY_1'">
+          <Data ss:Type="Number">80</Data>
+        </Cell>
+        <Cell ss:Index="5" ss:Formula="=DDESXT|PR!'MCW;F52961;BID_PRICE_1'">
+          <Data ss:Type="Number">45.00</Data>
+        </Cell>
+        <Cell ss:Index="6" ss:Formula="=DDESXT|PR!'MCW;F52961;ASK_PRICE_1'">
+          <Data ss:Type="Number">45.00</Data>
+        </Cell>
+        <Cell ss:Index="7" ss:Formula="=DDESXT|PR!'MCW;F52961;ASK_QTY_1'">
+          <Data ss:Type="Number">10</Data>
+        </Cell>
+        <Cell ss:Index="8" ss:Formula="=DDESXT|PR!'MCW;F52961;MIN_PRICE'">
+          <Data ss:Type="Number">39.70</Data>
+        </Cell>
+        <Cell ss:Index="9" ss:Formula="=DDESXT|PR!'MCW;F52961;MAX_PRICE'">
+          <Data ss:Type="Number">41.70</Data>
+        </Cell>
+        <Cell ss:Index="10" ss:Formula="=DDESXT|PR!'MCW;F52961;UNDERLYING_DESCRIPTION'">
+          <Data ss:Type="String">Bmps/Stellantis/Stmicroelectronics</Data>
+        </Cell>
+        <Cell ss:Index="11" ss:Formula="=DDESXT|PR!'MCW;F52961;ISIN_CODE'">
+          <Data ss:Type="String">DE000VC1KFV2</Data>
+        </Cell>
+        <Cell ss:Index="12" ss:Formula="=DDESXT|PR!'MCW;F52961;TIME_LAST'" ss:StyleID="Date_HH:mm:ss">
+          <Data ss:Type="DateTime">1899-12-31T11:33:38.182</Data>
+        </Cell>
+        <Cell ss:Index="13" ss:Formula="=DDESXT|PR!'MCW;F52961;CURRENCY'">
+          <Data ss:Type="String">EUR</Data>
+        </Cell>
+        <Cell ss:Index="14" ss:Formula="=DDESXT|PR!'MCW;F52961;COUNTERVALUE'">
+          <Data ss:Type="Number">1,819.45</Data>
+        </Cell>
+        <Cell ss:Index="15" ss:Formula="=DDESXT|PR!'MCW;F52961;MARKET_SYMBOL'">
+          <Data ss:Type="String">41\12440\1243967468</Data>
+        </Cell>
+        <Cell ss:Index="16" ss:Formula="=DDESXT|PR!'MCW;F52961;MARKET_DESCRIPTION'">
+          <Data ss:Type="String">SEDEX</Data>
+        </Cell>
+        <Cell ss:Index="17" ss:Formula="=DDESXT|PR!'MCW;F52961;GROSS_INTERNAL_RATE_BID'">
+          <Data ss:Type="Number">0</Data>
+        </Cell>
+        <Cell ss:Index="18" ss:Formula="=DDESXT|PR!'MCW;F52961;GROSS_INTERNAL_RATE_LAST'">
+          <Data ss:Type="Number">0</Data>
+        </Cell>
+        <Cell ss:Index="19" ss:Formula="=DDESXT|PR!'MCW;F52961;UNDERLYING_ISIN'">
+          <Data ss:Type="String">
+          </Data>
+        </Cell>
+      </Row>
+      <Row>
+        <Cell ss:Index="1" ss:Formula="=DDESXT|PR!'EUROTLX;XS2845430920;DESCRIPTION'">
+          <Data ss:Type="String">Bar Exp Nexi/ldo/bper/amazon 50 300927</Data>
+        </Cell>
+        <Cell ss:Index="2" ss:Formula="=DDESXT|PR!'EUROTLX;XS2845430920;LAST'">
+          <Data ss:Type="Number">0</Data>
+        </Cell>
+        <Cell ss:Index="3" ss:Formula="=DDESXT|PR!'EUROTLX;XS2845430920;VARIATION'">
+          <Data ss:Type="Number">0</Data>
+        </Cell>
+        <Cell ss:Index="4" ss:Formula="=DDESXT|PR!'EUROTLX;XS2845430920;BID_QTY_1'">
+          <Data ss:Type="Number">1,000</Data>
+        </Cell>
+        <Cell ss:Index="5" ss:Formula="=DDESXT|PR!'EUROTLX;XS2845430920;BID_PRICE_1'">
+          <Data ss:Type="Number">74.57</Data>
+        </Cell>
+        <Cell ss:Index="6" ss:Formula="=DDESXT|PR!'EUROTLX;XS2845430920;ASK_PRICE_1'">
+          <Data ss:Type="Number">0.00</Data>
+        </Cell>
+        <Cell ss:Index="7" ss:Formula="=DDESXT|PR!'EUROTLX;XS2845430920;ASK_QTY_1'">
+          <Data ss:Type="Number">0</Data>
+        </Cell>
+        <Cell ss:Index="8" ss:Formula="=DDESXT|PR!'EUROTLX;XS2845430920;MIN_PRICE'">
+          <Data ss:Type="Number">73.54</Data>
+        </Cell>
+        <Cell ss:Index="9" ss:Formula="=DDESXT|PR!'EUROTLX;XS2845430920;MAX_PRICE'">
+          <Data ss:Type="Number">74.57</Data>
+        </Cell>
+        <Cell ss:Index="10" ss:Formula="=DDESXT|PR!'EUROTLX;XS2845430920;UNDERLYING_DESCRIPTION'">
+          <Data ss:Type="String">
+          </Data>
+        </Cell>
+        <Cell ss:Index="11" ss:Formula="=DDESXT|PR!'EUROTLX;XS2845430920;ISIN_CODE'">
+          <Data ss:Type="String">XS2845430920</Data>
+        </Cell>
+        <Cell ss:Index="12" ss:Formula="=DDESXT|PR!'EUROTLX;XS2845430920;TIME_LAST'">
+          <Data ss:Type="String">
+          </Data>
+        </Cell>
+        <Cell ss:Index="13" ss:Formula="=DDESXT|PR!'EUROTLX;XS2845430920;CURRENCY'">
+          <Data ss:Type="String">EUR</Data>
+        </Cell>
+        <Cell ss:Index="14" ss:Formula="=DDESXT|PR!'EUROTLX;XS2845430920;COUNTERVALUE'">
+          <Data ss:Type="Number">0</Data>
+        </Cell>
+        <Cell ss:Index="15" ss:Formula="=DDESXT|PR!'EUROTLX;XS2845430920;MARKET_SYMBOL'">
+          <Data ss:Type="String">43\12440\1244012981</Data>
+        </Cell>
+        <Cell ss:Index="16" ss:Formula="=DDESXT|PR!'EUROTLX;XS2845430920;MARKET_DESCRIPTION'">
+          <Data ss:Type="String">EUROTLX</Data>
+        </Cell>
+        <Cell ss:Index="17" ss:Formula="=DDESXT|PR!'EUROTLX;XS2845430920;GROSS_INTERNAL_RATE_BID'">
+          <Data ss:Type="Number">0</Data>
+        </Cell>
+        <Cell ss:Index="18" ss:Formula="=DDESXT|PR!'EUROTLX;XS2845430920;GROSS_INTERNAL_RATE_LAST'">
+          <Data ss:Type="Number">0</Data>
+        </Cell>
+        <Cell ss:Index="19" ss:Formula="=DDESXT|PR!'EUROTLX;XS2845430920;UNDERLYING_ISIN'">
+          <Data ss:Type="String">
+          </Data>
+        </Cell>
+      </Row>
+      <Row>
+        <Cell ss:Index="1" ss:Formula="=DDESXT|PR!'EUROTLX;XS2395133106;DESCRIPTION'">
+          <Data ss:Type="String">Sgi Cc Saip/campari/nexi/dias 50 310128</Data>
+        </Cell>
+        <Cell ss:Index="2" ss:Formula="=DDESXT|PR!'EUROTLX;XS2395133106;LAST'">
+          <Data ss:Type="Number">0</Data>
+        </Cell>
+        <Cell ss:Index="3" ss:Formula="=DDESXT|PR!'EUROTLX;XS2395133106;VARIATION'">
+          <Data ss:Type="Number">0</Data>
+        </Cell>
+        <Cell ss:Index="4" ss:Formula="=DDESXT|PR!'EUROTLX;XS2395133106;BID_QTY_1'">
+          <Data ss:Type="Number">1,000</Data>
+        </Cell>
+        <Cell ss:Index="5" ss:Formula="=DDESXT|PR!'EUROTLX;XS2395133106;BID_PRICE_1'">
+          <Data ss:Type="Number">83.49</Data>
+        </Cell>
+        <Cell ss:Index="6" ss:Formula="=DDESXT|PR!'EUROTLX;XS2395133106;ASK_PRICE_1'">
+          <Data ss:Type="Number">84.49</Data>
+        </Cell>
+        <Cell ss:Index="7" ss:Formula="=DDESXT|PR!'EUROTLX;XS2395133106;ASK_QTY_1'">
+          <Data ss:Type="Number">1,000</Data>
+        </Cell>
+        <Cell ss:Index="8" ss:Formula="=DDESXT|PR!'EUROTLX;XS2395133106;MIN_PRICE'">
+          <Data ss:Type="Number">83.46</Data>
+        </Cell>
+        <Cell ss:Index="9" ss:Formula="=DDESXT|PR!'EUROTLX;XS2395133106;MAX_PRICE'">
+          <Data ss:Type="Number">84.04</Data>
+        </Cell>
+        <Cell ss:Index="10" ss:Formula="=DDESXT|PR!'EUROTLX;XS2395133106;UNDERLYING_DESCRIPTION'">
+          <Data ss:Type="String">
+          </Data>
+        </Cell>
+        <Cell ss:Index="11" ss:Formula="=DDESXT|PR!'EUROTLX;XS2395133106;ISIN_CODE'">
+          <Data ss:Type="String">XS2395133106</Data>
+        </Cell>
+        <Cell ss:Index="12" ss:Formula="=DDESXT|PR!'EUROTLX;XS2395133106;TIME_LAST'">
+          <Data ss:Type="String">
+          </Data>
+        </Cell>
+        <Cell ss:Index="13" ss:Formula="=DDESXT|PR!'EUROTLX;XS2395133106;CURRENCY'">
+          <Data ss:Type="String">EUR</Data>
+        </Cell>
+        <Cell ss:Index="14" ss:Formula="=DDESXT|PR!'EUROTLX;XS2395133106;COUNTERVALUE'">
+          <Data ss:Type="Number">0</Data>
+        </Cell>
+        <Cell ss:Index="15" ss:Formula="=DDESXT|PR!'EUROTLX;XS2395133106;MARKET_SYMBOL'">
+          <Data ss:Type="String">43\12440\1244144738</Data>
+        </Cell>
+        <Cell ss:Index="16" ss:Formula="=DDESXT|PR!'EUROTLX;XS2395133106;MARKET_DESCRIPTION'">
+          <Data ss:Type="String">EUROTLX</Data>
+        </Cell>
+        <Cell ss:Index="17" ss:Formula="=DDESXT|PR!'EUROTLX;XS2395133106;GROSS_INTERNAL_RATE_BID'">
+          <Data ss:Type="Number">0</Data>
+        </Cell>
+        <Cell ss:Index="18" ss:Formula="=DDESXT|PR!'EUROTLX;XS2395133106;GROSS_INTERNAL_RATE_LAST'">
+          <Data ss:Type="Number">0</Data>
+        </Cell>
+        <Cell ss:Index="19" ss:Formula="=DDESXT|PR!'EUROTLX;XS2395133106;UNDERLYING_ISIN'">
+          <Data ss:Type="String">
+          </Data>
+        </Cell>
+      </Row>
+      <Row>
+        <Cell ss:Index="1" ss:Formula="=DDESXT|PR!'EUROTLX;XS2860606412;DESCRIPTION'">
+          <Data ss:Type="String">Bar Exp Stlam/bmps/bpm/stmmi 50 051026</Data>
+        </Cell>
+        <Cell ss:Index="2" ss:Formula="=DDESXT|PR!'EUROTLX;XS2860606412;LAST'">
+          <Data ss:Type="Number">0</Data>
+        </Cell>
+        <Cell ss:Index="3" ss:Formula="=DDESXT|PR!'EUROTLX;XS2860606412;VARIATION'">
+          <Data ss:Type="Number">0</Data>
+        </Cell>
+        <Cell ss:Index="4" ss:Formula="=DDESXT|PR!'EUROTLX;XS2860606412;BID_QTY_1'">
+          <Data ss:Type="Number">1,000</Data>
+        </Cell>
+        <Cell ss:Index="5" ss:Formula="=DDESXT|PR!'EUROTLX;XS2860606412;BID_PRICE_1'">
+          <Data ss:Type="Number">48.01</Data>
+        </Cell>
+        <Cell ss:Index="6" ss:Formula="=DDESXT|PR!'EUROTLX;XS2860606412;ASK_PRICE_1'">
+          <Data ss:Type="Number">60.00</Data>
+        </Cell>
+        <Cell ss:Index="7" ss:Formula="=DDESXT|PR!'EUROTLX;XS2860606412;ASK_QTY_1'">
+          <Data ss:Type="Number">300</Data>
+        </Cell>
+        <Cell ss:Index="8" ss:Formula="=DDESXT|PR!'EUROTLX;XS2860606412;MIN_PRICE'">
+          <Data ss:Type="Number">47.05</Data>
+        </Cell>
+        <Cell ss:Index="9" ss:Formula="=DDESXT|PR!'EUROTLX;XS2860606412;MAX_PRICE'">
+          <Data ss:Type="Number">48.30</Data>
+        </Cell>
+        <Cell ss:Index="10" ss:Formula="=DDESXT|PR!'EUROTLX;XS2860606412;UNDERLYING_DESCRIPTION'">
+          <Data ss:Type="String">
+          </Data>
+        </Cell>
+        <Cell ss:Index="11" ss:Formula="=DDESXT|PR!'EUROTLX;XS2860606412;ISIN_CODE'">
+          <Data ss:Type="String">XS2860606412</Data>
+        </Cell>
+        <Cell ss:Index="12" ss:Formula="=DDESXT|PR!'EUROTLX;XS2860606412;TIME_LAST'">
+          <Data ss:Type="String">
+          </Data>
+        </Cell>
+        <Cell ss:Index="13" ss:Formula="=DDESXT|PR!'EUROTLX;XS2860606412;CURRENCY'">
+          <Data ss:Type="String">EUR</Data>
+        </Cell>
+        <Cell ss:Index="14" ss:Formula="=DDESXT|PR!'EUROTLX;XS2860606412;COUNTERVALUE'">
+          <Data ss:Type="Number">0</Data>
+        </Cell>
+        <Cell ss:Index="15" ss:Formula="=DDESXT|PR!'EUROTLX;XS2860606412;MARKET_SYMBOL'">
+          <Data ss:Type="String">43\12440\1244011053</Data>
+        </Cell>
+        <Cell ss:Index="16" ss:Formula="=DDESXT|PR!'EUROTLX;XS2860606412;MARKET_DESCRIPTION'">
+          <Data ss:Type="String">EUROTLX</Data>
+        </Cell>
+        <Cell ss:Index="17" ss:Formula="=DDESXT|PR!'EUROTLX;XS2860606412;GROSS_INTERNAL_RATE_BID'">
+          <Data ss:Type="Number">0</Data>
+        </Cell>
+        <Cell ss:Index="18" ss:Formula="=DDESXT|PR!'EUROTLX;XS2860606412;GROSS_INTERNAL_RATE_LAST'">
+          <Data ss:Type="Number">0</Data>
+        </Cell>
+        <Cell ss:Index="19" ss:Formula="=DDESXT|PR!'EUROTLX;XS2860606412;UNDERLYING_ISIN'">
+          <Data ss:Type="String">
+          </Data>
+        </Cell>
+      </Row>
+      <Row>
+        <Cell ss:Index="1" ss:Formula="=DDESXT|PR!'MCW;BT300W;DESCRIPTION'">
+          <Data ss:Type="String">Bpa Cc Mps/cbk/ker/stla 55 210127</Data>
+        </Cell>
+        <Cell ss:Index="2" ss:Formula="=DDESXT|PR!'MCW;BT300W;LAST'">
+          <Data ss:Type="Number">87.92</Data>
+        </Cell>
+        <Cell ss:Index="3" ss:Formula="=DDESXT|PR!'MCW;BT300W;VARIATION'">
+          <Data ss:Type="Number">-0.60</Data>
+        </Cell>
+        <Cell ss:Index="4" ss:Formula="=DDESXT|PR!'MCW;BT300W;BID_QTY_1'">
+          <Data ss:Type="Number">1,000</Data>
+        </Cell>
+        <Cell ss:Index="5" ss:Formula="=DDESXT|PR!'MCW;BT300W;BID_PRICE_1'">
+          <Data ss:Type="Number">87.20</Data>
+        </Cell>
+        <Cell ss:Index="6" ss:Formula="=DDESXT|PR!'MCW;BT300W;ASK_PRICE_1'">
+          <Data ss:Type="Number">87.30</Data>
+        </Cell>
+        <Cell ss:Index="7" ss:Formula="=DDESXT|PR!'MCW;BT300W;ASK_QTY_1'">
+          <Data ss:Type="Number">79</Data>
+        </Cell>
+        <Cell ss:Index="8" ss:Formula="=DDESXT|PR!'MCW;BT300W;MIN_PRICE'">
+          <Data ss:Type="Number">87.07</Data>
+        </Cell>
+        <Cell ss:Index="9" ss:Formula="=DDESXT|PR!'MCW;BT300W;MAX_PRICE'">
+          <Data ss:Type="Number">88.15</Data>
+        </Cell>
+        <Cell ss:Index="10" ss:Formula="=DDESXT|PR!'MCW;BT300W;UNDERLYING_DESCRIPTION'">
+          <Data ss:Type="String">Mps/Commerzbank/Kering/Stellantis</Data>
+        </Cell>
+        <Cell ss:Index="11" ss:Formula="=DDESXT|PR!'MCW;BT300W;ISIN_CODE'">
+          <Data ss:Type="String">NLBNPIT300W3</Data>
+        </Cell>
+        <Cell ss:Index="12" ss:Formula="=DDESXT|PR!'MCW;BT300W;TIME_LAST'" ss:StyleID="Date_HH:mm:ss">
+          <Data ss:Type="DateTime">1899-12-31T14:29:14.852</Data>
+        </Cell>
+        <Cell ss:Index="13" ss:Formula="=DDESXT|PR!'MCW;BT300W;CURRENCY'">
+          <Data ss:Type="String">EUR</Data>
+        </Cell>
+        <Cell ss:Index="14" ss:Formula="=DDESXT|PR!'MCW;BT300W;COUNTERVALUE'">
+          <Data ss:Type="Number">134,825.80</Data>
+        </Cell>
+        <Cell ss:Index="15" ss:Formula="=DDESXT|PR!'MCW;BT300W;MARKET_SYMBOL'">
+          <Data ss:Type="String">41\12441\1244566598</Data>
+        </Cell>
+        <Cell ss:Index="16" ss:Formula="=DDESXT|PR!'MCW;BT300W;MARKET_DESCRIPTION'">
+          <Data ss:Type="String">SEDEX</Data>
+        </Cell>
+        <Cell ss:Index="17" ss:Formula="=DDESXT|PR!'MCW;BT300W;GROSS_INTERNAL_RATE_BID'">
+          <Data ss:Type="Number">0</Data>
+        </Cell>
+        <Cell ss:Index="18" ss:Formula="=DDESXT|PR!'MCW;BT300W;GROSS_INTERNAL_RATE_LAST'">
+          <Data ss:Type="Number">0</Data>
+        </Cell>
+        <Cell ss:Index="19" ss:Formula="=DDESXT|PR!'MCW;BT300W;UNDERLYING_ISIN'">
+          <Data ss:Type="String">
+          </Data>
+        </Cell>
+      </Row>
+      <Row>
+        <Cell ss:Index="1" ss:Formula="=DDESXT|PR!'EUROTLX;IT0006772526;DESCRIPTION'">
+          <Data ss:Type="String">Mrx Exp Race/stl/cbk/ucg 40 010927</Data>
+        </Cell>
+        <Cell ss:Index="2" ss:Formula="=DDESXT|PR!'EUROTLX;IT0006772526;LAST'">
+          <Data ss:Type="Number">906.80</Data>
+        </Cell>
+        <Cell ss:Index="3" ss:Formula="=DDESXT|PR!'EUROTLX;IT0006772526;VARIATION'">
+          <Data ss:Type="Number">0.30</Data>
+        </Cell>
+        <Cell ss:Index="4" ss:Formula="=DDESXT|PR!'EUROTLX;IT0006772526;BID_QTY_1'">
+          <Data ss:Type="Number">100</Data>
+        </Cell>
+        <Cell ss:Index="5" ss:Formula="=DDESXT|PR!'EUROTLX;IT0006772526;BID_PRICE_1'">
+          <Data ss:Type="Number">899.38</Data>
+        </Cell>
+        <Cell ss:Index="6" ss:Formula="=DDESXT|PR!'EUROTLX;IT0006772526;ASK_PRICE_1'">
+          <Data ss:Type="Number">909.39</Data>
+        </Cell>
+        <Cell ss:Index="7" ss:Formula="=DDESXT|PR!'EUROTLX;IT0006772526;ASK_QTY_1'">
+          <Data ss:Type="Number">100</Data>
+        </Cell>
+        <Cell ss:Index="8" ss:Formula="=DDESXT|PR!'EUROTLX;IT0006772526;MIN_PRICE'">
+          <Data ss:Type="Number">897.38</Data>
+        </Cell>
+        <Cell ss:Index="9" ss:Formula="=DDESXT|PR!'EUROTLX;IT0006772526;MAX_PRICE'">
+          <Data ss:Type="Number">907.59</Data>
+        </Cell>
+        <Cell ss:Index="10" ss:Formula="=DDESXT|PR!'EUROTLX;IT0006772526;UNDERLYING_DESCRIPTION'">
+          <Data ss:Type="String">
+          </Data>
+        </Cell>
+        <Cell ss:Index="11" ss:Formula="=DDESXT|PR!'EUROTLX;IT0006772526;ISIN_CODE'">
+          <Data ss:Type="String">IT0006772526</Data>
+        </Cell>
+        <Cell ss:Index="12" ss:Formula="=DDESXT|PR!'EUROTLX;IT0006772526;TIME_LAST'" ss:StyleID="Date_HH:mm:ss">
+          <Data ss:Type="DateTime">1899-12-31T11:06:52.990</Data>
+        </Cell>
+        <Cell ss:Index="13" ss:Formula="=DDESXT|PR!'EUROTLX;IT0006772526;CURRENCY'">
+          <Data ss:Type="String">EUR</Data>
+        </Cell>
+        <Cell ss:Index="14" ss:Formula="=DDESXT|PR!'EUROTLX;IT0006772526;COUNTERVALUE'">
+          <Data ss:Type="Number">0</Data>
+        </Cell>
+        <Cell ss:Index="15" ss:Formula="=DDESXT|PR!'EUROTLX;IT0006772526;MARKET_SYMBOL'">
+          <Data ss:Type="String">43\12441\1244552953</Data>
+        </Cell>
+        <Cell ss:Index="16" ss:Formula="=DDESXT|PR!'EUROTLX;IT0006772526;MARKET_DESCRIPTION'">
+          <Data ss:Type="String">EUROTLX</Data>
+        </Cell>
+        <Cell ss:Index="17" ss:Formula="=DDESXT|PR!'EUROTLX;IT0006772526;GROSS_INTERNAL_RATE_BID'">
+          <Data ss:Type="Number">0</Data>
+        </Cell>
+        <Cell ss:Index="18" ss:Formula="=DDESXT|PR!'EUROTLX;IT0006772526;GROSS_INTERNAL_RATE_LAST'">
+          <Data ss:Type="Number">0</Data>
+        </Cell>
+        <Cell ss:Index="19" ss:Formula="=DDESXT|PR!'EUROTLX;IT0006772526;UNDERLYING_ISIN'">
+          <Data ss:Type="String">
+          </Data>
+        </Cell>
+      </Row>
+      <Row>
+        <Cell ss:Index="1" ss:Formula="=DDESXT|PR!'EUROTLX;IT0006772997;DESCRIPTION'">
+          <Data ss:Type="String">Mrx Exp Bpm/nexi/rno/siem 35 250228</Data>
+        </Cell>
+        <Cell ss:Index="2" ss:Formula="=DDESXT|PR!'EUROTLX;IT0006772997;LAST'">
+          <Data ss:Type="Number">969.52</Data>
+        </Cell>
+        <Cell ss:Index="3" ss:Formula="=DDESXT|PR!'EUROTLX;IT0006772997;VARIATION'">
+          <Data ss:Type="Number">-0.03</Data>
+        </Cell>
+        <Cell ss:Index="4" ss:Formula="=DDESXT|PR!'EUROTLX;IT0006772997;BID_QTY_1'">
+          <Data ss:Type="Number">5</Data>
+        </Cell>
+        <Cell ss:Index="5" ss:Formula="=DDESXT|PR!'EUROTLX;IT0006772997;BID_PRICE_1'">
+          <Data ss:Type="Number">967.00</Data>
+        </Cell>
+        <Cell ss:Index="6" ss:Formula="=DDESXT|PR!'EUROTLX;IT0006772997;ASK_PRICE_1'">
+          <Data ss:Type="Number">970.63</Data>
+        </Cell>
+        <Cell ss:Index="7" ss:Formula="=DDESXT|PR!'EUROTLX;IT0006772997;ASK_QTY_1'">
+          <Data ss:Type="Number">100</Data>
+        </Cell>
+        <Cell ss:Index="8" ss:Formula="=DDESXT|PR!'EUROTLX;IT0006772997;MIN_PRICE'">
+          <Data ss:Type="Number">962.01</Data>
+        </Cell>
+        <Cell ss:Index="9" ss:Formula="=DDESXT|PR!'EUROTLX;IT0006772997;MAX_PRICE'">
+          <Data ss:Type="Number">969.52</Data>
+        </Cell>
+        <Cell ss:Index="10" ss:Formula="=DDESXT|PR!'EUROTLX;IT0006772997;UNDERLYING_DESCRIPTION'">
+          <Data ss:Type="String">
+          </Data>
+        </Cell>
+        <Cell ss:Index="11" ss:Formula="=DDESXT|PR!'EUROTLX;IT0006772997;ISIN_CODE'">
+          <Data ss:Type="String">IT0006772997</Data>
+        </Cell>
+        <Cell ss:Index="12" ss:Formula="=DDESXT|PR!'EUROTLX;IT0006772997;TIME_LAST'" ss:StyleID="Date_HH:mm:ss">
+          <Data ss:Type="DateTime">1899-12-31T12:03:58.942</Data>
+        </Cell>
+        <Cell ss:Index="13" ss:Formula="=DDESXT|PR!'EUROTLX;IT0006772997;CURRENCY'">
+          <Data ss:Type="String">EUR</Data>
+        </Cell>
+        <Cell ss:Index="14" ss:Formula="=DDESXT|PR!'EUROTLX;IT0006772997;COUNTERVALUE'">
+          <Data ss:Type="Number">0</Data>
+        </Cell>
+        <Cell ss:Index="15" ss:Formula="=DDESXT|PR!'EUROTLX;IT0006772997;MARKET_SYMBOL'">
+          <Data ss:Type="String">43\12441\1244575950</Data>
+        </Cell>
+        <Cell ss:Index="16" ss:Formula="=DDESXT|PR!'EUROTLX;IT0006772997;MARKET_DESCRIPTION'">
+          <Data ss:Type="String">EUROTLX</Data>
+        </Cell>
+        <Cell ss:Index="17" ss:Formula="=DDESXT|PR!'EUROTLX;IT0006772997;GROSS_INTERNAL_RATE_BID'">
+          <Data ss:Type="Number">0</Data>
+        </Cell>
+        <Cell ss:Index="18" ss:Formula="=DDESXT|PR!'EUROTLX;IT0006772997;GROSS_INTERNAL_RATE_LAST'">
+          <Data ss:Type="Number">0</Data>
+        </Cell>
+        <Cell ss:Index="19" ss:Formula="=DDESXT|PR!'EUROTLX;IT0006772997;UNDERLYING_ISIN'">
+          <Data ss:Type="String">
+          </Data>
+        </Cell>
+      </Row>
+      <Row>
+        <Cell ss:Index="1" ss:Formula="=DDESXT|PR!'EUROTLX;IT0006771833;DESCRIPTION'">
+          <Data ss:Type="String">Mrx Exp Stl/ldo/bpm/spm 35 281128</Data>
+        </Cell>
+        <Cell ss:Index="2" ss:Formula="=DDESXT|PR!'EUROTLX;IT0006771833;LAST'">
+          <Data ss:Type="Number">871.47</Data>
+        </Cell>
+        <Cell ss:Index="3" ss:Formula="=DDESXT|PR!'EUROTLX;IT0006771833;VARIATION'">
+          <Data ss:Type="Number">-1.70</Data>
+        </Cell>
+        <Cell ss:Index="4" ss:Formula="=DDESXT|PR!'EUROTLX;IT0006771833;BID_QTY_1'">
+          <Data ss:Type="Number">100</Data>
+        </Cell>
+        <Cell ss:Index="5" ss:Formula="=DDESXT|PR!'EUROTLX;IT0006771833;BID_PRICE_1'">
+          <Data ss:Type="Number">871.62</Data>
+        </Cell>
+        <Cell ss:Index="6" ss:Formula="=DDESXT|PR!'EUROTLX;IT0006771833;ASK_PRICE_1'">
+          <Data ss:Type="Number">881.63</Data>
+        </Cell>
+        <Cell ss:Index="7" ss:Formula="=DDESXT|PR!'EUROTLX;IT0006771833;ASK_QTY_1'">
+          <Data ss:Type="Number">100</Data>
+        </Cell>
+        <Cell ss:Index="8" ss:Formula="=DDESXT|PR!'EUROTLX;IT0006771833;MIN_PRICE'">
+          <Data ss:Type="Number">870.72</Data>
+        </Cell>
+        <Cell ss:Index="9" ss:Formula="=DDESXT|PR!'EUROTLX;IT0006771833;MAX_PRICE'">
+          <Data ss:Type="Number">877.23</Data>
+        </Cell>
+        <Cell ss:Index="10" ss:Formula="=DDESXT|PR!'EUROTLX;IT0006771833;UNDERLYING_DESCRIPTION'">
+          <Data ss:Type="String">
+          </Data>
+        </Cell>
+        <Cell ss:Index="11" ss:Formula="=DDESXT|PR!'EUROTLX;IT0006771833;ISIN_CODE'">
+          <Data ss:Type="String">IT0006771833</Data>
+        </Cell>
+        <Cell ss:Index="12" ss:Formula="=DDESXT|PR!'EUROTLX;IT0006771833;TIME_LAST'" ss:StyleID="Date_HH:mm:ss">
+          <Data ss:Type="DateTime">1899-12-31T09:32:12.892</Data>
+        </Cell>
+        <Cell ss:Index="13" ss:Formula="=DDESXT|PR!'EUROTLX;IT0006771833;CURRENCY'">
+          <Data ss:Type="String">EUR</Data>
+        </Cell>
+        <Cell ss:Index="14" ss:Formula="=DDESXT|PR!'EUROTLX;IT0006771833;COUNTERVALUE'">
+          <Data ss:Type="Number">0</Data>
+        </Cell>
+        <Cell ss:Index="15" ss:Formula="=DDESXT|PR!'EUROTLX;IT0006771833;MARKET_SYMBOL'">
+          <Data ss:Type="String">43\12441\1244518131</Data>
+        </Cell>
+        <Cell ss:Index="16" ss:Formula="=DDESXT|PR!'EUROTLX;IT0006771833;MARKET_DESCRIPTION'">
+          <Data ss:Type="String">EUROTLX</Data>
+        </Cell>
+        <Cell ss:Index="17" ss:Formula="=DDESXT|PR!'EUROTLX;IT0006771833;GROSS_INTERNAL_RATE_BID'">
+          <Data ss:Type="Number">0</Data>
+        </Cell>
+        <Cell ss:Index="18" ss:Formula="=DDESXT|PR!'EUROTLX;IT0006771833;GROSS_INTERNAL_RATE_LAST'">
+          <Data ss:Type="Number">0</Data>
+        </Cell>
+        <Cell ss:Index="19" ss:Formula="=DDESXT|PR!'EUROTLX;IT0006771833;UNDERLYING_ISIN'">
+          <Data ss:Type="String">
+          </Data>
+        </Cell>
+      </Row>
+      <Row>
+        <Cell ss:Index="1" ss:Formula="=DDESXT|PR!'EUROTLX;XS2878541452;DESCRIPTION'">
+          <Data ss:Type="String">Sgi Cc Toyota/uni/ebay/orcl 50 090229</Data>
+        </Cell>
+        <Cell ss:Index="2" ss:Formula="=DDESXT|PR!'EUROTLX;XS2878541452;LAST'">
+          <Data ss:Type="Number">0</Data>
+        </Cell>
+        <Cell ss:Index="3" ss:Formula="=DDESXT|PR!'EUROTLX;XS2878541452;VARIATION'">
+          <Data ss:Type="Number">0</Data>
+        </Cell>
+        <Cell ss:Index="4" ss:Formula="=DDESXT|PR!'EUROTLX;XS2878541452;BID_QTY_1'">
+          <Data ss:Type="Number">1,000</Data>
+        </Cell>
+        <Cell ss:Index="5" ss:Formula="=DDESXT|PR!'EUROTLX;XS2878541452;BID_PRICE_1'">
+          <Data ss:Type="Number">88.58</Data>
+        </Cell>
+        <Cell ss:Index="6" ss:Formula="=DDESXT|PR!'EUROTLX;XS2878541452;ASK_PRICE_1'">
+          <Data ss:Type="Number">91.58</Data>
+        </Cell>
+        <Cell ss:Index="7" ss:Formula="=DDESXT|PR!'EUROTLX;XS2878541452;ASK_QTY_1'">
+          <Data ss:Type="Number">1,000</Data>
+        </Cell>
+        <Cell ss:Index="8" ss:Formula="=DDESXT|PR!'EUROTLX;XS2878541452;MIN_PRICE'">
+          <Data ss:Type="Number">89.43</Data>
+        </Cell>
+        <Cell ss:Index="9" ss:Formula="=DDESXT|PR!'EUROTLX;XS2878541452;MAX_PRICE'">
+          <Data ss:Type="Number">90.55</Data>
+        </Cell>
+        <Cell ss:Index="10" ss:Formula="=DDESXT|PR!'EUROTLX;XS2878541452;UNDERLYING_DESCRIPTION'">
+          <Data ss:Type="String">
+          </Data>
+        </Cell>
+        <Cell ss:Index="11" ss:Formula="=DDESXT|PR!'EUROTLX;XS2878541452;ISIN_CODE'">
+          <Data ss:Type="String">XS2878541452</Data>
+        </Cell>
+        <Cell ss:Index="12" ss:Formula="=DDESXT|PR!'EUROTLX;XS2878541452;TIME_LAST'">
+          <Data ss:Type="String">
+          </Data>
+        </Cell>
+        <Cell ss:Index="13" ss:Formula="=DDESXT|PR!'EUROTLX;XS2878541452;CURRENCY'">
+          <Data ss:Type="String">EUR</Data>
+        </Cell>
+        <Cell ss:Index="14" ss:Formula="=DDESXT|PR!'EUROTLX;XS2878541452;COUNTERVALUE'">
+          <Data ss:Type="Number">0</Data>
+        </Cell>
+        <Cell ss:Index="15" ss:Formula="=DDESXT|PR!'EUROTLX;XS2878541452;MARKET_SYMBOL'">
+          <Data ss:Type="String">43\12440\1244608128</Data>
+        </Cell>
+        <Cell ss:Index="16" ss:Formula="=DDESXT|PR!'EUROTLX;XS2878541452;MARKET_DESCRIPTION'">
+          <Data ss:Type="String">EUROTLX</Data>
+        </Cell>
+        <Cell ss:Index="17" ss:Formula="=DDESXT|PR!'EUROTLX;XS2878541452;GROSS_INTERNAL_RATE_BID'">
+          <Data ss:Type="Number">0</Data>
+        </Cell>
+        <Cell ss:Index="18" ss:Formula="=DDESXT|PR!'EUROTLX;XS2878541452;GROSS_INTERNAL_RATE_LAST'">
+          <Data ss:Type="Number">0</Data>
+        </Cell>
+        <Cell ss:Index="19" ss:Formula="=DDESXT|PR!'EUROTLX;XS2878541452;UNDERLYING_ISIN'">
+          <Data ss:Type="String">
+          </Data>
+        </Cell>
+      </Row>
+      <Row>
+        <Cell ss:Index="1" ss:Formula="=DDESXT|PR!'EUROTLX;IT0006775289;DESCRIPTION'">
+          <Data ss:Type="String">Mrx Exp Stl/dbk/siem/sg 35 040528</Data>
+        </Cell>
+        <Cell ss:Index="2" ss:Formula="=DDESXT|PR!'EUROTLX;IT0006775289;LAST'">
+          <Data ss:Type="Number">958.15</Data>
+        </Cell>
+        <Cell ss:Index="3" ss:Formula="=DDESXT|PR!'EUROTLX;IT0006775289;VARIATION'">
+          <Data ss:Type="Number">0.43</Data>
+        </Cell>
+        <Cell ss:Index="4" ss:Formula="=DDESXT|PR!'EUROTLX;IT0006775289;BID_QTY_1'">
+          <Data ss:Type="Number">6</Data>
+        </Cell>
+        <Cell ss:Index="5" ss:Formula="=DDESXT|PR!'EUROTLX;IT0006775289;BID_PRICE_1'">
+          <Data ss:Type="Number">955.51</Data>
+        </Cell>
+        <Cell ss:Index="6" ss:Formula="=DDESXT|PR!'EUROTLX;IT0006775289;ASK_PRICE_1'">
+          <Data ss:Type="Number">957.86</Data>
+        </Cell>
+        <Cell ss:Index="7" ss:Formula="=DDESXT|PR!'EUROTLX;IT0006775289;ASK_QTY_1'">
+          <Data ss:Type="Number">100</Data>
+        </Cell>
+        <Cell ss:Index="8" ss:Formula="=DDESXT|PR!'EUROTLX;IT0006775289;MIN_PRICE'">
+          <Data ss:Type="Number">951.95</Data>
+        </Cell>
+        <Cell ss:Index="9" ss:Formula="=DDESXT|PR!'EUROTLX;IT0006775289;MAX_PRICE'">
+          <Data ss:Type="Number">958.21</Data>
+        </Cell>
+        <Cell ss:Index="10" ss:Formula="=DDESXT|PR!'EUROTLX;IT0006775289;UNDERLYING_DESCRIPTION'">
+          <Data ss:Type="String">
+          </Data>
+        </Cell>
+        <Cell ss:Index="11" ss:Formula="=DDESXT|PR!'EUROTLX;IT0006775289;ISIN_CODE'">
+          <Data ss:Type="String">IT0006775289</Data>
+        </Cell>
+        <Cell ss:Index="12" ss:Formula="=DDESXT|PR!'EUROTLX;IT0006775289;TIME_LAST'" ss:StyleID="Date_HH:mm:ss">
+          <Data ss:Type="DateTime">1899-12-31T12:56:28.620</Data>
+        </Cell>
+        <Cell ss:Index="13" ss:Formula="=DDESXT|PR!'EUROTLX;IT0006775289;CURRENCY'">
+          <Data ss:Type="String">EUR</Data>
+        </Cell>
+        <Cell ss:Index="14" ss:Formula="=DDESXT|PR!'EUROTLX;IT0006775289;COUNTERVALUE'">
+          <Data ss:Type="Number">0</Data>
+        </Cell>
+        <Cell ss:Index="15" ss:Formula="=DDESXT|PR!'EUROTLX;IT0006775289;MARKET_SYMBOL'">
+          <Data ss:Type="String">43\12441\1244719589</Data>
+        </Cell>
+        <Cell ss:Index="16" ss:Formula="=DDESXT|PR!'EUROTLX;IT0006775289;MARKET_DESCRIPTION'">
+          <Data ss:Type="String">EUROTLX</Data>
+        </Cell>
+        <Cell ss:Index="17" ss:Formula="=DDESXT|PR!'EUROTLX;IT0006775289;GROSS_INTERNAL_RATE_BID'">
+          <Data ss:Type="Number">0</Data>
+        </Cell>
+        <Cell ss:Index="18" ss:Formula="=DDESXT|PR!'EUROTLX;IT0006775289;GROSS_INTERNAL_RATE_LAST'">
+          <Data ss:Type="Number">0</Data>
+        </Cell>
+        <Cell ss:Index="19" ss:Formula="=DDESXT|PR!'EUROTLX;IT0006775289;UNDERLYING_ISIN'">
+          <Data ss:Type="String">
+          </Data>
+        </Cell>
+      </Row>
+      <Row>
+        <Cell ss:Index="1" ss:Formula="=DDESXT|PR!'EUROTLX;IT0006771163;DESCRIPTION'">
+          <Data ss:Type="String">Mrx Exp Stl/bmps/race/nexi 40 251028</Data>
+        </Cell>
+        <Cell ss:Index="2" ss:Formula="=DDESXT|PR!'EUROTLX;IT0006771163;LAST'">
+          <Data ss:Type="Number">816.00</Data>
+        </Cell>
+        <Cell ss:Index="3" ss:Formula="=DDESXT|PR!'EUROTLX;IT0006771163;VARIATION'">
+          <Data ss:Type="Number">-0.39</Data>
+        </Cell>
+        <Cell ss:Index="4" ss:Formula="=DDESXT|PR!'EUROTLX;IT0006771163;BID_QTY_1'">
+          <Data ss:Type="Number">100</Data>
+        </Cell>
+        <Cell ss:Index="5" ss:Formula="=DDESXT|PR!'EUROTLX;IT0006771163;BID_PRICE_1'">
+          <Data ss:Type="Number">812.96</Data>
+        </Cell>
+        <Cell ss:Index="6" ss:Formula="=DDESXT|PR!'EUROTLX;IT0006771163;ASK_PRICE_1'">
+          <Data ss:Type="Number">819.18</Data>
+        </Cell>
+        <Cell ss:Index="7" ss:Formula="=DDESXT|PR!'EUROTLX;IT0006771163;ASK_QTY_1'">
+          <Data ss:Type="Number">21</Data>
+        </Cell>
+        <Cell ss:Index="8" ss:Formula="=DDESXT|PR!'EUROTLX;IT0006771163;MIN_PRICE'">
+          <Data ss:Type="Number">808.65</Data>
+        </Cell>
+        <Cell ss:Index="9" ss:Formula="=DDESXT|PR!'EUROTLX;IT0006771163;MAX_PRICE'">
+          <Data ss:Type="Number">816.07</Data>
+        </Cell>
+        <Cell ss:Index="10" ss:Formula="=DDESXT|PR!'EUROTLX;IT0006771163;UNDERLYING_DESCRIPTION'">
+          <Data ss:Type="String">
+          </Data>
+        </Cell>
+        <Cell ss:Index="11" ss:Formula="=DDESXT|PR!'EUROTLX;IT0006771163;ISIN_CODE'">
+          <Data ss:Type="String">IT0006771163</Data>
+        </Cell>
+        <Cell ss:Index="12" ss:Formula="=DDESXT|PR!'EUROTLX;IT0006771163;TIME_LAST'" ss:StyleID="Date_HH:mm:ss">
+          <Data ss:Type="DateTime">1899-12-31T10:08:51.502</Data>
+        </Cell>
+        <Cell ss:Index="13" ss:Formula="=DDESXT|PR!'EUROTLX;IT0006771163;CURRENCY'">
+          <Data ss:Type="String">EUR</Data>
+        </Cell>
+        <Cell ss:Index="14" ss:Formula="=DDESXT|PR!'EUROTLX;IT0006771163;COUNTERVALUE'">
+          <Data ss:Type="Number">0</Data>
+        </Cell>
+        <Cell ss:Index="15" ss:Formula="=DDESXT|PR!'EUROTLX;IT0006771163;MARKET_SYMBOL'">
+          <Data ss:Type="String">43\12441\1244476369</Data>
+        </Cell>
+        <Cell ss:Index="16" ss:Formula="=DDESXT|PR!'EUROTLX;IT0006771163;MARKET_DESCRIPTION'">
+          <Data ss:Type="String">EUROTLX</Data>
+        </Cell>
+        <Cell ss:Index="17" ss:Formula="=DDESXT|PR!'EUROTLX;IT0006771163;GROSS_INTERNAL_RATE_BID'">
+          <Data ss:Type="Number">0</Data>
+        </Cell>
+        <Cell ss:Index="18" ss:Formula="=DDESXT|PR!'EUROTLX;IT0006771163;GROSS_INTERNAL_RATE_LAST'">
+          <Data ss:Type="Number">0</Data>
+        </Cell>
+        <Cell ss:Index="19" ss:Formula="=DDESXT|PR!'EUROTLX;IT0006771163;UNDERLYING_ISIN'">
+          <Data ss:Type="String">
+          </Data>
+        </Cell>
+      </Row>
+      <Row>
+        <Cell ss:Index="1" ss:Formula="=DDESXT|PR!'EUROTLX;XS3369037182;DESCRIPTION'">
+          <Data ss:Type="String">Bar Exp Mps/spm/stlam/stmmi 20 120629</Data>
+        </Cell>
+        <Cell ss:Index="2" ss:Formula="=DDESXT|PR!'EUROTLX;XS3369037182;LAST'">
+          <Data ss:Type="Number">97.87</Data>
+        </Cell>
+        <Cell ss:Index="3" ss:Formula="=DDESXT|PR!'EUROTLX;XS3369037182;VARIATION'">
+          <Data ss:Type="Number">0.51</Data>
+        </Cell>
+        <Cell ss:Index="4" ss:Formula="=DDESXT|PR!'EUROTLX;XS3369037182;BID_QTY_1'">
+          <Data ss:Type="Number">5</Data>
+        </Cell>
+        <Cell ss:Index="5" ss:Formula="=DDESXT|PR!'EUROTLX;XS3369037182;BID_PRICE_1'">
+          <Data ss:Type="Number">97.02</Data>
+        </Cell>
+        <Cell ss:Index="6" ss:Formula="=DDESXT|PR!'EUROTLX;XS3369037182;ASK_PRICE_1'">
+          <Data ss:Type="Number">97.87</Data>
+        </Cell>
+        <Cell ss:Index="7" ss:Formula="=DDESXT|PR!'EUROTLX;XS3369037182;ASK_QTY_1'">
+          <Data ss:Type="Number">989</Data>
+        </Cell>
+        <Cell ss:Index="8" ss:Formula="=DDESXT|PR!'EUROTLX;XS3369037182;MIN_PRICE'">
+          <Data ss:Type="Number">97.29</Data>
+        </Cell>
+        <Cell ss:Index="9" ss:Formula="=DDESXT|PR!'EUROTLX;XS3369037182;MAX_PRICE'">
+          <Data ss:Type="Number">97.87</Data>
+        </Cell>
+        <Cell ss:Index="10" ss:Formula="=DDESXT|PR!'EUROTLX;XS3369037182;UNDERLYING_DESCRIPTION'">
+          <Data ss:Type="String">
+          </Data>
+        </Cell>
+        <Cell ss:Index="11" ss:Formula="=DDESXT|PR!'EUROTLX;XS3369037182;ISIN_CODE'">
+          <Data ss:Type="String">XS3369037182</Data>
+        </Cell>
+        <Cell ss:Index="12" ss:Formula="=DDESXT|PR!'EUROTLX;XS3369037182;TIME_LAST'" ss:StyleID="Date_HH:mm:ss">
+          <Data ss:Type="DateTime">1899-12-31T12:57:56.346</Data>
+        </Cell>
+        <Cell ss:Index="13" ss:Formula="=DDESXT|PR!'EUROTLX;XS3369037182;CURRENCY'">
+          <Data ss:Type="String">EUR</Data>
+        </Cell>
+        <Cell ss:Index="14" ss:Formula="=DDESXT|PR!'EUROTLX;XS3369037182;COUNTERVALUE'">
+          <Data ss:Type="Number">0</Data>
+        </Cell>
+        <Cell ss:Index="15" ss:Formula="=DDESXT|PR!'EUROTLX;XS3369037182;MARKET_SYMBOL'">
+          <Data ss:Type="String">43\12440\1244764421</Data>
+        </Cell>
+        <Cell ss:Index="16" ss:Formula="=DDESXT|PR!'EUROTLX;XS3369037182;MARKET_DESCRIPTION'">
+          <Data ss:Type="String">EUROTLX</Data>
+        </Cell>
+        <Cell ss:Index="17" ss:Formula="=DDESXT|PR!'EUROTLX;XS3369037182;GROSS_INTERNAL_RATE_BID'">
+          <Data ss:Type="Number">0</Data>
+        </Cell>
+        <Cell ss:Index="18" ss:Formula="=DDESXT|PR!'EUROTLX;XS3369037182;GROSS_INTERNAL_RATE_LAST'">
+          <Data ss:Type="Number">0</Data>
+        </Cell>
+        <Cell ss:Index="19" ss:Formula="=DDESXT|PR!'EUROTLX;XS3369037182;UNDERLYING_ISIN'">
+          <Data ss:Type="String">
+          </Data>
+        </Cell>
+      </Row>
+    </Table>
+  </Worksheet>
+</Workbook>

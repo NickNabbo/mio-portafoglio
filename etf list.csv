@@ -1,0 +1,4028 @@
+<?xml version="1.0"?>
+<?mso-application progid="Excel.Sheet"?>
+<Workbook xmlns="urn:schemas-microsoft-com:office:spreadsheet" xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:x="urn:schemas-microsoft-com:office:excel" xmlns:ss="urn:schemas-microsoft-com:office:spreadsheet" xmlns:html="http://www.w3.org/TR/REC-html40">
+  <DocumentProperties xmlns="urn:schemas-microsoft-com:office:office">
+    <Created>2026-06-11T14:55:20Z</Created>
+  </DocumentProperties>
+  <Styles>
+    <Style ss:ID="Header" ss:Name="Header">
+      <Alignment ss:Vertical="Bottom" ss:Horizontal="Center" />
+      <Font ss:Family="Swiss" ss:Bold="1" />
+    </Style>
+    <Style ss:ID="ShortDateStyle" ss:Name="ShortDateStyle">
+      <NumberFormat ss:Format="Short Date" />
+    </Style>
+    <Style ss:ID="LongDateStyle" ss:Name="LongDateStyle">
+      <NumberFormat ss:Format="Long Date" />
+    </Style>
+    <Style ss:ID="StandardTime" ss:Name="StandardTime">
+      <NumberFormat ss:Format="hh:mm:ss" />
+    </Style>
+    <Style ss:ID="Date_HH:mm:ss" ss:Name="Date_HH:mm:ss">
+      <NumberFormat ss:Format="HH:mm:ss" />
+    </Style>
+  </Styles>
+  <Worksheet ss:Name="Sheet1">
+    <Table ss:ExpandedColumnCount="78" ss:ExpandedRowCount="85">
+      <Row>
+        <Cell ss:StyleID="Header">
+          <Data ss:Type="String">Denominazione</Data>
+        </Cell>
+        <Cell ss:StyleID="Header">
+          <Data ss:Type="String">Ultimo</Data>
+        </Cell>
+        <Cell ss:StyleID="Header">
+          <Data ss:Type="String">Var.%</Data>
+        </Cell>
+        <Cell ss:StyleID="Header">
+          <Data ss:Type="String">Q.Den.</Data>
+        </Cell>
+        <Cell ss:StyleID="Header">
+          <Data ss:Type="String">Denaro</Data>
+        </Cell>
+        <Cell ss:StyleID="Header">
+          <Data ss:Type="String">Lettera</Data>
+        </Cell>
+        <Cell ss:StyleID="Header">
+          <Data ss:Type="String">Q.Let.</Data>
+        </Cell>
+        <Cell ss:StyleID="Header">
+          <Data ss:Type="String">Min</Data>
+        </Cell>
+        <Cell ss:StyleID="Header">
+          <Data ss:Type="String">Max</Data>
+        </Cell>
+        <Cell ss:StyleID="Header">
+          <Data ss:Type="String">Ora</Data>
+        </Cell>
+        <Cell ss:StyleID="Header">
+          <Data ss:Type="String">Divisa</Data>
+        </Cell>
+        <Cell ss:StyleID="Header">
+          <Data ss:Type="String">Controval.</Data>
+        </Cell>
+        <Cell ss:StyleID="Header">
+          <Data ss:Type="String">Mercato</Data>
+        </Cell>
+        <Cell ss:StyleID="Header">
+          <Data ss:Type="String">Simbolo mercato</Data>
+        </Cell>
+        <Cell ss:StyleID="Header">
+          <Data ss:Type="String">Isin</Data>
+        </Cell>
+      </Row>
+      <Row>
+        <Cell ss:Index="1" ss:Formula="=DDESXT|PR!'MTA;JEGA;DESCRIPTION'">
+          <Data ss:Type="String">Jpm Gl Eq Premium Inc Active Ucits Etf</Data>
+        </Cell>
+        <Cell ss:Index="2" ss:Formula="=DDESXT|PR!'MTA;JEGA;LAST'">
+          <Data ss:Type="Number">26.4450</Data>
+        </Cell>
+        <Cell ss:Index="3" ss:Formula="=DDESXT|PR!'MTA;JEGA;VARIATION'">
+          <Data ss:Type="Number">-0.11</Data>
+        </Cell>
+        <Cell ss:Index="4" ss:Formula="=DDESXT|PR!'MTA;JEGA;BID_QTY_1'">
+          <Data ss:Type="Number">998</Data>
+        </Cell>
+        <Cell ss:Index="5" ss:Formula="=DDESXT|PR!'MTA;JEGA;BID_PRICE_1'">
+          <Data ss:Type="Number">26.3600</Data>
+        </Cell>
+        <Cell ss:Index="6" ss:Formula="=DDESXT|PR!'MTA;JEGA;ASK_PRICE_1'">
+          <Data ss:Type="Number">26.4650</Data>
+        </Cell>
+        <Cell ss:Index="7" ss:Formula="=DDESXT|PR!'MTA;JEGA;ASK_QTY_1'">
+          <Data ss:Type="Number">485</Data>
+        </Cell>
+        <Cell ss:Index="8" ss:Formula="=DDESXT|PR!'MTA;JEGA;MIN_PRICE'">
+          <Data ss:Type="Number">26.3350</Data>
+        </Cell>
+        <Cell ss:Index="9" ss:Formula="=DDESXT|PR!'MTA;JEGA;MAX_PRICE'">
+          <Data ss:Type="Number">26.4450</Data>
+        </Cell>
+        <Cell ss:Index="10" ss:Formula="=DDESXT|PR!'MTA;JEGA;TIME_LAST'" ss:StyleID="Date_HH:mm:ss">
+          <Data ss:Type="DateTime">1899-12-31T14:13:20.948</Data>
+        </Cell>
+        <Cell ss:Index="11" ss:Formula="=DDESXT|PR!'MTA;JEGA;CURRENCY'">
+          <Data ss:Type="String">EUR</Data>
+        </Cell>
+        <Cell ss:Index="12" ss:Formula="=DDESXT|PR!'MTA;JEGA;COUNTERVALUE'">
+          <Data ss:Type="Number">88,119.22</Data>
+        </Cell>
+        <Cell ss:Index="13" ss:Formula="=DDESXT|PR!'MTA;JEGA;MARKET_DESCRIPTION'">
+          <Data ss:Type="String">Euronext Milan</Data>
+        </Cell>
+        <Cell ss:Index="14" ss:Formula="=DDESXT|PR!'MTA;JEGA;MARKET_SYMBOL'">
+          <Data ss:Type="String">1\12420\1243669803</Data>
+        </Cell>
+        <Cell ss:Index="15" ss:Formula="=DDESXT|PR!'MTA;JEGA;ISIN_CODE'">
+          <Data ss:Type="String">IE000WX7BVB0</Data>
+        </Cell>
+      </Row>
+      <Row>
+        <Cell ss:Index="1" ss:Formula="=DDESXT|PR!'MTA;XAIX;DESCRIPTION'">
+          <Data ss:Type="String">Xtrackers Art Intel &amp; Big Data Ucits Etf</Data>
+        </Cell>
+        <Cell ss:Index="2" ss:Formula="=DDESXT|PR!'MTA;XAIX;LAST'">
+          <Data ss:Type="Number">197.9700</Data>
+        </Cell>
+        <Cell ss:Index="3" ss:Formula="=DDESXT|PR!'MTA;XAIX;VARIATION'">
+          <Data ss:Type="Number">-0.23</Data>
+        </Cell>
+        <Cell ss:Index="4" ss:Formula="=DDESXT|PR!'MTA;XAIX;BID_QTY_1'">
+          <Data ss:Type="Number">260</Data>
+        </Cell>
+        <Cell ss:Index="5" ss:Formula="=DDESXT|PR!'MTA;XAIX;BID_PRICE_1'">
+          <Data ss:Type="Number">197.6600</Data>
+        </Cell>
+        <Cell ss:Index="6" ss:Formula="=DDESXT|PR!'MTA;XAIX;ASK_PRICE_1'">
+          <Data ss:Type="Number">197.9400</Data>
+        </Cell>
+        <Cell ss:Index="7" ss:Formula="=DDESXT|PR!'MTA;XAIX;ASK_QTY_1'">
+          <Data ss:Type="Number">260</Data>
+        </Cell>
+        <Cell ss:Index="8" ss:Formula="=DDESXT|PR!'MTA;XAIX;MIN_PRICE'">
+          <Data ss:Type="Number">197.0000</Data>
+        </Cell>
+        <Cell ss:Index="9" ss:Formula="=DDESXT|PR!'MTA;XAIX;MAX_PRICE'">
+          <Data ss:Type="Number">199.4100</Data>
+        </Cell>
+        <Cell ss:Index="10" ss:Formula="=DDESXT|PR!'MTA;XAIX;TIME_LAST'" ss:StyleID="Date_HH:mm:ss">
+          <Data ss:Type="DateTime">1899-12-31T14:52:56.977</Data>
+        </Cell>
+        <Cell ss:Index="11" ss:Formula="=DDESXT|PR!'MTA;XAIX;CURRENCY'">
+          <Data ss:Type="String">EUR</Data>
+        </Cell>
+        <Cell ss:Index="12" ss:Formula="=DDESXT|PR!'MTA;XAIX;COUNTERVALUE'">
+          <Data ss:Type="Number">1,748,053.07</Data>
+        </Cell>
+        <Cell ss:Index="13" ss:Formula="=DDESXT|PR!'MTA;XAIX;MARKET_DESCRIPTION'">
+          <Data ss:Type="String">Euronext Milan</Data>
+        </Cell>
+        <Cell ss:Index="14" ss:Formula="=DDESXT|PR!'MTA;XAIX;MARKET_SYMBOL'">
+          <Data ss:Type="String">1\12420\1243333044</Data>
+        </Cell>
+        <Cell ss:Index="15" ss:Formula="=DDESXT|PR!'MTA;XAIX;ISIN_CODE'">
+          <Data ss:Type="String">IE00BGV5VN51</Data>
+        </Cell>
+      </Row>
+      <Row>
+        <Cell ss:Index="1" ss:Formula="=DDESXT|PR!'XETRA;IB1T;DESCRIPTION'">
+          <Data ss:Type="String">Ishares Di.a. O.e.z. Btc</Data>
+        </Cell>
+        <Cell ss:Index="2" ss:Formula="=DDESXT|PR!'XETRA;IB1T;LAST'">
+          <Data ss:Type="Number">5.4520</Data>
+        </Cell>
+        <Cell ss:Index="3" ss:Formula="=DDESXT|PR!'XETRA;IB1T;VARIATION'">
+          <Data ss:Type="Number">1.36</Data>
+        </Cell>
+        <Cell ss:Index="4" ss:Formula="=DDESXT|PR!'XETRA;IB1T;BID_QTY_1'">
+          <Data ss:Type="Number">46,253</Data>
+        </Cell>
+        <Cell ss:Index="5" ss:Formula="=DDESXT|PR!'XETRA;IB1T;BID_PRICE_1'">
+          <Data ss:Type="Number">5.4530</Data>
+        </Cell>
+        <Cell ss:Index="6" ss:Formula="=DDESXT|PR!'XETRA;IB1T;ASK_PRICE_1'">
+          <Data ss:Type="Number">5.4640</Data>
+        </Cell>
+        <Cell ss:Index="7" ss:Formula="=DDESXT|PR!'XETRA;IB1T;ASK_QTY_1'">
+          <Data ss:Type="Number">686</Data>
+        </Cell>
+        <Cell ss:Index="8" ss:Formula="=DDESXT|PR!'XETRA;IB1T;MIN_PRICE'">
+          <Data ss:Type="Number">5.4080</Data>
+        </Cell>
+        <Cell ss:Index="9" ss:Formula="=DDESXT|PR!'XETRA;IB1T;MAX_PRICE'">
+          <Data ss:Type="Number">5.4640</Data>
+        </Cell>
+        <Cell ss:Index="10" ss:Formula="=DDESXT|PR!'XETRA;IB1T;TIME_LAST'" ss:StyleID="Date_HH:mm:ss">
+          <Data ss:Type="DateTime">1899-12-31T12:57:15.245</Data>
+        </Cell>
+        <Cell ss:Index="11" ss:Formula="=DDESXT|PR!'XETRA;IB1T;CURRENCY'">
+          <Data ss:Type="String">EUR</Data>
+        </Cell>
+        <Cell ss:Index="12" ss:Formula="=DDESXT|PR!'XETRA;IB1T;COUNTERVALUE'">
+          <Data ss:Type="Number">1,366,864.00</Data>
+        </Cell>
+        <Cell ss:Index="13" ss:Formula="=DDESXT|PR!'XETRA;IB1T;MARKET_DESCRIPTION'">
+          <Data ss:Type="String">XETRA</Data>
+        </Cell>
+        <Cell ss:Index="14" ss:Formula="=DDESXT|PR!'XETRA;IB1T;MARKET_SYMBOL'">
+          <Data ss:Type="String">P:IB1T</Data>
+        </Cell>
+        <Cell ss:Index="15" ss:Formula="=DDESXT|PR!'XETRA;IB1T;ISIN_CODE'">
+          <Data ss:Type="String">XS2940466316</Data>
+        </Cell>
+      </Row>
+      <Row>
+        <Cell ss:Index="1" ss:Formula="=DDESXT|PR!'XETRA;2BTC;DESCRIPTION'">
+          <Data ss:Type="String">21shares Bitcoin Etp Oe</Data>
+        </Cell>
+        <Cell ss:Index="2" ss:Formula="=DDESXT|PR!'XETRA;2BTC;LAST'">
+          <Data ss:Type="Number">18.0630</Data>
+        </Cell>
+        <Cell ss:Index="3" ss:Formula="=DDESXT|PR!'XETRA;2BTC;VARIATION'">
+          <Data ss:Type="Number">1.41</Data>
+        </Cell>
+        <Cell ss:Index="4" ss:Formula="=DDESXT|PR!'XETRA;2BTC;BID_QTY_1'">
+          <Data ss:Type="Number">321</Data>
+        </Cell>
+        <Cell ss:Index="5" ss:Formula="=DDESXT|PR!'XETRA;2BTC;BID_PRICE_1'">
+          <Data ss:Type="Number">18.0780</Data>
+        </Cell>
+        <Cell ss:Index="6" ss:Formula="=DDESXT|PR!'XETRA;2BTC;ASK_PRICE_1'">
+          <Data ss:Type="Number">18.0900</Data>
+        </Cell>
+        <Cell ss:Index="7" ss:Formula="=DDESXT|PR!'XETRA;2BTC;ASK_QTY_1'">
+          <Data ss:Type="Number">321</Data>
+        </Cell>
+        <Cell ss:Index="8" ss:Formula="=DDESXT|PR!'XETRA;2BTC;MIN_PRICE'">
+          <Data ss:Type="Number">17.9060</Data>
+        </Cell>
+        <Cell ss:Index="9" ss:Formula="=DDESXT|PR!'XETRA;2BTC;MAX_PRICE'">
+          <Data ss:Type="Number">18.0770</Data>
+        </Cell>
+        <Cell ss:Index="10" ss:Formula="=DDESXT|PR!'XETRA;2BTC;TIME_LAST'" ss:StyleID="Date_HH:mm:ss">
+          <Data ss:Type="DateTime">1899-12-31T12:57:02.855</Data>
+        </Cell>
+        <Cell ss:Index="11" ss:Formula="=DDESXT|PR!'XETRA;2BTC;CURRENCY'">
+          <Data ss:Type="String">EUR</Data>
+        </Cell>
+        <Cell ss:Index="12" ss:Formula="=DDESXT|PR!'XETRA;2BTC;COUNTERVALUE'">
+          <Data ss:Type="Number">1,057,220.00</Data>
+        </Cell>
+        <Cell ss:Index="13" ss:Formula="=DDESXT|PR!'XETRA;2BTC;MARKET_DESCRIPTION'">
+          <Data ss:Type="String">XETRA</Data>
+        </Cell>
+        <Cell ss:Index="14" ss:Formula="=DDESXT|PR!'XETRA;2BTC;MARKET_SYMBOL'">
+          <Data ss:Type="String">P:2BTC</Data>
+        </Cell>
+        <Cell ss:Index="15" ss:Formula="=DDESXT|PR!'XETRA;2BTC;ISIN_CODE'">
+          <Data ss:Type="String">CH0454664001</Data>
+        </Cell>
+      </Row>
+      <Row>
+        <Cell ss:Index="1" ss:Formula="=DDESXT|PR!'NYSE;VUG;DESCRIPTION'">
+          <Data ss:Type="String">Vanguard Index Funds Vanguard Growth Etf</Data>
+        </Cell>
+        <Cell ss:Index="2" ss:Formula="=DDESXT|PR!'NYSE;VUG;LAST'">
+          <Data ss:Type="Number">0</Data>
+        </Cell>
+        <Cell ss:Index="3" ss:Formula="=DDESXT|PR!'NYSE;VUG;VARIATION'">
+          <Data ss:Type="Number">0</Data>
+        </Cell>
+        <Cell ss:Index="4" ss:Formula="=DDESXT|PR!'NYSE;VUG;BID_QTY_1'">
+          <Data ss:Type="Number">0</Data>
+        </Cell>
+        <Cell ss:Index="5" ss:Formula="=DDESXT|PR!'NYSE;VUG;BID_PRICE_1'">
+          <Data ss:Type="Number">0</Data>
+        </Cell>
+        <Cell ss:Index="6" ss:Formula="=DDESXT|PR!'NYSE;VUG;ASK_PRICE_1'">
+          <Data ss:Type="Number">90.0000</Data>
+        </Cell>
+        <Cell ss:Index="7" ss:Formula="=DDESXT|PR!'NYSE;VUG;ASK_QTY_1'">
+          <Data ss:Type="Number">100</Data>
+        </Cell>
+        <Cell ss:Index="8" ss:Formula="=DDESXT|PR!'NYSE;VUG;MIN_PRICE'">
+          <Data ss:Type="Number">0</Data>
+        </Cell>
+        <Cell ss:Index="9" ss:Formula="=DDESXT|PR!'NYSE;VUG;MAX_PRICE'">
+          <Data ss:Type="Number">0</Data>
+        </Cell>
+        <Cell ss:Index="10" ss:Formula="=DDESXT|PR!'NYSE;VUG;TIME_LAST'" ss:StyleID="Date_HH:mm:ss">
+          <Data ss:Type="DateTime">1899-12-31T12:45:44.248</Data>
+        </Cell>
+        <Cell ss:Index="11" ss:Formula="=DDESXT|PR!'NYSE;VUG;CURRENCY'">
+          <Data ss:Type="String">USD</Data>
+        </Cell>
+        <Cell ss:Index="12" ss:Formula="=DDESXT|PR!'NYSE;VUG;COUNTERVALUE'">
+          <Data ss:Type="Number">243,142.00</Data>
+        </Cell>
+        <Cell ss:Index="13" ss:Formula="=DDESXT|PR!'NYSE;VUG;MARKET_DESCRIPTION'">
+          <Data ss:Type="String">NYSE</Data>
+        </Cell>
+        <Cell ss:Index="14" ss:Formula="=DDESXT|PR!'NYSE;VUG;MARKET_SYMBOL'">
+          <Data ss:Type="String">VUG</Data>
+        </Cell>
+        <Cell ss:Index="15" ss:Formula="=DDESXT|PR!'NYSE;VUG;ISIN_CODE'">
+          <Data ss:Type="String">US9229087369</Data>
+        </Cell>
+      </Row>
+      <Row>
+        <Cell ss:Index="1" ss:Formula="=DDESXT|PR!'XETRA;QDVA;DESCRIPTION'">
+          <Data ss:Type="String">Ishsiv-e.msci Usa M.f.dla</Data>
+        </Cell>
+        <Cell ss:Index="2" ss:Formula="=DDESXT|PR!'XETRA;QDVA;LAST'">
+          <Data ss:Type="Number">18.7420</Data>
+        </Cell>
+        <Cell ss:Index="3" ss:Formula="=DDESXT|PR!'XETRA;QDVA;VARIATION'">
+          <Data ss:Type="Number">1.41</Data>
+        </Cell>
+        <Cell ss:Index="4" ss:Formula="=DDESXT|PR!'XETRA;QDVA;BID_QTY_1'">
+          <Data ss:Type="Number">533</Data>
+        </Cell>
+        <Cell ss:Index="5" ss:Formula="=DDESXT|PR!'XETRA;QDVA;BID_PRICE_1'">
+          <Data ss:Type="Number">18.7520</Data>
+        </Cell>
+        <Cell ss:Index="6" ss:Formula="=DDESXT|PR!'XETRA;QDVA;ASK_PRICE_1'">
+          <Data ss:Type="Number">18.7640</Data>
+        </Cell>
+        <Cell ss:Index="7" ss:Formula="=DDESXT|PR!'XETRA;QDVA;ASK_QTY_1'">
+          <Data ss:Type="Number">1,034</Data>
+        </Cell>
+        <Cell ss:Index="8" ss:Formula="=DDESXT|PR!'XETRA;QDVA;MIN_PRICE'">
+          <Data ss:Type="Number">18.5940</Data>
+        </Cell>
+        <Cell ss:Index="9" ss:Formula="=DDESXT|PR!'XETRA;QDVA;MAX_PRICE'">
+          <Data ss:Type="Number">18.7560</Data>
+        </Cell>
+        <Cell ss:Index="10" ss:Formula="=DDESXT|PR!'XETRA;QDVA;TIME_LAST'" ss:StyleID="Date_HH:mm:ss">
+          <Data ss:Type="DateTime">1899-12-31T12:10:14.342</Data>
+        </Cell>
+        <Cell ss:Index="11" ss:Formula="=DDESXT|PR!'XETRA;QDVA;CURRENCY'">
+          <Data ss:Type="String">EUR</Data>
+        </Cell>
+        <Cell ss:Index="12" ss:Formula="=DDESXT|PR!'XETRA;QDVA;COUNTERVALUE'">
+          <Data ss:Type="Number">597,519.00</Data>
+        </Cell>
+        <Cell ss:Index="13" ss:Formula="=DDESXT|PR!'XETRA;QDVA;MARKET_DESCRIPTION'">
+          <Data ss:Type="String">XETRA</Data>
+        </Cell>
+        <Cell ss:Index="14" ss:Formula="=DDESXT|PR!'XETRA;QDVA;MARKET_SYMBOL'">
+          <Data ss:Type="String">E:QDVA</Data>
+        </Cell>
+        <Cell ss:Index="15" ss:Formula="=DDESXT|PR!'XETRA;QDVA;ISIN_CODE'">
+          <Data ss:Type="String">IE00BD1F4N50</Data>
+        </Cell>
+      </Row>
+      <Row>
+        <Cell ss:Index="1" ss:Formula="=DDESXT|PR!'MTA;XDWT;DESCRIPTION'">
+          <Data ss:Type="String">Xtrackers Msci World Infor Tec Ucits Etf</Data>
+        </Cell>
+        <Cell ss:Index="2" ss:Formula="=DDESXT|PR!'MTA;XDWT;LAST'">
+          <Data ss:Type="Number">117.6300</Data>
+        </Cell>
+        <Cell ss:Index="3" ss:Formula="=DDESXT|PR!'MTA;XDWT;VARIATION'">
+          <Data ss:Type="Number">-0.02</Data>
+        </Cell>
+        <Cell ss:Index="4" ss:Formula="=DDESXT|PR!'MTA;XDWT;BID_QTY_1'">
+          <Data ss:Type="Number">450</Data>
+        </Cell>
+        <Cell ss:Index="5" ss:Formula="=DDESXT|PR!'MTA;XDWT;BID_PRICE_1'">
+          <Data ss:Type="Number">117.8200</Data>
+        </Cell>
+        <Cell ss:Index="6" ss:Formula="=DDESXT|PR!'MTA;XDWT;ASK_PRICE_1'">
+          <Data ss:Type="Number">117.9500</Data>
+        </Cell>
+        <Cell ss:Index="7" ss:Formula="=DDESXT|PR!'MTA;XDWT;ASK_QTY_1'">
+          <Data ss:Type="Number">565</Data>
+        </Cell>
+        <Cell ss:Index="8" ss:Formula="=DDESXT|PR!'MTA;XDWT;MIN_PRICE'">
+          <Data ss:Type="Number">117.5000</Data>
+        </Cell>
+        <Cell ss:Index="9" ss:Formula="=DDESXT|PR!'MTA;XDWT;MAX_PRICE'">
+          <Data ss:Type="Number">118.6600</Data>
+        </Cell>
+        <Cell ss:Index="10" ss:Formula="=DDESXT|PR!'MTA;XDWT;TIME_LAST'" ss:StyleID="Date_HH:mm:ss">
+          <Data ss:Type="DateTime">1899-12-31T14:36:41.908</Data>
+        </Cell>
+        <Cell ss:Index="11" ss:Formula="=DDESXT|PR!'MTA;XDWT;CURRENCY'">
+          <Data ss:Type="String">EUR</Data>
+        </Cell>
+        <Cell ss:Index="12" ss:Formula="=DDESXT|PR!'MTA;XDWT;COUNTERVALUE'">
+          <Data ss:Type="Number">2,368,138.67</Data>
+        </Cell>
+        <Cell ss:Index="13" ss:Formula="=DDESXT|PR!'MTA;XDWT;MARKET_DESCRIPTION'">
+          <Data ss:Type="String">Euronext Milan</Data>
+        </Cell>
+        <Cell ss:Index="14" ss:Formula="=DDESXT|PR!'MTA;XDWT;MARKET_SYMBOL'">
+          <Data ss:Type="String">1\12420\1243325732</Data>
+        </Cell>
+        <Cell ss:Index="15" ss:Formula="=DDESXT|PR!'MTA;XDWT;ISIN_CODE'">
+          <Data ss:Type="String">IE00BM67HT60</Data>
+        </Cell>
+      </Row>
+      <Row>
+        <Cell ss:Index="1" ss:Formula="=DDESXT|PR!'MTA;CINA;DESCRIPTION'">
+          <Data ss:Type="String">Amundi Msci China Esg Selection Extra Ucits Etf Acc</Data>
+        </Cell>
+        <Cell ss:Index="2" ss:Formula="=DDESXT|PR!'MTA;CINA;LAST'">
+          <Data ss:Type="Number">99.0500</Data>
+        </Cell>
+        <Cell ss:Index="3" ss:Formula="=DDESXT|PR!'MTA;CINA;VARIATION'">
+          <Data ss:Type="Number">-1.82</Data>
+        </Cell>
+        <Cell ss:Index="4" ss:Formula="=DDESXT|PR!'MTA;CINA;BID_QTY_1'">
+          <Data ss:Type="Number">525</Data>
+        </Cell>
+        <Cell ss:Index="5" ss:Formula="=DDESXT|PR!'MTA;CINA;BID_PRICE_1'">
+          <Data ss:Type="Number">98.9100</Data>
+        </Cell>
+        <Cell ss:Index="6" ss:Formula="=DDESXT|PR!'MTA;CINA;ASK_PRICE_1'">
+          <Data ss:Type="Number">99.0500</Data>
+        </Cell>
+        <Cell ss:Index="7" ss:Formula="=DDESXT|PR!'MTA;CINA;ASK_QTY_1'">
+          <Data ss:Type="Number">525</Data>
+        </Cell>
+        <Cell ss:Index="8" ss:Formula="=DDESXT|PR!'MTA;CINA;MIN_PRICE'">
+          <Data ss:Type="Number">98.8900</Data>
+        </Cell>
+        <Cell ss:Index="9" ss:Formula="=DDESXT|PR!'MTA;CINA;MAX_PRICE'">
+          <Data ss:Type="Number">99.3200</Data>
+        </Cell>
+        <Cell ss:Index="10" ss:Formula="=DDESXT|PR!'MTA;CINA;TIME_LAST'" ss:StyleID="Date_HH:mm:ss">
+          <Data ss:Type="DateTime">1899-12-31T14:50:15.467</Data>
+        </Cell>
+        <Cell ss:Index="11" ss:Formula="=DDESXT|PR!'MTA;CINA;CURRENCY'">
+          <Data ss:Type="String">EUR</Data>
+        </Cell>
+        <Cell ss:Index="12" ss:Formula="=DDESXT|PR!'MTA;CINA;COUNTERVALUE'">
+          <Data ss:Type="Number">71,072.58</Data>
+        </Cell>
+        <Cell ss:Index="13" ss:Formula="=DDESXT|PR!'MTA;CINA;MARKET_DESCRIPTION'">
+          <Data ss:Type="String">Euronext Milan</Data>
+        </Cell>
+        <Cell ss:Index="14" ss:Formula="=DDESXT|PR!'MTA;CINA;MARKET_SYMBOL'">
+          <Data ss:Type="String">1\12420\1243340737</Data>
+        </Cell>
+        <Cell ss:Index="15" ss:Formula="=DDESXT|PR!'MTA;CINA;ISIN_CODE'">
+          <Data ss:Type="String">LU1900068914</Data>
+        </Cell>
+      </Row>
+      <Row>
+        <Cell ss:Index="1" ss:Formula="=DDESXT|PR!'MTA;IWMO;DESCRIPTION'">
+          <Data ss:Type="String">Ishares Edg Msci Wl Mo Fac Ucits Etf Acc</Data>
+        </Cell>
+        <Cell ss:Index="2" ss:Formula="=DDESXT|PR!'MTA;IWMO;LAST'">
+          <Data ss:Type="Number">98.7800</Data>
+        </Cell>
+        <Cell ss:Index="3" ss:Formula="=DDESXT|PR!'MTA;IWMO;VARIATION'">
+          <Data ss:Type="Number">0.82</Data>
+        </Cell>
+        <Cell ss:Index="4" ss:Formula="=DDESXT|PR!'MTA;IWMO;BID_QTY_1'">
+          <Data ss:Type="Number">21</Data>
+        </Cell>
+        <Cell ss:Index="5" ss:Formula="=DDESXT|PR!'MTA;IWMO;BID_PRICE_1'">
+          <Data ss:Type="Number">99.0400</Data>
+        </Cell>
+        <Cell ss:Index="6" ss:Formula="=DDESXT|PR!'MTA;IWMO;ASK_PRICE_1'">
+          <Data ss:Type="Number">99.1700</Data>
+        </Cell>
+        <Cell ss:Index="7" ss:Formula="=DDESXT|PR!'MTA;IWMO;ASK_QTY_1'">
+          <Data ss:Type="Number">100</Data>
+        </Cell>
+        <Cell ss:Index="8" ss:Formula="=DDESXT|PR!'MTA;IWMO;MIN_PRICE'">
+          <Data ss:Type="Number">98.5800</Data>
+        </Cell>
+        <Cell ss:Index="9" ss:Formula="=DDESXT|PR!'MTA;IWMO;MAX_PRICE'">
+          <Data ss:Type="Number">99.5500</Data>
+        </Cell>
+        <Cell ss:Index="10" ss:Formula="=DDESXT|PR!'MTA;IWMO;TIME_LAST'" ss:StyleID="Date_HH:mm:ss">
+          <Data ss:Type="DateTime">1899-12-31T14:33:04.993</Data>
+        </Cell>
+        <Cell ss:Index="11" ss:Formula="=DDESXT|PR!'MTA;IWMO;CURRENCY'">
+          <Data ss:Type="String">EUR</Data>
+        </Cell>
+        <Cell ss:Index="12" ss:Formula="=DDESXT|PR!'MTA;IWMO;COUNTERVALUE'">
+          <Data ss:Type="Number">652,386.02</Data>
+        </Cell>
+        <Cell ss:Index="13" ss:Formula="=DDESXT|PR!'MTA;IWMO;MARKET_DESCRIPTION'">
+          <Data ss:Type="String">Euronext Milan</Data>
+        </Cell>
+        <Cell ss:Index="14" ss:Formula="=DDESXT|PR!'MTA;IWMO;MARKET_SYMBOL'">
+          <Data ss:Type="String">1\12420\1243316619</Data>
+        </Cell>
+        <Cell ss:Index="15" ss:Formula="=DDESXT|PR!'MTA;IWMO;ISIN_CODE'">
+          <Data ss:Type="String">IE00BP3QZ825</Data>
+        </Cell>
+      </Row>
+      <Row>
+        <Cell ss:Index="1" ss:Formula="=DDESXT|PR!'MTA;NDIA;DESCRIPTION'">
+          <Data ss:Type="String">Ishares Msci India Ucits Etf</Data>
+        </Cell>
+        <Cell ss:Index="2" ss:Formula="=DDESXT|PR!'MTA;NDIA;LAST'">
+          <Data ss:Type="Number">7.1930</Data>
+        </Cell>
+        <Cell ss:Index="3" ss:Formula="=DDESXT|PR!'MTA;NDIA;VARIATION'">
+          <Data ss:Type="Number">-1.17</Data>
+        </Cell>
+        <Cell ss:Index="4" ss:Formula="=DDESXT|PR!'MTA;NDIA;BID_QTY_1'">
+          <Data ss:Type="Number">2,504</Data>
+        </Cell>
+        <Cell ss:Index="5" ss:Formula="=DDESXT|PR!'MTA;NDIA;BID_PRICE_1'">
+          <Data ss:Type="Number">7.1880</Data>
+        </Cell>
+        <Cell ss:Index="6" ss:Formula="=DDESXT|PR!'MTA;NDIA;ASK_PRICE_1'">
+          <Data ss:Type="Number">7.1970</Data>
+        </Cell>
+        <Cell ss:Index="7" ss:Formula="=DDESXT|PR!'MTA;NDIA;ASK_QTY_1'">
+          <Data ss:Type="Number">2,748</Data>
+        </Cell>
+        <Cell ss:Index="8" ss:Formula="=DDESXT|PR!'MTA;NDIA;MIN_PRICE'">
+          <Data ss:Type="Number">7.1930</Data>
+        </Cell>
+        <Cell ss:Index="9" ss:Formula="=DDESXT|PR!'MTA;NDIA;MAX_PRICE'">
+          <Data ss:Type="Number">7.2500</Data>
+        </Cell>
+        <Cell ss:Index="10" ss:Formula="=DDESXT|PR!'MTA;NDIA;TIME_LAST'" ss:StyleID="Date_HH:mm:ss">
+          <Data ss:Type="DateTime">1899-12-31T14:38:32.096</Data>
+        </Cell>
+        <Cell ss:Index="11" ss:Formula="=DDESXT|PR!'MTA;NDIA;CURRENCY'">
+          <Data ss:Type="String">EUR</Data>
+        </Cell>
+        <Cell ss:Index="12" ss:Formula="=DDESXT|PR!'MTA;NDIA;COUNTERVALUE'">
+          <Data ss:Type="Number">230,128.07</Data>
+        </Cell>
+        <Cell ss:Index="13" ss:Formula="=DDESXT|PR!'MTA;NDIA;MARKET_DESCRIPTION'">
+          <Data ss:Type="String">Euronext Milan</Data>
+        </Cell>
+        <Cell ss:Index="14" ss:Formula="=DDESXT|PR!'MTA;NDIA;MARKET_SYMBOL'">
+          <Data ss:Type="String">1\12420\1244080568</Data>
+        </Cell>
+        <Cell ss:Index="15" ss:Formula="=DDESXT|PR!'MTA;NDIA;ISIN_CODE'">
+          <Data ss:Type="String">IE00BZCQB185</Data>
+        </Cell>
+      </Row>
+      <Row>
+        <Cell ss:Index="1" ss:Formula="=DDESXT|PR!'MTA;CSSPX;DESCRIPTION'">
+          <Data ss:Type="String">Ishares Core S&amp;p 500 Ucits Etf Usd Acc</Data>
+        </Cell>
+        <Cell ss:Index="2" ss:Formula="=DDESXT|PR!'MTA;CSSPX;LAST'">
+          <Data ss:Type="Number">681.5700</Data>
+        </Cell>
+        <Cell ss:Index="3" ss:Formula="=DDESXT|PR!'MTA;CSSPX;VARIATION'">
+          <Data ss:Type="Number">-0.07</Data>
+        </Cell>
+        <Cell ss:Index="4" ss:Formula="=DDESXT|PR!'MTA;CSSPX;BID_QTY_1'">
+          <Data ss:Type="Number">138</Data>
+        </Cell>
+        <Cell ss:Index="5" ss:Formula="=DDESXT|PR!'MTA;CSSPX;BID_PRICE_1'">
+          <Data ss:Type="Number">681.2900</Data>
+        </Cell>
+        <Cell ss:Index="6" ss:Formula="=DDESXT|PR!'MTA;CSSPX;ASK_PRICE_1'">
+          <Data ss:Type="Number">681.6900</Data>
+        </Cell>
+        <Cell ss:Index="7" ss:Formula="=DDESXT|PR!'MTA;CSSPX;ASK_QTY_1'">
+          <Data ss:Type="Number">135</Data>
+        </Cell>
+        <Cell ss:Index="8" ss:Formula="=DDESXT|PR!'MTA;CSSPX;MIN_PRICE'">
+          <Data ss:Type="Number">680.6800</Data>
+        </Cell>
+        <Cell ss:Index="9" ss:Formula="=DDESXT|PR!'MTA;CSSPX;MAX_PRICE'">
+          <Data ss:Type="Number">684.1000</Data>
+        </Cell>
+        <Cell ss:Index="10" ss:Formula="=DDESXT|PR!'MTA;CSSPX;TIME_LAST'" ss:StyleID="Date_HH:mm:ss">
+          <Data ss:Type="DateTime">1899-12-31T14:51:17.332</Data>
+        </Cell>
+        <Cell ss:Index="11" ss:Formula="=DDESXT|PR!'MTA;CSSPX;CURRENCY'">
+          <Data ss:Type="String">EUR</Data>
+        </Cell>
+        <Cell ss:Index="12" ss:Formula="=DDESXT|PR!'MTA;CSSPX;COUNTERVALUE'">
+          <Data ss:Type="Number">6,133,414.69</Data>
+        </Cell>
+        <Cell ss:Index="13" ss:Formula="=DDESXT|PR!'MTA;CSSPX;MARKET_DESCRIPTION'">
+          <Data ss:Type="String">Euronext Milan</Data>
+        </Cell>
+        <Cell ss:Index="14" ss:Formula="=DDESXT|PR!'MTA;CSSPX;MARKET_SYMBOL'">
+          <Data ss:Type="String">1\12420\1243340815</Data>
+        </Cell>
+        <Cell ss:Index="15" ss:Formula="=DDESXT|PR!'MTA;CSSPX;ISIN_CODE'">
+          <Data ss:Type="String">IE00B5BMR087</Data>
+        </Cell>
+      </Row>
+      <Row>
+        <Cell ss:Index="1" ss:Formula="=DDESXT|PR!'MTA;SP5A;DESCRIPTION'">
+          <Data ss:Type="String">State Street Spdr S&amp;p 500 Ucits Etf (acc)</Data>
+        </Cell>
+        <Cell ss:Index="2" ss:Formula="=DDESXT|PR!'MTA;SP5A;LAST'">
+          <Data ss:Type="Number">15.6340</Data>
+        </Cell>
+        <Cell ss:Index="3" ss:Formula="=DDESXT|PR!'MTA;SP5A;VARIATION'">
+          <Data ss:Type="Number">-0.19</Data>
+        </Cell>
+        <Cell ss:Index="4" ss:Formula="=DDESXT|PR!'MTA;SP5A;BID_QTY_1'">
+          <Data ss:Type="Number">2,507</Data>
+        </Cell>
+        <Cell ss:Index="5" ss:Formula="=DDESXT|PR!'MTA;SP5A;BID_PRICE_1'">
+          <Data ss:Type="Number">15.6400</Data>
+        </Cell>
+        <Cell ss:Index="6" ss:Formula="=DDESXT|PR!'MTA;SP5A;ASK_PRICE_1'">
+          <Data ss:Type="Number">15.6480</Data>
+        </Cell>
+        <Cell ss:Index="7" ss:Formula="=DDESXT|PR!'MTA;SP5A;ASK_QTY_1'">
+          <Data ss:Type="Number">5,250</Data>
+        </Cell>
+        <Cell ss:Index="8" ss:Formula="=DDESXT|PR!'MTA;SP5A;MIN_PRICE'">
+          <Data ss:Type="Number">15.6320</Data>
+        </Cell>
+        <Cell ss:Index="9" ss:Formula="=DDESXT|PR!'MTA;SP5A;MAX_PRICE'">
+          <Data ss:Type="Number">15.7040</Data>
+        </Cell>
+        <Cell ss:Index="10" ss:Formula="=DDESXT|PR!'MTA;SP5A;TIME_LAST'" ss:StyleID="Date_HH:mm:ss">
+          <Data ss:Type="DateTime">1899-12-31T14:41:15.031</Data>
+        </Cell>
+        <Cell ss:Index="11" ss:Formula="=DDESXT|PR!'MTA;SP5A;CURRENCY'">
+          <Data ss:Type="String">EUR</Data>
+        </Cell>
+        <Cell ss:Index="12" ss:Formula="=DDESXT|PR!'MTA;SP5A;COUNTERVALUE'">
+          <Data ss:Type="Number">222,849.20</Data>
+        </Cell>
+        <Cell ss:Index="13" ss:Formula="=DDESXT|PR!'MTA;SP5A;MARKET_DESCRIPTION'">
+          <Data ss:Type="String">Euronext Milan</Data>
+        </Cell>
+        <Cell ss:Index="14" ss:Formula="=DDESXT|PR!'MTA;SP5A;MARKET_SYMBOL'">
+          <Data ss:Type="String">1\12420\1243633927</Data>
+        </Cell>
+        <Cell ss:Index="15" ss:Formula="=DDESXT|PR!'MTA;SP5A;ISIN_CODE'">
+          <Data ss:Type="String">IE000XZSV718</Data>
+        </Cell>
+      </Row>
+      <Row>
+        <Cell ss:Index="1" ss:Formula="=DDESXT|PR!'MTA;IHYG;DESCRIPTION'">
+          <Data ss:Type="String">Ishares High Yld Corp Ucits Etf Dist</Data>
+        </Cell>
+        <Cell ss:Index="2" ss:Formula="=DDESXT|PR!'MTA;IHYG;LAST'">
+          <Data ss:Type="Number">91.6100</Data>
+        </Cell>
+        <Cell ss:Index="3" ss:Formula="=DDESXT|PR!'MTA;IHYG;VARIATION'">
+          <Data ss:Type="Number">-0.01</Data>
+        </Cell>
+        <Cell ss:Index="4" ss:Formula="=DDESXT|PR!'MTA;IHYG;BID_QTY_1'">
+          <Data ss:Type="Number">395</Data>
+        </Cell>
+        <Cell ss:Index="5" ss:Formula="=DDESXT|PR!'MTA;IHYG;BID_PRICE_1'">
+          <Data ss:Type="Number">91.5700</Data>
+        </Cell>
+        <Cell ss:Index="6" ss:Formula="=DDESXT|PR!'MTA;IHYG;ASK_PRICE_1'">
+          <Data ss:Type="Number">91.6300</Data>
+        </Cell>
+        <Cell ss:Index="7" ss:Formula="=DDESXT|PR!'MTA;IHYG;ASK_QTY_1'">
+          <Data ss:Type="Number">437</Data>
+        </Cell>
+        <Cell ss:Index="8" ss:Formula="=DDESXT|PR!'MTA;IHYG;MIN_PRICE'">
+          <Data ss:Type="Number">91.4500</Data>
+        </Cell>
+        <Cell ss:Index="9" ss:Formula="=DDESXT|PR!'MTA;IHYG;MAX_PRICE'">
+          <Data ss:Type="Number">91.6700</Data>
+        </Cell>
+        <Cell ss:Index="10" ss:Formula="=DDESXT|PR!'MTA;IHYG;TIME_LAST'" ss:StyleID="Date_HH:mm:ss">
+          <Data ss:Type="DateTime">1899-12-31T14:46:38.205</Data>
+        </Cell>
+        <Cell ss:Index="11" ss:Formula="=DDESXT|PR!'MTA;IHYG;CURRENCY'">
+          <Data ss:Type="String">EUR</Data>
+        </Cell>
+        <Cell ss:Index="12" ss:Formula="=DDESXT|PR!'MTA;IHYG;COUNTERVALUE'">
+          <Data ss:Type="Number">794,789.93</Data>
+        </Cell>
+        <Cell ss:Index="13" ss:Formula="=DDESXT|PR!'MTA;IHYG;MARKET_DESCRIPTION'">
+          <Data ss:Type="String">Euronext Milan</Data>
+        </Cell>
+        <Cell ss:Index="14" ss:Formula="=DDESXT|PR!'MTA;IHYG;MARKET_SYMBOL'">
+          <Data ss:Type="String">1\12420\1243316524</Data>
+        </Cell>
+        <Cell ss:Index="15" ss:Formula="=DDESXT|PR!'MTA;IHYG;ISIN_CODE'">
+          <Data ss:Type="String">IE00B66F4759</Data>
+        </Cell>
+      </Row>
+      <Row>
+        <Cell ss:Index="1" ss:Formula="=DDESXT|PR!'MTA;XHYG;DESCRIPTION'">
+          <Data ss:Type="String">Xtrack Ii Eur Hi Yld Corp Bond Ucits Etf</Data>
+        </Cell>
+        <Cell ss:Index="2" ss:Formula="=DDESXT|PR!'MTA;XHYG;LAST'">
+          <Data ss:Type="Number">15.7295</Data>
+        </Cell>
+        <Cell ss:Index="3" ss:Formula="=DDESXT|PR!'MTA;XHYG;VARIATION'">
+          <Data ss:Type="Number">0.00</Data>
+        </Cell>
+        <Cell ss:Index="4" ss:Formula="=DDESXT|PR!'MTA;XHYG;BID_QTY_1'">
+          <Data ss:Type="Number">7,045</Data>
+        </Cell>
+        <Cell ss:Index="5" ss:Formula="=DDESXT|PR!'MTA;XHYG;BID_PRICE_1'">
+          <Data ss:Type="Number">15.7295</Data>
+        </Cell>
+        <Cell ss:Index="6" ss:Formula="=DDESXT|PR!'MTA;XHYG;ASK_PRICE_1'">
+          <Data ss:Type="Number">15.7540</Data>
+        </Cell>
+        <Cell ss:Index="7" ss:Formula="=DDESXT|PR!'MTA;XHYG;ASK_QTY_1'">
+          <Data ss:Type="Number">120</Data>
+        </Cell>
+        <Cell ss:Index="8" ss:Formula="=DDESXT|PR!'MTA;XHYG;MIN_PRICE'">
+          <Data ss:Type="Number">15.7295</Data>
+        </Cell>
+        <Cell ss:Index="9" ss:Formula="=DDESXT|PR!'MTA;XHYG;MAX_PRICE'">
+          <Data ss:Type="Number">15.7555</Data>
+        </Cell>
+        <Cell ss:Index="10" ss:Formula="=DDESXT|PR!'MTA;XHYG;TIME_LAST'" ss:StyleID="Date_HH:mm:ss">
+          <Data ss:Type="DateTime">1899-12-31T14:53:45.872</Data>
+        </Cell>
+        <Cell ss:Index="11" ss:Formula="=DDESXT|PR!'MTA;XHYG;CURRENCY'">
+          <Data ss:Type="String">EUR</Data>
+        </Cell>
+        <Cell ss:Index="12" ss:Formula="=DDESXT|PR!'MTA;XHYG;COUNTERVALUE'">
+          <Data ss:Type="Number">1,633,275.66</Data>
+        </Cell>
+        <Cell ss:Index="13" ss:Formula="=DDESXT|PR!'MTA;XHYG;MARKET_DESCRIPTION'">
+          <Data ss:Type="String">Euronext Milan</Data>
+        </Cell>
+        <Cell ss:Index="14" ss:Formula="=DDESXT|PR!'MTA;XHYG;MARKET_SYMBOL'">
+          <Data ss:Type="String">1\12420\1243316604</Data>
+        </Cell>
+        <Cell ss:Index="15" ss:Formula="=DDESXT|PR!'MTA;XHYG;ISIN_CODE'">
+          <Data ss:Type="String">LU1109942653</Data>
+        </Cell>
+      </Row>
+      <Row>
+        <Cell ss:Index="1" ss:Formula="=DDESXT|PR!'NYSE;CPSM;DESCRIPTION'">
+          <Data ss:Type="String">Calamos S&amp;p 500 Structured Alt Protection Etf May</Data>
+        </Cell>
+        <Cell ss:Index="2" ss:Formula="=DDESXT|PR!'NYSE;CPSM;LAST'">
+          <Data ss:Type="Number">0</Data>
+        </Cell>
+        <Cell ss:Index="3" ss:Formula="=DDESXT|PR!'NYSE;CPSM;VARIATION'">
+          <Data ss:Type="Number">0</Data>
+        </Cell>
+        <Cell ss:Index="4" ss:Formula="=DDESXT|PR!'NYSE;CPSM;BID_QTY_1'">
+          <Data ss:Type="Number">0</Data>
+        </Cell>
+        <Cell ss:Index="5" ss:Formula="=DDESXT|PR!'NYSE;CPSM;BID_PRICE_1'">
+          <Data ss:Type="Number">0</Data>
+        </Cell>
+        <Cell ss:Index="6" ss:Formula="=DDESXT|PR!'NYSE;CPSM;ASK_PRICE_1'">
+          <Data ss:Type="Number">0</Data>
+        </Cell>
+        <Cell ss:Index="7" ss:Formula="=DDESXT|PR!'NYSE;CPSM;ASK_QTY_1'">
+          <Data ss:Type="Number">0</Data>
+        </Cell>
+        <Cell ss:Index="8" ss:Formula="=DDESXT|PR!'NYSE;CPSM;MIN_PRICE'">
+          <Data ss:Type="Number">0</Data>
+        </Cell>
+        <Cell ss:Index="9" ss:Formula="=DDESXT|PR!'NYSE;CPSM;MAX_PRICE'">
+          <Data ss:Type="Number">0</Data>
+        </Cell>
+        <Cell ss:Index="10" ss:Formula="=DDESXT|PR!'NYSE;CPSM;TIME_LAST'">
+          <Data ss:Type="String">
+          </Data>
+        </Cell>
+        <Cell ss:Index="11" ss:Formula="=DDESXT|PR!'NYSE;CPSM;CURRENCY'">
+          <Data ss:Type="String">USD</Data>
+        </Cell>
+        <Cell ss:Index="12" ss:Formula="=DDESXT|PR!'NYSE;CPSM;COUNTERVALUE'">
+          <Data ss:Type="Number">0</Data>
+        </Cell>
+        <Cell ss:Index="13" ss:Formula="=DDESXT|PR!'NYSE;CPSM;MARKET_DESCRIPTION'">
+          <Data ss:Type="String">NYSE</Data>
+        </Cell>
+        <Cell ss:Index="14" ss:Formula="=DDESXT|PR!'NYSE;CPSM;MARKET_SYMBOL'">
+          <Data ss:Type="String">CPSM</Data>
+        </Cell>
+        <Cell ss:Index="15" ss:Formula="=DDESXT|PR!'NYSE;CPSM;ISIN_CODE'">
+          <Data ss:Type="String">US12811T6055</Data>
+        </Cell>
+      </Row>
+      <Row>
+        <Cell ss:Index="1" ss:Formula="=DDESXT|PR!'MTA;FXC;DESCRIPTION'">
+          <Data ss:Type="String">Ishares China Large Cap Ucits Etf Dist</Data>
+        </Cell>
+        <Cell ss:Index="2" ss:Formula="=DDESXT|PR!'MTA;FXC;LAST'">
+          <Data ss:Type="Number">85.4900</Data>
+        </Cell>
+        <Cell ss:Index="3" ss:Formula="=DDESXT|PR!'MTA;FXC;VARIATION'">
+          <Data ss:Type="Number">-1.33</Data>
+        </Cell>
+        <Cell ss:Index="4" ss:Formula="=DDESXT|PR!'MTA;FXC;BID_QTY_1'">
+          <Data ss:Type="Number">600</Data>
+        </Cell>
+        <Cell ss:Index="5" ss:Formula="=DDESXT|PR!'MTA;FXC;BID_PRICE_1'">
+          <Data ss:Type="Number">85.5400</Data>
+        </Cell>
+        <Cell ss:Index="6" ss:Formula="=DDESXT|PR!'MTA;FXC;ASK_PRICE_1'">
+          <Data ss:Type="Number">85.6500</Data>
+        </Cell>
+        <Cell ss:Index="7" ss:Formula="=DDESXT|PR!'MTA;FXC;ASK_QTY_1'">
+          <Data ss:Type="Number">1,337</Data>
+        </Cell>
+        <Cell ss:Index="8" ss:Formula="=DDESXT|PR!'MTA;FXC;MIN_PRICE'">
+          <Data ss:Type="Number">85.4900</Data>
+        </Cell>
+        <Cell ss:Index="9" ss:Formula="=DDESXT|PR!'MTA;FXC;MAX_PRICE'">
+          <Data ss:Type="Number">85.8000</Data>
+        </Cell>
+        <Cell ss:Index="10" ss:Formula="=DDESXT|PR!'MTA;FXC;TIME_LAST'" ss:StyleID="Date_HH:mm:ss">
+          <Data ss:Type="DateTime">1899-12-31T14:28:37.477</Data>
+        </Cell>
+        <Cell ss:Index="11" ss:Formula="=DDESXT|PR!'MTA;FXC;CURRENCY'">
+          <Data ss:Type="String">EUR</Data>
+        </Cell>
+        <Cell ss:Index="12" ss:Formula="=DDESXT|PR!'MTA;FXC;COUNTERVALUE'">
+          <Data ss:Type="Number">641,532.91</Data>
+        </Cell>
+        <Cell ss:Index="13" ss:Formula="=DDESXT|PR!'MTA;FXC;MARKET_DESCRIPTION'">
+          <Data ss:Type="String">Euronext Milan</Data>
+        </Cell>
+        <Cell ss:Index="14" ss:Formula="=DDESXT|PR!'MTA;FXC;MARKET_SYMBOL'">
+          <Data ss:Type="String">1\12420\1243340664</Data>
+        </Cell>
+        <Cell ss:Index="15" ss:Formula="=DDESXT|PR!'MTA;FXC;ISIN_CODE'">
+          <Data ss:Type="String">IE00B02KXK85</Data>
+        </Cell>
+      </Row>
+      <Row>
+        <Cell ss:Index="1" ss:Formula="=DDESXT|PR!'NYSE;LRGF;DESCRIPTION'">
+          <Data ss:Type="String">Ishares Trust Us Equity Factor Etf</Data>
+        </Cell>
+        <Cell ss:Index="2" ss:Formula="=DDESXT|PR!'NYSE;LRGF;LAST'">
+          <Data ss:Type="Number">0</Data>
+        </Cell>
+        <Cell ss:Index="3" ss:Formula="=DDESXT|PR!'NYSE;LRGF;VARIATION'">
+          <Data ss:Type="Number">0</Data>
+        </Cell>
+        <Cell ss:Index="4" ss:Formula="=DDESXT|PR!'NYSE;LRGF;BID_QTY_1'">
+          <Data ss:Type="Number">0</Data>
+        </Cell>
+        <Cell ss:Index="5" ss:Formula="=DDESXT|PR!'NYSE;LRGF;BID_PRICE_1'">
+          <Data ss:Type="Number">0</Data>
+        </Cell>
+        <Cell ss:Index="6" ss:Formula="=DDESXT|PR!'NYSE;LRGF;ASK_PRICE_1'">
+          <Data ss:Type="Number">0</Data>
+        </Cell>
+        <Cell ss:Index="7" ss:Formula="=DDESXT|PR!'NYSE;LRGF;ASK_QTY_1'">
+          <Data ss:Type="Number">0</Data>
+        </Cell>
+        <Cell ss:Index="8" ss:Formula="=DDESXT|PR!'NYSE;LRGF;MIN_PRICE'">
+          <Data ss:Type="Number">0</Data>
+        </Cell>
+        <Cell ss:Index="9" ss:Formula="=DDESXT|PR!'NYSE;LRGF;MAX_PRICE'">
+          <Data ss:Type="Number">0</Data>
+        </Cell>
+        <Cell ss:Index="10" ss:Formula="=DDESXT|PR!'NYSE;LRGF;TIME_LAST'">
+          <Data ss:Type="String">
+          </Data>
+        </Cell>
+        <Cell ss:Index="11" ss:Formula="=DDESXT|PR!'NYSE;LRGF;CURRENCY'">
+          <Data ss:Type="String">USD</Data>
+        </Cell>
+        <Cell ss:Index="12" ss:Formula="=DDESXT|PR!'NYSE;LRGF;COUNTERVALUE'">
+          <Data ss:Type="Number">0</Data>
+        </Cell>
+        <Cell ss:Index="13" ss:Formula="=DDESXT|PR!'NYSE;LRGF;MARKET_DESCRIPTION'">
+          <Data ss:Type="String">NYSE</Data>
+        </Cell>
+        <Cell ss:Index="14" ss:Formula="=DDESXT|PR!'NYSE;LRGF;MARKET_SYMBOL'">
+          <Data ss:Type="String">LRGF</Data>
+        </Cell>
+        <Cell ss:Index="15" ss:Formula="=DDESXT|PR!'NYSE;LRGF;ISIN_CODE'">
+          <Data ss:Type="String">US46434V2824</Data>
+        </Cell>
+      </Row>
+      <Row>
+        <Cell ss:Index="1" ss:Formula="=DDESXT|PR!'NYSE;MAXJ;DESCRIPTION'">
+          <Data ss:Type="String">Ishares Large Cap Max Buffer Jun Etf</Data>
+        </Cell>
+        <Cell ss:Index="2" ss:Formula="=DDESXT|PR!'NYSE;MAXJ;LAST'">
+          <Data ss:Type="Number">0</Data>
+        </Cell>
+        <Cell ss:Index="3" ss:Formula="=DDESXT|PR!'NYSE;MAXJ;VARIATION'">
+          <Data ss:Type="Number">0</Data>
+        </Cell>
+        <Cell ss:Index="4" ss:Formula="=DDESXT|PR!'NYSE;MAXJ;BID_QTY_1'">
+          <Data ss:Type="Number">0</Data>
+        </Cell>
+        <Cell ss:Index="5" ss:Formula="=DDESXT|PR!'NYSE;MAXJ;BID_PRICE_1'">
+          <Data ss:Type="Number">0</Data>
+        </Cell>
+        <Cell ss:Index="6" ss:Formula="=DDESXT|PR!'NYSE;MAXJ;ASK_PRICE_1'">
+          <Data ss:Type="Number">0</Data>
+        </Cell>
+        <Cell ss:Index="7" ss:Formula="=DDESXT|PR!'NYSE;MAXJ;ASK_QTY_1'">
+          <Data ss:Type="Number">0</Data>
+        </Cell>
+        <Cell ss:Index="8" ss:Formula="=DDESXT|PR!'NYSE;MAXJ;MIN_PRICE'">
+          <Data ss:Type="Number">0</Data>
+        </Cell>
+        <Cell ss:Index="9" ss:Formula="=DDESXT|PR!'NYSE;MAXJ;MAX_PRICE'">
+          <Data ss:Type="Number">0</Data>
+        </Cell>
+        <Cell ss:Index="10" ss:Formula="=DDESXT|PR!'NYSE;MAXJ;TIME_LAST'">
+          <Data ss:Type="String">
+          </Data>
+        </Cell>
+        <Cell ss:Index="11" ss:Formula="=DDESXT|PR!'NYSE;MAXJ;CURRENCY'">
+          <Data ss:Type="String">USD</Data>
+        </Cell>
+        <Cell ss:Index="12" ss:Formula="=DDESXT|PR!'NYSE;MAXJ;COUNTERVALUE'">
+          <Data ss:Type="Number">0</Data>
+        </Cell>
+        <Cell ss:Index="13" ss:Formula="=DDESXT|PR!'NYSE;MAXJ;MARKET_DESCRIPTION'">
+          <Data ss:Type="String">NYSE</Data>
+        </Cell>
+        <Cell ss:Index="14" ss:Formula="=DDESXT|PR!'NYSE;MAXJ;MARKET_SYMBOL'">
+          <Data ss:Type="String">MAXJ</Data>
+        </Cell>
+        <Cell ss:Index="15" ss:Formula="=DDESXT|PR!'NYSE;MAXJ;ISIN_CODE'">
+          <Data ss:Type="String">US46438G6127</Data>
+        </Cell>
+      </Row>
+      <Row>
+        <Cell ss:Index="1" ss:Formula="=DDESXT|PR!'MTA;VWCE;DESCRIPTION'">
+          <Data ss:Type="String">Vanguard Ftse All-world Ucits Etf A</Data>
+        </Cell>
+        <Cell ss:Index="2" ss:Formula="=DDESXT|PR!'MTA;VWCE;LAST'">
+          <Data ss:Type="Number">159.4200</Data>
+        </Cell>
+        <Cell ss:Index="3" ss:Formula="=DDESXT|PR!'MTA;VWCE;VARIATION'">
+          <Data ss:Type="Number">0.11</Data>
+        </Cell>
+        <Cell ss:Index="4" ss:Formula="=DDESXT|PR!'MTA;VWCE;BID_QTY_1'">
+          <Data ss:Type="Number">174</Data>
+        </Cell>
+        <Cell ss:Index="5" ss:Formula="=DDESXT|PR!'MTA;VWCE;BID_PRICE_1'">
+          <Data ss:Type="Number">159.3400</Data>
+        </Cell>
+        <Cell ss:Index="6" ss:Formula="=DDESXT|PR!'MTA;VWCE;ASK_PRICE_1'">
+          <Data ss:Type="Number">159.4500</Data>
+        </Cell>
+        <Cell ss:Index="7" ss:Formula="=DDESXT|PR!'MTA;VWCE;ASK_QTY_1'">
+          <Data ss:Type="Number">850</Data>
+        </Cell>
+        <Cell ss:Index="8" ss:Formula="=DDESXT|PR!'MTA;VWCE;MIN_PRICE'">
+          <Data ss:Type="Number">159.0000</Data>
+        </Cell>
+        <Cell ss:Index="9" ss:Formula="=DDESXT|PR!'MTA;VWCE;MAX_PRICE'">
+          <Data ss:Type="Number">160.0000</Data>
+        </Cell>
+        <Cell ss:Index="10" ss:Formula="=DDESXT|PR!'MTA;VWCE;TIME_LAST'" ss:StyleID="Date_HH:mm:ss">
+          <Data ss:Type="DateTime">1899-12-31T14:54:19.301</Data>
+        </Cell>
+        <Cell ss:Index="11" ss:Formula="=DDESXT|PR!'MTA;VWCE;CURRENCY'">
+          <Data ss:Type="String">EUR</Data>
+        </Cell>
+        <Cell ss:Index="12" ss:Formula="=DDESXT|PR!'MTA;VWCE;COUNTERVALUE'">
+          <Data ss:Type="Number">4,563,053.89</Data>
+        </Cell>
+        <Cell ss:Index="13" ss:Formula="=DDESXT|PR!'MTA;VWCE;MARKET_DESCRIPTION'">
+          <Data ss:Type="String">Euronext Milan</Data>
+        </Cell>
+        <Cell ss:Index="14" ss:Formula="=DDESXT|PR!'MTA;VWCE;MARKET_SYMBOL'">
+          <Data ss:Type="String">1\12420\1243341704</Data>
+        </Cell>
+        <Cell ss:Index="15" ss:Formula="=DDESXT|PR!'MTA;VWCE;ISIN_CODE'">
+          <Data ss:Type="String">IE00BK5BQT80</Data>
+        </Cell>
+      </Row>
+      <Row>
+        <Cell ss:Index="1" ss:Formula="=DDESXT|PR!'XETRA;EXH9;DESCRIPTION'">
+          <Data ss:Type="String">Ish.s.eu.600 Uti.u.etf A</Data>
+        </Cell>
+        <Cell ss:Index="2" ss:Formula="=DDESXT|PR!'XETRA;EXH9;LAST'">
+          <Data ss:Type="Number">57.4600</Data>
+        </Cell>
+        <Cell ss:Index="3" ss:Formula="=DDESXT|PR!'XETRA;EXH9;VARIATION'">
+          <Data ss:Type="Number">1.50</Data>
+        </Cell>
+        <Cell ss:Index="4" ss:Formula="=DDESXT|PR!'XETRA;EXH9;BID_QTY_1'">
+          <Data ss:Type="Number">571</Data>
+        </Cell>
+        <Cell ss:Index="5" ss:Formula="=DDESXT|PR!'XETRA;EXH9;BID_PRICE_1'">
+          <Data ss:Type="Number">57.3300</Data>
+        </Cell>
+        <Cell ss:Index="6" ss:Formula="=DDESXT|PR!'XETRA;EXH9;ASK_PRICE_1'">
+          <Data ss:Type="Number">57.3900</Data>
+        </Cell>
+        <Cell ss:Index="7" ss:Formula="=DDESXT|PR!'XETRA;EXH9;ASK_QTY_1'">
+          <Data ss:Type="Number">920</Data>
+        </Cell>
+        <Cell ss:Index="8" ss:Formula="=DDESXT|PR!'XETRA;EXH9;MIN_PRICE'">
+          <Data ss:Type="Number">56.7200</Data>
+        </Cell>
+        <Cell ss:Index="9" ss:Formula="=DDESXT|PR!'XETRA;EXH9;MAX_PRICE'">
+          <Data ss:Type="Number">57.5200</Data>
+        </Cell>
+        <Cell ss:Index="10" ss:Formula="=DDESXT|PR!'XETRA;EXH9;TIME_LAST'" ss:StyleID="Date_HH:mm:ss">
+          <Data ss:Type="DateTime">1899-12-31T12:42:31.937</Data>
+        </Cell>
+        <Cell ss:Index="11" ss:Formula="=DDESXT|PR!'XETRA;EXH9;CURRENCY'">
+          <Data ss:Type="String">EUR</Data>
+        </Cell>
+        <Cell ss:Index="12" ss:Formula="=DDESXT|PR!'XETRA;EXH9;COUNTERVALUE'">
+          <Data ss:Type="Number">292,492.00</Data>
+        </Cell>
+        <Cell ss:Index="13" ss:Formula="=DDESXT|PR!'XETRA;EXH9;MARKET_DESCRIPTION'">
+          <Data ss:Type="String">XETRA</Data>
+        </Cell>
+        <Cell ss:Index="14" ss:Formula="=DDESXT|PR!'XETRA;EXH9;MARKET_SYMBOL'">
+          <Data ss:Type="String">E:EXH9</Data>
+        </Cell>
+        <Cell ss:Index="15" ss:Formula="=DDESXT|PR!'XETRA;EXH9;ISIN_CODE'">
+          <Data ss:Type="String">DE000A0Q4R02</Data>
+        </Cell>
+      </Row>
+      <Row>
+        <Cell ss:Index="1" ss:Formula="=DDESXT|PR!'MTA;LABL;DESCRIPTION'">
+          <Data ss:Type="String">L&amp;g Global Brands Ucits Etf</Data>
+        </Cell>
+        <Cell ss:Index="2" ss:Formula="=DDESXT|PR!'MTA;LABL;LAST'">
+          <Data ss:Type="Number">15.2200</Data>
+        </Cell>
+        <Cell ss:Index="3" ss:Formula="=DDESXT|PR!'MTA;LABL;VARIATION'">
+          <Data ss:Type="Number">-0.54</Data>
+        </Cell>
+        <Cell ss:Index="4" ss:Formula="=DDESXT|PR!'MTA;LABL;BID_QTY_1'">
+          <Data ss:Type="Number">3,384</Data>
+        </Cell>
+        <Cell ss:Index="5" ss:Formula="=DDESXT|PR!'MTA;LABL;BID_PRICE_1'">
+          <Data ss:Type="Number">15.1760</Data>
+        </Cell>
+        <Cell ss:Index="6" ss:Formula="=DDESXT|PR!'MTA;LABL;ASK_PRICE_1'">
+          <Data ss:Type="Number">15.1980</Data>
+        </Cell>
+        <Cell ss:Index="7" ss:Formula="=DDESXT|PR!'MTA;LABL;ASK_QTY_1'">
+          <Data ss:Type="Number">865</Data>
+        </Cell>
+        <Cell ss:Index="8" ss:Formula="=DDESXT|PR!'MTA;LABL;MIN_PRICE'">
+          <Data ss:Type="Number">15.2040</Data>
+        </Cell>
+        <Cell ss:Index="9" ss:Formula="=DDESXT|PR!'MTA;LABL;MAX_PRICE'">
+          <Data ss:Type="Number">15.2600</Data>
+        </Cell>
+        <Cell ss:Index="10" ss:Formula="=DDESXT|PR!'MTA;LABL;TIME_LAST'" ss:StyleID="Date_HH:mm:ss">
+          <Data ss:Type="DateTime">1899-12-31T14:21:39.036</Data>
+        </Cell>
+        <Cell ss:Index="11" ss:Formula="=DDESXT|PR!'MTA;LABL;CURRENCY'">
+          <Data ss:Type="String">EUR</Data>
+        </Cell>
+        <Cell ss:Index="12" ss:Formula="=DDESXT|PR!'MTA;LABL;COUNTERVALUE'">
+          <Data ss:Type="Number">43,096.18</Data>
+        </Cell>
+        <Cell ss:Index="13" ss:Formula="=DDESXT|PR!'MTA;LABL;MARKET_DESCRIPTION'">
+          <Data ss:Type="String">Euronext Milan</Data>
+        </Cell>
+        <Cell ss:Index="14" ss:Formula="=DDESXT|PR!'MTA;LABL;MARKET_SYMBOL'">
+          <Data ss:Type="String">1\12420\1243593188</Data>
+        </Cell>
+        <Cell ss:Index="15" ss:Formula="=DDESXT|PR!'MTA;LABL;ISIN_CODE'">
+          <Data ss:Type="String">IE0007HKA9K1</Data>
+        </Cell>
+      </Row>
+      <Row>
+        <Cell ss:Index="1" ss:Formula="=DDESXT|PR!'MTA;CC1;DESCRIPTION'">
+          <Data ss:Type="String">Amundi Msci China Tech Ucits Etf Eur</Data>
+        </Cell>
+        <Cell ss:Index="2" ss:Formula="=DDESXT|PR!'MTA;CC1;LAST'">
+          <Data ss:Type="Number">278.9600</Data>
+        </Cell>
+        <Cell ss:Index="3" ss:Formula="=DDESXT|PR!'MTA;CC1;VARIATION'">
+          <Data ss:Type="Number">-1.10</Data>
+        </Cell>
+        <Cell ss:Index="4" ss:Formula="=DDESXT|PR!'MTA;CC1;BID_QTY_1'">
+          <Data ss:Type="Number">11</Data>
+        </Cell>
+        <Cell ss:Index="5" ss:Formula="=DDESXT|PR!'MTA;CC1;BID_PRICE_1'">
+          <Data ss:Type="Number">279.0800</Data>
+        </Cell>
+        <Cell ss:Index="6" ss:Formula="=DDESXT|PR!'MTA;CC1;ASK_PRICE_1'">
+          <Data ss:Type="Number">279.9000</Data>
+        </Cell>
+        <Cell ss:Index="7" ss:Formula="=DDESXT|PR!'MTA;CC1;ASK_QTY_1'">
+          <Data ss:Type="Number">100</Data>
+        </Cell>
+        <Cell ss:Index="8" ss:Formula="=DDESXT|PR!'MTA;CC1;MIN_PRICE'">
+          <Data ss:Type="Number">278.8500</Data>
+        </Cell>
+        <Cell ss:Index="9" ss:Formula="=DDESXT|PR!'MTA;CC1;MAX_PRICE'">
+          <Data ss:Type="Number">280.3900</Data>
+        </Cell>
+        <Cell ss:Index="10" ss:Formula="=DDESXT|PR!'MTA;CC1;TIME_LAST'" ss:StyleID="Date_HH:mm:ss">
+          <Data ss:Type="DateTime">1899-12-31T14:52:27.292</Data>
+        </Cell>
+        <Cell ss:Index="11" ss:Formula="=DDESXT|PR!'MTA;CC1;CURRENCY'">
+          <Data ss:Type="String">EUR</Data>
+        </Cell>
+        <Cell ss:Index="12" ss:Formula="=DDESXT|PR!'MTA;CC1;COUNTERVALUE'">
+          <Data ss:Type="Number">129,445.83</Data>
+        </Cell>
+        <Cell ss:Index="13" ss:Formula="=DDESXT|PR!'MTA;CC1;MARKET_DESCRIPTION'">
+          <Data ss:Type="String">Euronext Milan</Data>
+        </Cell>
+        <Cell ss:Index="14" ss:Formula="=DDESXT|PR!'MTA;CC1;MARKET_SYMBOL'">
+          <Data ss:Type="String">1\12420\1243340776</Data>
+        </Cell>
+        <Cell ss:Index="15" ss:Formula="=DDESXT|PR!'MTA;CC1;ISIN_CODE'">
+          <Data ss:Type="String">LU1681043912</Data>
+        </Cell>
+      </Row>
+      <Row>
+        <Cell ss:Index="1" ss:Formula="=DDESXT|PR!'XETRA;KWBE;DESCRIPTION'">
+          <Data ss:Type="String">Kraneshs-k.csi Ch.intn.ue</Data>
+        </Cell>
+        <Cell ss:Index="2" ss:Formula="=DDESXT|PR!'XETRA;KWBE;LAST'">
+          <Data ss:Type="Number">17.1380</Data>
+        </Cell>
+        <Cell ss:Index="3" ss:Formula="=DDESXT|PR!'XETRA;KWBE;VARIATION'">
+          <Data ss:Type="Number">-1.51</Data>
+        </Cell>
+        <Cell ss:Index="4" ss:Formula="=DDESXT|PR!'XETRA;KWBE;BID_QTY_1'">
+          <Data ss:Type="Number">1,228</Data>
+        </Cell>
+        <Cell ss:Index="5" ss:Formula="=DDESXT|PR!'XETRA;KWBE;BID_PRICE_1'">
+          <Data ss:Type="Number">17.0880</Data>
+        </Cell>
+        <Cell ss:Index="6" ss:Formula="=DDESXT|PR!'XETRA;KWBE;ASK_PRICE_1'">
+          <Data ss:Type="Number">17.1340</Data>
+        </Cell>
+        <Cell ss:Index="7" ss:Formula="=DDESXT|PR!'XETRA;KWBE;ASK_QTY_1'">
+          <Data ss:Type="Number">2,620</Data>
+        </Cell>
+        <Cell ss:Index="8" ss:Formula="=DDESXT|PR!'XETRA;KWBE;MIN_PRICE'">
+          <Data ss:Type="Number">17.0300</Data>
+        </Cell>
+        <Cell ss:Index="9" ss:Formula="=DDESXT|PR!'XETRA;KWBE;MAX_PRICE'">
+          <Data ss:Type="Number">17.1380</Data>
+        </Cell>
+        <Cell ss:Index="10" ss:Formula="=DDESXT|PR!'XETRA;KWBE;TIME_LAST'" ss:StyleID="Date_HH:mm:ss">
+          <Data ss:Type="DateTime">1899-12-31T12:48:57.987</Data>
+        </Cell>
+        <Cell ss:Index="11" ss:Formula="=DDESXT|PR!'XETRA;KWBE;CURRENCY'">
+          <Data ss:Type="String">EUR</Data>
+        </Cell>
+        <Cell ss:Index="12" ss:Formula="=DDESXT|PR!'XETRA;KWBE;COUNTERVALUE'">
+          <Data ss:Type="Number">1,186,335.00</Data>
+        </Cell>
+        <Cell ss:Index="13" ss:Formula="=DDESXT|PR!'XETRA;KWBE;MARKET_DESCRIPTION'">
+          <Data ss:Type="String">XETRA</Data>
+        </Cell>
+        <Cell ss:Index="14" ss:Formula="=DDESXT|PR!'XETRA;KWBE;MARKET_SYMBOL'">
+          <Data ss:Type="String">E:KWBE</Data>
+        </Cell>
+        <Cell ss:Index="15" ss:Formula="=DDESXT|PR!'XETRA;KWBE;ISIN_CODE'">
+          <Data ss:Type="String">IE00BFXR7892</Data>
+        </Cell>
+      </Row>
+      <Row>
+        <Cell ss:Index="1" ss:Formula="=DDESXT|PR!'EURONEXT;KWEB;DESCRIPTION'">
+          <Data ss:Type="String">Kraneshares Csi China Internet Ucits Etf Usd</Data>
+        </Cell>
+        <Cell ss:Index="2" ss:Formula="=DDESXT|PR!'EURONEXT;KWEB;LAST'">
+          <Data ss:Type="Number">19.7550</Data>
+        </Cell>
+        <Cell ss:Index="3" ss:Formula="=DDESXT|PR!'EURONEXT;KWEB;VARIATION'">
+          <Data ss:Type="Number">-1.82</Data>
+        </Cell>
+        <Cell ss:Index="4" ss:Formula="=DDESXT|PR!'EURONEXT;KWEB;BID_QTY_1'">
+          <Data ss:Type="Number">110</Data>
+        </Cell>
+        <Cell ss:Index="5" ss:Formula="=DDESXT|PR!'EURONEXT;KWEB;BID_PRICE_1'">
+          <Data ss:Type="Number">19.7400</Data>
+        </Cell>
+        <Cell ss:Index="6" ss:Formula="=DDESXT|PR!'EURONEXT;KWEB;ASK_PRICE_1'">
+          <Data ss:Type="Number">19.7604</Data>
+        </Cell>
+        <Cell ss:Index="7" ss:Formula="=DDESXT|PR!'EURONEXT;KWEB;ASK_QTY_1'">
+          <Data ss:Type="Number">2,976</Data>
+        </Cell>
+        <Cell ss:Index="8" ss:Formula="=DDESXT|PR!'EURONEXT;KWEB;MIN_PRICE'">
+          <Data ss:Type="Number">19.6582</Data>
+        </Cell>
+        <Cell ss:Index="9" ss:Formula="=DDESXT|PR!'EURONEXT;KWEB;MAX_PRICE'">
+          <Data ss:Type="Number">19.7565</Data>
+        </Cell>
+        <Cell ss:Index="10" ss:Formula="=DDESXT|PR!'EURONEXT;KWEB;TIME_LAST'" ss:StyleID="Date_HH:mm:ss">
+          <Data ss:Type="DateTime">1899-12-31T12:51:10.528</Data>
+        </Cell>
+        <Cell ss:Index="11" ss:Formula="=DDESXT|PR!'EURONEXT;KWEB;CURRENCY'">
+          <Data ss:Type="String">USD</Data>
+        </Cell>
+        <Cell ss:Index="12" ss:Formula="=DDESXT|PR!'EURONEXT;KWEB;COUNTERVALUE'">
+          <Data ss:Type="Number">2,801,258.00</Data>
+        </Cell>
+        <Cell ss:Index="13" ss:Formula="=DDESXT|PR!'EURONEXT;KWEB;MARKET_DESCRIPTION'">
+          <Data ss:Type="String">EURONEXT</Data>
+        </Cell>
+        <Cell ss:Index="14" ss:Formula="=DDESXT|PR!'EURONEXT;KWEB;MARKET_SYMBOL'">
+          <Data ss:Type="String">E:KWEB</Data>
+        </Cell>
+        <Cell ss:Index="15" ss:Formula="=DDESXT|PR!'EURONEXT;KWEB;ISIN_CODE'">
+          <Data ss:Type="String">IE00BFXR7892</Data>
+        </Cell>
+      </Row>
+      <Row>
+        <Cell ss:Index="1" ss:Formula="=DDESXT|PR!'MTA;KWBE;DESCRIPTION'">
+          <Data ss:Type="String">Kraneshares Csi China Internet Ucits Etf</Data>
+        </Cell>
+        <Cell ss:Index="2" ss:Formula="=DDESXT|PR!'MTA;KWBE;LAST'">
+          <Data ss:Type="Number">12.0180</Data>
+        </Cell>
+        <Cell ss:Index="3" ss:Formula="=DDESXT|PR!'MTA;KWBE;VARIATION'">
+          <Data ss:Type="Number">-1.88</Data>
+        </Cell>
+        <Cell ss:Index="4" ss:Formula="=DDESXT|PR!'MTA;KWBE;BID_QTY_1'">
+          <Data ss:Type="Number">1,584</Data>
+        </Cell>
+        <Cell ss:Index="5" ss:Formula="=DDESXT|PR!'MTA;KWBE;BID_PRICE_1'">
+          <Data ss:Type="Number">11.9780</Data>
+        </Cell>
+        <Cell ss:Index="6" ss:Formula="=DDESXT|PR!'MTA;KWBE;ASK_PRICE_1'">
+          <Data ss:Type="Number">12.0200</Data>
+        </Cell>
+        <Cell ss:Index="7" ss:Formula="=DDESXT|PR!'MTA;KWBE;ASK_QTY_1'">
+          <Data ss:Type="Number">4,026</Data>
+        </Cell>
+        <Cell ss:Index="8" ss:Formula="=DDESXT|PR!'MTA;KWBE;MIN_PRICE'">
+          <Data ss:Type="Number">11.9740</Data>
+        </Cell>
+        <Cell ss:Index="9" ss:Formula="=DDESXT|PR!'MTA;KWBE;MAX_PRICE'">
+          <Data ss:Type="Number">12.0600</Data>
+        </Cell>
+        <Cell ss:Index="10" ss:Formula="=DDESXT|PR!'MTA;KWBE;TIME_LAST'" ss:StyleID="Date_HH:mm:ss">
+          <Data ss:Type="DateTime">1899-12-31T14:48:43.533</Data>
+        </Cell>
+        <Cell ss:Index="11" ss:Formula="=DDESXT|PR!'MTA;KWBE;CURRENCY'">
+          <Data ss:Type="String">EUR</Data>
+        </Cell>
+        <Cell ss:Index="12" ss:Formula="=DDESXT|PR!'MTA;KWBE;COUNTERVALUE'">
+          <Data ss:Type="Number">854,876.95</Data>
+        </Cell>
+        <Cell ss:Index="13" ss:Formula="=DDESXT|PR!'MTA;KWBE;MARKET_DESCRIPTION'">
+          <Data ss:Type="String">Euronext Milan</Data>
+        </Cell>
+        <Cell ss:Index="14" ss:Formula="=DDESXT|PR!'MTA;KWBE;MARKET_SYMBOL'">
+          <Data ss:Type="String">1\12420\1243340503</Data>
+        </Cell>
+        <Cell ss:Index="15" ss:Formula="=DDESXT|PR!'MTA;KWBE;ISIN_CODE'">
+          <Data ss:Type="String">IE00BFXR7900</Data>
+        </Cell>
+      </Row>
+      <Row>
+        <Cell ss:Index="1" ss:Formula="=DDESXT|PR!'MTA;XCHA;DESCRIPTION'">
+          <Data ss:Type="String">Xtrackers Csi300 Swap Ucits Etf</Data>
+        </Cell>
+        <Cell ss:Index="2" ss:Formula="=DDESXT|PR!'MTA;XCHA;LAST'">
+          <Data ss:Type="Number">18.1960</Data>
+        </Cell>
+        <Cell ss:Index="3" ss:Formula="=DDESXT|PR!'MTA;XCHA;VARIATION'">
+          <Data ss:Type="Number">-0.43</Data>
+        </Cell>
+        <Cell ss:Index="4" ss:Formula="=DDESXT|PR!'MTA;XCHA;BID_QTY_1'">
+          <Data ss:Type="Number">3,507</Data>
+        </Cell>
+        <Cell ss:Index="5" ss:Formula="=DDESXT|PR!'MTA;XCHA;BID_PRICE_1'">
+          <Data ss:Type="Number">18.1620</Data>
+        </Cell>
+        <Cell ss:Index="6" ss:Formula="=DDESXT|PR!'MTA;XCHA;ASK_PRICE_1'">
+          <Data ss:Type="Number">18.1980</Data>
+        </Cell>
+        <Cell ss:Index="7" ss:Formula="=DDESXT|PR!'MTA;XCHA;ASK_QTY_1'">
+          <Data ss:Type="Number">2,340</Data>
+        </Cell>
+        <Cell ss:Index="8" ss:Formula="=DDESXT|PR!'MTA;XCHA;MIN_PRICE'">
+          <Data ss:Type="Number">18.1860</Data>
+        </Cell>
+        <Cell ss:Index="9" ss:Formula="=DDESXT|PR!'MTA;XCHA;MAX_PRICE'">
+          <Data ss:Type="Number">18.2360</Data>
+        </Cell>
+        <Cell ss:Index="10" ss:Formula="=DDESXT|PR!'MTA;XCHA;TIME_LAST'" ss:StyleID="Date_HH:mm:ss">
+          <Data ss:Type="DateTime">1899-12-31T14:51:54.867</Data>
+        </Cell>
+        <Cell ss:Index="11" ss:Formula="=DDESXT|PR!'MTA;XCHA;CURRENCY'">
+          <Data ss:Type="String">EUR</Data>
+        </Cell>
+        <Cell ss:Index="12" ss:Formula="=DDESXT|PR!'MTA;XCHA;COUNTERVALUE'">
+          <Data ss:Type="Number">313,320.51</Data>
+        </Cell>
+        <Cell ss:Index="13" ss:Formula="=DDESXT|PR!'MTA;XCHA;MARKET_DESCRIPTION'">
+          <Data ss:Type="String">Euronext Milan</Data>
+        </Cell>
+        <Cell ss:Index="14" ss:Formula="=DDESXT|PR!'MTA;XCHA;MARKET_SYMBOL'">
+          <Data ss:Type="String">1\12420\1243316530</Data>
+        </Cell>
+        <Cell ss:Index="15" ss:Formula="=DDESXT|PR!'MTA;XCHA;ISIN_CODE'">
+          <Data ss:Type="String">LU0779800910</Data>
+        </Cell>
+      </Row>
+      <Row>
+        <Cell ss:Index="1" ss:Formula="=DDESXT|PR!'MTA;NUCL;DESCRIPTION'">
+          <Data ss:Type="String">Vaneck Uranium And Nuclear Ucits Etf</Data>
+        </Cell>
+        <Cell ss:Index="2" ss:Formula="=DDESXT|PR!'MTA;NUCL;LAST'">
+          <Data ss:Type="Number">45.6700</Data>
+        </Cell>
+        <Cell ss:Index="3" ss:Formula="=DDESXT|PR!'MTA;NUCL;VARIATION'">
+          <Data ss:Type="Number">0.94</Data>
+        </Cell>
+        <Cell ss:Index="4" ss:Formula="=DDESXT|PR!'MTA;NUCL;BID_QTY_1'">
+          <Data ss:Type="Number">600</Data>
+        </Cell>
+        <Cell ss:Index="5" ss:Formula="=DDESXT|PR!'MTA;NUCL;BID_PRICE_1'">
+          <Data ss:Type="Number">45.4950</Data>
+        </Cell>
+        <Cell ss:Index="6" ss:Formula="=DDESXT|PR!'MTA;NUCL;ASK_PRICE_1'">
+          <Data ss:Type="Number">45.6700</Data>
+        </Cell>
+        <Cell ss:Index="7" ss:Formula="=DDESXT|PR!'MTA;NUCL;ASK_QTY_1'">
+          <Data ss:Type="Number">600</Data>
+        </Cell>
+        <Cell ss:Index="8" ss:Formula="=DDESXT|PR!'MTA;NUCL;MIN_PRICE'">
+          <Data ss:Type="Number">45.3250</Data>
+        </Cell>
+        <Cell ss:Index="9" ss:Formula="=DDESXT|PR!'MTA;NUCL;MAX_PRICE'">
+          <Data ss:Type="Number">45.9400</Data>
+        </Cell>
+        <Cell ss:Index="10" ss:Formula="=DDESXT|PR!'MTA;NUCL;TIME_LAST'" ss:StyleID="Date_HH:mm:ss">
+          <Data ss:Type="DateTime">1899-12-31T14:54:28.741</Data>
+        </Cell>
+        <Cell ss:Index="11" ss:Formula="=DDESXT|PR!'MTA;NUCL;CURRENCY'">
+          <Data ss:Type="String">EUR</Data>
+        </Cell>
+        <Cell ss:Index="12" ss:Formula="=DDESXT|PR!'MTA;NUCL;COUNTERVALUE'">
+          <Data ss:Type="Number">1,141,909.09</Data>
+        </Cell>
+        <Cell ss:Index="13" ss:Formula="=DDESXT|PR!'MTA;NUCL;MARKET_DESCRIPTION'">
+          <Data ss:Type="String">Euronext Milan</Data>
+        </Cell>
+        <Cell ss:Index="14" ss:Formula="=DDESXT|PR!'MTA;NUCL;MARKET_SYMBOL'">
+          <Data ss:Type="String">1\12420\1243398639</Data>
+        </Cell>
+        <Cell ss:Index="15" ss:Formula="=DDESXT|PR!'MTA;NUCL;ISIN_CODE'">
+          <Data ss:Type="String">IE000M7V94E1</Data>
+        </Cell>
+      </Row>
+      <Row>
+        <Cell ss:Index="1" ss:Formula="=DDESXT|PR!'MTA;URNU;DESCRIPTION'">
+          <Data ss:Type="String">Global X Uranium Ucits Etf</Data>
+        </Cell>
+        <Cell ss:Index="2" ss:Formula="=DDESXT|PR!'MTA;URNU;LAST'">
+          <Data ss:Type="Number">22.6700</Data>
+        </Cell>
+        <Cell ss:Index="3" ss:Formula="=DDESXT|PR!'MTA;URNU;VARIATION'">
+          <Data ss:Type="Number">-0.02</Data>
+        </Cell>
+        <Cell ss:Index="4" ss:Formula="=DDESXT|PR!'MTA;URNU;BID_QTY_1'">
+          <Data ss:Type="Number">1</Data>
+        </Cell>
+        <Cell ss:Index="5" ss:Formula="=DDESXT|PR!'MTA;URNU;BID_PRICE_1'">
+          <Data ss:Type="Number">22.6400</Data>
+        </Cell>
+        <Cell ss:Index="6" ss:Formula="=DDESXT|PR!'MTA;URNU;ASK_PRICE_1'">
+          <Data ss:Type="Number">22.7100</Data>
+        </Cell>
+        <Cell ss:Index="7" ss:Formula="=DDESXT|PR!'MTA;URNU;ASK_QTY_1'">
+          <Data ss:Type="Number">1,200</Data>
+        </Cell>
+        <Cell ss:Index="8" ss:Formula="=DDESXT|PR!'MTA;URNU;MIN_PRICE'">
+          <Data ss:Type="Number">22.4000</Data>
+        </Cell>
+        <Cell ss:Index="9" ss:Formula="=DDESXT|PR!'MTA;URNU;MAX_PRICE'">
+          <Data ss:Type="Number">22.8500</Data>
+        </Cell>
+        <Cell ss:Index="10" ss:Formula="=DDESXT|PR!'MTA;URNU;TIME_LAST'" ss:StyleID="Date_HH:mm:ss">
+          <Data ss:Type="DateTime">1899-12-31T14:52:33.700</Data>
+        </Cell>
+        <Cell ss:Index="11" ss:Formula="=DDESXT|PR!'MTA;URNU;CURRENCY'">
+          <Data ss:Type="String">EUR</Data>
+        </Cell>
+        <Cell ss:Index="12" ss:Formula="=DDESXT|PR!'MTA;URNU;COUNTERVALUE'">
+          <Data ss:Type="Number">391,091.61</Data>
+        </Cell>
+        <Cell ss:Index="13" ss:Formula="=DDESXT|PR!'MTA;URNU;MARKET_DESCRIPTION'">
+          <Data ss:Type="String">Euronext Milan</Data>
+        </Cell>
+        <Cell ss:Index="14" ss:Formula="=DDESXT|PR!'MTA;URNU;MARKET_SYMBOL'">
+          <Data ss:Type="String">1\12420\1243340962</Data>
+        </Cell>
+        <Cell ss:Index="15" ss:Formula="=DDESXT|PR!'MTA;URNU;ISIN_CODE'">
+          <Data ss:Type="String">IE000NDWFGA5</Data>
+        </Cell>
+      </Row>
+      <Row>
+        <Cell ss:Index="1" ss:Formula="=DDESXT|PR!'MTA;XEON;DESCRIPTION'">
+          <Data ss:Type="String">Xtrackers Ii Eur Ovni Rate Swa Ucits Etf</Data>
+        </Cell>
+        <Cell ss:Index="2" ss:Formula="=DDESXT|PR!'MTA;XEON;LAST'">
+          <Data ss:Type="Number">149.3469</Data>
+        </Cell>
+        <Cell ss:Index="3" ss:Formula="=DDESXT|PR!'MTA;XEON;VARIATION'">
+          <Data ss:Type="Number">0.01</Data>
+        </Cell>
+        <Cell ss:Index="4" ss:Formula="=DDESXT|PR!'MTA;XEON;BID_QTY_1'">
+          <Data ss:Type="Number">21</Data>
+        </Cell>
+        <Cell ss:Index="5" ss:Formula="=DDESXT|PR!'MTA;XEON;BID_PRICE_1'">
+          <Data ss:Type="Number">149.3450</Data>
+        </Cell>
+        <Cell ss:Index="6" ss:Formula="=DDESXT|PR!'MTA;XEON;ASK_PRICE_1'">
+          <Data ss:Type="Number">149.3469</Data>
+        </Cell>
+        <Cell ss:Index="7" ss:Formula="=DDESXT|PR!'MTA;XEON;ASK_QTY_1'">
+          <Data ss:Type="Number">1,101</Data>
+        </Cell>
+        <Cell ss:Index="8" ss:Formula="=DDESXT|PR!'MTA;XEON;MIN_PRICE'">
+          <Data ss:Type="Number">149.3385</Data>
+        </Cell>
+        <Cell ss:Index="9" ss:Formula="=DDESXT|PR!'MTA;XEON;MAX_PRICE'">
+          <Data ss:Type="Number">149.3495</Data>
+        </Cell>
+        <Cell ss:Index="10" ss:Formula="=DDESXT|PR!'MTA;XEON;TIME_LAST'" ss:StyleID="Date_HH:mm:ss">
+          <Data ss:Type="DateTime">1899-12-31T14:54:53.237</Data>
+        </Cell>
+        <Cell ss:Index="11" ss:Formula="=DDESXT|PR!'MTA;XEON;CURRENCY'">
+          <Data ss:Type="String">EUR</Data>
+        </Cell>
+        <Cell ss:Index="12" ss:Formula="=DDESXT|PR!'MTA;XEON;COUNTERVALUE'">
+          <Data ss:Type="Number">12,966,348.38</Data>
+        </Cell>
+        <Cell ss:Index="13" ss:Formula="=DDESXT|PR!'MTA;XEON;MARKET_DESCRIPTION'">
+          <Data ss:Type="String">Euronext Milan</Data>
+        </Cell>
+        <Cell ss:Index="14" ss:Formula="=DDESXT|PR!'MTA;XEON;MARKET_SYMBOL'">
+          <Data ss:Type="String">1\12420\1243309422</Data>
+        </Cell>
+        <Cell ss:Index="15" ss:Formula="=DDESXT|PR!'MTA;XEON;ISIN_CODE'">
+          <Data ss:Type="String">LU0290358497</Data>
+        </Cell>
+      </Row>
+      <Row>
+        <Cell ss:Index="1" ss:Formula="=DDESXT|PR!'MTA;IEGE;DESCRIPTION'">
+          <Data ss:Type="String">Ishares Eu Govt Bond 0-1y Ucits Etf Dist</Data>
+        </Cell>
+        <Cell ss:Index="2" ss:Formula="=DDESXT|PR!'MTA;IEGE;LAST'">
+          <Data ss:Type="Number">99.1900</Data>
+        </Cell>
+        <Cell ss:Index="3" ss:Formula="=DDESXT|PR!'MTA;IEGE;VARIATION'">
+          <Data ss:Type="Number">0.02</Data>
+        </Cell>
+        <Cell ss:Index="4" ss:Formula="=DDESXT|PR!'MTA;IEGE;BID_QTY_1'">
+          <Data ss:Type="Number">1,485</Data>
+        </Cell>
+        <Cell ss:Index="5" ss:Formula="=DDESXT|PR!'MTA;IEGE;BID_PRICE_1'">
+          <Data ss:Type="Number">99.1500</Data>
+        </Cell>
+        <Cell ss:Index="6" ss:Formula="=DDESXT|PR!'MTA;IEGE;ASK_PRICE_1'">
+          <Data ss:Type="Number">99.1800</Data>
+        </Cell>
+        <Cell ss:Index="7" ss:Formula="=DDESXT|PR!'MTA;IEGE;ASK_QTY_1'">
+          <Data ss:Type="Number">403</Data>
+        </Cell>
+        <Cell ss:Index="8" ss:Formula="=DDESXT|PR!'MTA;IEGE;MIN_PRICE'">
+          <Data ss:Type="Number">99.1700</Data>
+        </Cell>
+        <Cell ss:Index="9" ss:Formula="=DDESXT|PR!'MTA;IEGE;MAX_PRICE'">
+          <Data ss:Type="Number">99.1900</Data>
+        </Cell>
+        <Cell ss:Index="10" ss:Formula="=DDESXT|PR!'MTA;IEGE;TIME_LAST'" ss:StyleID="Date_HH:mm:ss">
+          <Data ss:Type="DateTime">1899-12-31T13:33:47.520</Data>
+        </Cell>
+        <Cell ss:Index="11" ss:Formula="=DDESXT|PR!'MTA;IEGE;CURRENCY'">
+          <Data ss:Type="String">EUR</Data>
+        </Cell>
+        <Cell ss:Index="12" ss:Formula="=DDESXT|PR!'MTA;IEGE;COUNTERVALUE'">
+          <Data ss:Type="Number">431,638.41</Data>
+        </Cell>
+        <Cell ss:Index="13" ss:Formula="=DDESXT|PR!'MTA;IEGE;MARKET_DESCRIPTION'">
+          <Data ss:Type="String">Euronext Milan</Data>
+        </Cell>
+        <Cell ss:Index="14" ss:Formula="=DDESXT|PR!'MTA;IEGE;MARKET_SYMBOL'">
+          <Data ss:Type="String">1\12420\1243340992</Data>
+        </Cell>
+        <Cell ss:Index="15" ss:Formula="=DDESXT|PR!'MTA;IEGE;ISIN_CODE'">
+          <Data ss:Type="String">IE00B3FH7618</Data>
+        </Cell>
+      </Row>
+      <Row>
+        <Cell ss:Index="1" ss:Formula="=DDESXT|PR!'MTA;JREU;DESCRIPTION'">
+          <Data ss:Type="String">Jpm Us Rei Ucits Etf Usd Acc</Data>
+        </Cell>
+        <Cell ss:Index="2" ss:Formula="=DDESXT|PR!'MTA;JREU;LAST'">
+          <Data ss:Type="Number">63.0100</Data>
+        </Cell>
+        <Cell ss:Index="3" ss:Formula="=DDESXT|PR!'MTA;JREU;VARIATION'">
+          <Data ss:Type="Number">-0.17</Data>
+        </Cell>
+        <Cell ss:Index="4" ss:Formula="=DDESXT|PR!'MTA;JREU;BID_QTY_1'">
+          <Data ss:Type="Number">816</Data>
+        </Cell>
+        <Cell ss:Index="5" ss:Formula="=DDESXT|PR!'MTA;JREU;BID_PRICE_1'">
+          <Data ss:Type="Number">63.0300</Data>
+        </Cell>
+        <Cell ss:Index="6" ss:Formula="=DDESXT|PR!'MTA;JREU;ASK_PRICE_1'">
+          <Data ss:Type="Number">63.0400</Data>
+        </Cell>
+        <Cell ss:Index="7" ss:Formula="=DDESXT|PR!'MTA;JREU;ASK_QTY_1'">
+          <Data ss:Type="Number">442</Data>
+        </Cell>
+        <Cell ss:Index="8" ss:Formula="=DDESXT|PR!'MTA;JREU;MIN_PRICE'">
+          <Data ss:Type="Number">62.9900</Data>
+        </Cell>
+        <Cell ss:Index="9" ss:Formula="=DDESXT|PR!'MTA;JREU;MAX_PRICE'">
+          <Data ss:Type="Number">63.2800</Data>
+        </Cell>
+        <Cell ss:Index="10" ss:Formula="=DDESXT|PR!'MTA;JREU;TIME_LAST'" ss:StyleID="Date_HH:mm:ss">
+          <Data ss:Type="DateTime">1899-12-31T14:41:24.795</Data>
+        </Cell>
+        <Cell ss:Index="11" ss:Formula="=DDESXT|PR!'MTA;JREU;CURRENCY'">
+          <Data ss:Type="String">EUR</Data>
+        </Cell>
+        <Cell ss:Index="12" ss:Formula="=DDESXT|PR!'MTA;JREU;COUNTERVALUE'">
+          <Data ss:Type="Number">1,042,766.87</Data>
+        </Cell>
+        <Cell ss:Index="13" ss:Formula="=DDESXT|PR!'MTA;JREU;MARKET_DESCRIPTION'">
+          <Data ss:Type="String">Euronext Milan</Data>
+        </Cell>
+        <Cell ss:Index="14" ss:Formula="=DDESXT|PR!'MTA;JREU;MARKET_SYMBOL'">
+          <Data ss:Type="String">1\12420\1243340229</Data>
+        </Cell>
+        <Cell ss:Index="15" ss:Formula="=DDESXT|PR!'MTA;JREU;ISIN_CODE'">
+          <Data ss:Type="String">IE00BF4G7076</Data>
+        </Cell>
+      </Row>
+      <Row>
+        <Cell ss:Index="1" ss:Formula="=DDESXT|PR!'NYSE;GSPY;DESCRIPTION'">
+          <Data ss:Type="String">Tidal Etf Trust Gotham Enhanced 500 Etf</Data>
+        </Cell>
+        <Cell ss:Index="2" ss:Formula="=DDESXT|PR!'NYSE;GSPY;LAST'">
+          <Data ss:Type="Number">0</Data>
+        </Cell>
+        <Cell ss:Index="3" ss:Formula="=DDESXT|PR!'NYSE;GSPY;VARIATION'">
+          <Data ss:Type="Number">0</Data>
+        </Cell>
+        <Cell ss:Index="4" ss:Formula="=DDESXT|PR!'NYSE;GSPY;BID_QTY_1'">
+          <Data ss:Type="Number">0</Data>
+        </Cell>
+        <Cell ss:Index="5" ss:Formula="=DDESXT|PR!'NYSE;GSPY;BID_PRICE_1'">
+          <Data ss:Type="Number">0</Data>
+        </Cell>
+        <Cell ss:Index="6" ss:Formula="=DDESXT|PR!'NYSE;GSPY;ASK_PRICE_1'">
+          <Data ss:Type="Number">0</Data>
+        </Cell>
+        <Cell ss:Index="7" ss:Formula="=DDESXT|PR!'NYSE;GSPY;ASK_QTY_1'">
+          <Data ss:Type="Number">0</Data>
+        </Cell>
+        <Cell ss:Index="8" ss:Formula="=DDESXT|PR!'NYSE;GSPY;MIN_PRICE'">
+          <Data ss:Type="Number">0</Data>
+        </Cell>
+        <Cell ss:Index="9" ss:Formula="=DDESXT|PR!'NYSE;GSPY;MAX_PRICE'">
+          <Data ss:Type="Number">0</Data>
+        </Cell>
+        <Cell ss:Index="10" ss:Formula="=DDESXT|PR!'NYSE;GSPY;TIME_LAST'">
+          <Data ss:Type="String">
+          </Data>
+        </Cell>
+        <Cell ss:Index="11" ss:Formula="=DDESXT|PR!'NYSE;GSPY;CURRENCY'">
+          <Data ss:Type="String">USD</Data>
+        </Cell>
+        <Cell ss:Index="12" ss:Formula="=DDESXT|PR!'NYSE;GSPY;COUNTERVALUE'">
+          <Data ss:Type="Number">0</Data>
+        </Cell>
+        <Cell ss:Index="13" ss:Formula="=DDESXT|PR!'NYSE;GSPY;MARKET_DESCRIPTION'">
+          <Data ss:Type="String">NYSE</Data>
+        </Cell>
+        <Cell ss:Index="14" ss:Formula="=DDESXT|PR!'NYSE;GSPY;MARKET_SYMBOL'">
+          <Data ss:Type="String">GSPY</Data>
+        </Cell>
+        <Cell ss:Index="15" ss:Formula="=DDESXT|PR!'NYSE;GSPY;ISIN_CODE'">
+          <Data ss:Type="String">US8863648353</Data>
+        </Cell>
+      </Row>
+      <Row>
+        <Cell ss:Index="1" ss:Formula="=DDESXT|PR!'NYSE;DGRO;DESCRIPTION'">
+          <Data ss:Type="String">Ishares Trust Core Divid Gwth</Data>
+        </Cell>
+        <Cell ss:Index="2" ss:Formula="=DDESXT|PR!'NYSE;DGRO;LAST'">
+          <Data ss:Type="Number">0</Data>
+        </Cell>
+        <Cell ss:Index="3" ss:Formula="=DDESXT|PR!'NYSE;DGRO;VARIATION'">
+          <Data ss:Type="Number">0</Data>
+        </Cell>
+        <Cell ss:Index="4" ss:Formula="=DDESXT|PR!'NYSE;DGRO;BID_QTY_1'">
+          <Data ss:Type="Number">3</Data>
+        </Cell>
+        <Cell ss:Index="5" ss:Formula="=DDESXT|PR!'NYSE;DGRO;BID_PRICE_1'">
+          <Data ss:Type="Number">75.1000</Data>
+        </Cell>
+        <Cell ss:Index="6" ss:Formula="=DDESXT|PR!'NYSE;DGRO;ASK_PRICE_1'">
+          <Data ss:Type="Number">0</Data>
+        </Cell>
+        <Cell ss:Index="7" ss:Formula="=DDESXT|PR!'NYSE;DGRO;ASK_QTY_1'">
+          <Data ss:Type="Number">4</Data>
+        </Cell>
+        <Cell ss:Index="8" ss:Formula="=DDESXT|PR!'NYSE;DGRO;MIN_PRICE'">
+          <Data ss:Type="Number">0</Data>
+        </Cell>
+        <Cell ss:Index="9" ss:Formula="=DDESXT|PR!'NYSE;DGRO;MAX_PRICE'">
+          <Data ss:Type="Number">0</Data>
+        </Cell>
+        <Cell ss:Index="10" ss:Formula="=DDESXT|PR!'NYSE;DGRO;TIME_LAST'" ss:StyleID="Date_HH:mm:ss">
+          <Data ss:Type="DateTime">1899-12-31T12:55:17.101</Data>
+        </Cell>
+        <Cell ss:Index="11" ss:Formula="=DDESXT|PR!'NYSE;DGRO;CURRENCY'">
+          <Data ss:Type="String">USD</Data>
+        </Cell>
+        <Cell ss:Index="12" ss:Formula="=DDESXT|PR!'NYSE;DGRO;COUNTERVALUE'">
+          <Data ss:Type="Number">64,964.00</Data>
+        </Cell>
+        <Cell ss:Index="13" ss:Formula="=DDESXT|PR!'NYSE;DGRO;MARKET_DESCRIPTION'">
+          <Data ss:Type="String">NYSE</Data>
+        </Cell>
+        <Cell ss:Index="14" ss:Formula="=DDESXT|PR!'NYSE;DGRO;MARKET_SYMBOL'">
+          <Data ss:Type="String">DGRO</Data>
+        </Cell>
+        <Cell ss:Index="15" ss:Formula="=DDESXT|PR!'NYSE;DGRO;ISIN_CODE'">
+          <Data ss:Type="String">US46434V6213</Data>
+        </Cell>
+      </Row>
+      <Row>
+        <Cell ss:Index="1" ss:Formula="=DDESXT|PR!'MTA;SGLE;DESCRIPTION'">
+          <Data ss:Type="String">Invesco Physical Gold Eur Hedged Etc</Data>
+        </Cell>
+        <Cell ss:Index="2" ss:Formula="=DDESXT|PR!'MTA;SGLE;LAST'">
+          <Data ss:Type="Number">91.9000</Data>
+        </Cell>
+        <Cell ss:Index="3" ss:Formula="=DDESXT|PR!'MTA;SGLE;VARIATION'">
+          <Data ss:Type="Number">-1.23</Data>
+        </Cell>
+        <Cell ss:Index="4" ss:Formula="=DDESXT|PR!'MTA;SGLE;BID_QTY_1'">
+          <Data ss:Type="Number">54</Data>
+        </Cell>
+        <Cell ss:Index="5" ss:Formula="=DDESXT|PR!'MTA;SGLE;BID_PRICE_1'">
+          <Data ss:Type="Number">91.9300</Data>
+        </Cell>
+        <Cell ss:Index="6" ss:Formula="=DDESXT|PR!'MTA;SGLE;ASK_PRICE_1'">
+          <Data ss:Type="Number">92.0000</Data>
+        </Cell>
+        <Cell ss:Index="7" ss:Formula="=DDESXT|PR!'MTA;SGLE;ASK_QTY_1'">
+          <Data ss:Type="Number">16</Data>
+        </Cell>
+        <Cell ss:Index="8" ss:Formula="=DDESXT|PR!'MTA;SGLE;MIN_PRICE'">
+          <Data ss:Type="Number">91.3700</Data>
+        </Cell>
+        <Cell ss:Index="9" ss:Formula="=DDESXT|PR!'MTA;SGLE;MAX_PRICE'">
+          <Data ss:Type="Number">92.6200</Data>
+        </Cell>
+        <Cell ss:Index="10" ss:Formula="=DDESXT|PR!'MTA;SGLE;TIME_LAST'" ss:StyleID="Date_HH:mm:ss">
+          <Data ss:Type="DateTime">1899-12-31T14:54:39.493</Data>
+        </Cell>
+        <Cell ss:Index="11" ss:Formula="=DDESXT|PR!'MTA;SGLE;CURRENCY'">
+          <Data ss:Type="String">EUR</Data>
+        </Cell>
+        <Cell ss:Index="12" ss:Formula="=DDESXT|PR!'MTA;SGLE;COUNTERVALUE'">
+          <Data ss:Type="Number">911,449.98</Data>
+        </Cell>
+        <Cell ss:Index="13" ss:Formula="=DDESXT|PR!'MTA;SGLE;MARKET_DESCRIPTION'">
+          <Data ss:Type="String">Euronext Milan</Data>
+        </Cell>
+        <Cell ss:Index="14" ss:Formula="=DDESXT|PR!'MTA;SGLE;MARKET_SYMBOL'">
+          <Data ss:Type="String">1\12420\1243333029</Data>
+        </Cell>
+        <Cell ss:Index="15" ss:Formula="=DDESXT|PR!'MTA;SGLE;ISIN_CODE'">
+          <Data ss:Type="String">XS2183935274</Data>
+        </Cell>
+      </Row>
+      <Row>
+        <Cell ss:Index="1" ss:Formula="=DDESXT|PR!'MTA;GOLD;DESCRIPTION'">
+          <Data ss:Type="String">Amundi Physical Gold Etc</Data>
+        </Cell>
+        <Cell ss:Index="2" ss:Formula="=DDESXT|PR!'MTA;GOLD;LAST'">
+          <Data ss:Type="Number">140.1100</Data>
+        </Cell>
+        <Cell ss:Index="3" ss:Formula="=DDESXT|PR!'MTA;GOLD;VARIATION'">
+          <Data ss:Type="Number">-1.02</Data>
+        </Cell>
+        <Cell ss:Index="4" ss:Formula="=DDESXT|PR!'MTA;GOLD;BID_QTY_1'">
+          <Data ss:Type="Number">41</Data>
+        </Cell>
+        <Cell ss:Index="5" ss:Formula="=DDESXT|PR!'MTA;GOLD;BID_PRICE_1'">
+          <Data ss:Type="Number">140.1500</Data>
+        </Cell>
+        <Cell ss:Index="6" ss:Formula="=DDESXT|PR!'MTA;GOLD;ASK_PRICE_1'">
+          <Data ss:Type="Number">140.2000</Data>
+        </Cell>
+        <Cell ss:Index="7" ss:Formula="=DDESXT|PR!'MTA;GOLD;ASK_QTY_1'">
+          <Data ss:Type="Number">225</Data>
+        </Cell>
+        <Cell ss:Index="8" ss:Formula="=DDESXT|PR!'MTA;GOLD;MIN_PRICE'">
+          <Data ss:Type="Number">139.5400</Data>
+        </Cell>
+        <Cell ss:Index="9" ss:Formula="=DDESXT|PR!'MTA;GOLD;MAX_PRICE'">
+          <Data ss:Type="Number">141.1200</Data>
+        </Cell>
+        <Cell ss:Index="10" ss:Formula="=DDESXT|PR!'MTA;GOLD;TIME_LAST'" ss:StyleID="Date_HH:mm:ss">
+          <Data ss:Type="DateTime">1899-12-31T14:54:55.558</Data>
+        </Cell>
+        <Cell ss:Index="11" ss:Formula="=DDESXT|PR!'MTA;GOLD;CURRENCY'">
+          <Data ss:Type="String">EUR</Data>
+        </Cell>
+        <Cell ss:Index="12" ss:Formula="=DDESXT|PR!'MTA;GOLD;COUNTERVALUE'">
+          <Data ss:Type="Number">1,472,379.29</Data>
+        </Cell>
+        <Cell ss:Index="13" ss:Formula="=DDESXT|PR!'MTA;GOLD;MARKET_DESCRIPTION'">
+          <Data ss:Type="String">Euronext Milan</Data>
+        </Cell>
+        <Cell ss:Index="14" ss:Formula="=DDESXT|PR!'MTA;GOLD;MARKET_SYMBOL'">
+          <Data ss:Type="String">1\12420\1243369109</Data>
+        </Cell>
+        <Cell ss:Index="15" ss:Formula="=DDESXT|PR!'MTA;GOLD;ISIN_CODE'">
+          <Data ss:Type="String">FR0013416716</Data>
+        </Cell>
+      </Row>
+      <Row>
+        <Cell ss:Index="1" ss:Formula="=DDESXT|PR!'MTA;COPA;DESCRIPTION'">
+          <Data ss:Type="String">Wisdomtree Copper</Data>
+        </Cell>
+        <Cell ss:Index="2" ss:Formula="=DDESXT|PR!'MTA;COPA;LAST'">
+          <Data ss:Type="Number">46.7350</Data>
+        </Cell>
+        <Cell ss:Index="3" ss:Formula="=DDESXT|PR!'MTA;COPA;VARIATION'">
+          <Data ss:Type="Number">-0.53</Data>
+        </Cell>
+        <Cell ss:Index="4" ss:Formula="=DDESXT|PR!'MTA;COPA;BID_QTY_1'">
+          <Data ss:Type="Number">1,500</Data>
+        </Cell>
+        <Cell ss:Index="5" ss:Formula="=DDESXT|PR!'MTA;COPA;BID_PRICE_1'">
+          <Data ss:Type="Number">46.7650</Data>
+        </Cell>
+        <Cell ss:Index="6" ss:Formula="=DDESXT|PR!'MTA;COPA;ASK_PRICE_1'">
+          <Data ss:Type="Number">46.8100</Data>
+        </Cell>
+        <Cell ss:Index="7" ss:Formula="=DDESXT|PR!'MTA;COPA;ASK_QTY_1'">
+          <Data ss:Type="Number">1,426</Data>
+        </Cell>
+        <Cell ss:Index="8" ss:Formula="=DDESXT|PR!'MTA;COPA;MIN_PRICE'">
+          <Data ss:Type="Number">46.5600</Data>
+        </Cell>
+        <Cell ss:Index="9" ss:Formula="=DDESXT|PR!'MTA;COPA;MAX_PRICE'">
+          <Data ss:Type="Number">46.9550</Data>
+        </Cell>
+        <Cell ss:Index="10" ss:Formula="=DDESXT|PR!'MTA;COPA;TIME_LAST'" ss:StyleID="Date_HH:mm:ss">
+          <Data ss:Type="DateTime">1899-12-31T14:54:02.868</Data>
+        </Cell>
+        <Cell ss:Index="11" ss:Formula="=DDESXT|PR!'MTA;COPA;CURRENCY'">
+          <Data ss:Type="String">EUR</Data>
+        </Cell>
+        <Cell ss:Index="12" ss:Formula="=DDESXT|PR!'MTA;COPA;COUNTERVALUE'">
+          <Data ss:Type="Number">456,676.90</Data>
+        </Cell>
+        <Cell ss:Index="13" ss:Formula="=DDESXT|PR!'MTA;COPA;MARKET_DESCRIPTION'">
+          <Data ss:Type="String">Euronext Milan</Data>
+        </Cell>
+        <Cell ss:Index="14" ss:Formula="=DDESXT|PR!'MTA;COPA;MARKET_SYMBOL'">
+          <Data ss:Type="String">1\12420\1243339759</Data>
+        </Cell>
+        <Cell ss:Index="15" ss:Formula="=DDESXT|PR!'MTA;COPA;ISIN_CODE'">
+          <Data ss:Type="String">GB00B15KXQ89</Data>
+        </Cell>
+      </Row>
+      <Row>
+        <Cell ss:Index="1" ss:Formula="=DDESXT|PR!'MTA;PHAG;DESCRIPTION'">
+          <Data ss:Type="String">Wisdomtree Physical Silver</Data>
+        </Cell>
+        <Cell ss:Index="2" ss:Formula="=DDESXT|PR!'MTA;PHAG;LAST'">
+          <Data ss:Type="Number">50.1100</Data>
+        </Cell>
+        <Cell ss:Index="3" ss:Formula="=DDESXT|PR!'MTA;PHAG;VARIATION'">
+          <Data ss:Type="Number">-1.78</Data>
+        </Cell>
+        <Cell ss:Index="4" ss:Formula="=DDESXT|PR!'MTA;PHAG;BID_QTY_1'">
+          <Data ss:Type="Number">457</Data>
+        </Cell>
+        <Cell ss:Index="5" ss:Formula="=DDESXT|PR!'MTA;PHAG;BID_PRICE_1'">
+          <Data ss:Type="Number">50.1000</Data>
+        </Cell>
+        <Cell ss:Index="6" ss:Formula="=DDESXT|PR!'MTA;PHAG;ASK_PRICE_1'">
+          <Data ss:Type="Number">50.1500</Data>
+        </Cell>
+        <Cell ss:Index="7" ss:Formula="=DDESXT|PR!'MTA;PHAG;ASK_QTY_1'">
+          <Data ss:Type="Number">9,384</Data>
+        </Cell>
+        <Cell ss:Index="8" ss:Formula="=DDESXT|PR!'MTA;PHAG;MIN_PRICE'">
+          <Data ss:Type="Number">49.6000</Data>
+        </Cell>
+        <Cell ss:Index="9" ss:Formula="=DDESXT|PR!'MTA;PHAG;MAX_PRICE'">
+          <Data ss:Type="Number">50.9600</Data>
+        </Cell>
+        <Cell ss:Index="10" ss:Formula="=DDESXT|PR!'MTA;PHAG;TIME_LAST'" ss:StyleID="Date_HH:mm:ss">
+          <Data ss:Type="DateTime">1899-12-31T14:54:58.081</Data>
+        </Cell>
+        <Cell ss:Index="11" ss:Formula="=DDESXT|PR!'MTA;PHAG;CURRENCY'">
+          <Data ss:Type="String">EUR</Data>
+        </Cell>
+        <Cell ss:Index="12" ss:Formula="=DDESXT|PR!'MTA;PHAG;COUNTERVALUE'">
+          <Data ss:Type="Number">2,534,896.69</Data>
+        </Cell>
+        <Cell ss:Index="13" ss:Formula="=DDESXT|PR!'MTA;PHAG;MARKET_DESCRIPTION'">
+          <Data ss:Type="String">Euronext Milan</Data>
+        </Cell>
+        <Cell ss:Index="14" ss:Formula="=DDESXT|PR!'MTA;PHAG;MARKET_SYMBOL'">
+          <Data ss:Type="String">1\12420\1243341629</Data>
+        </Cell>
+        <Cell ss:Index="15" ss:Formula="=DDESXT|PR!'MTA;PHAG;ISIN_CODE'">
+          <Data ss:Type="String">JE00B1VS3333</Data>
+        </Cell>
+      </Row>
+      <Row>
+        <Cell ss:Index="1" ss:Formula="=DDESXT|PR!'MTA;WSLV;DESCRIPTION'">
+          <Data ss:Type="String">Wisdomtree Core Physical Silver</Data>
+        </Cell>
+        <Cell ss:Index="2" ss:Formula="=DDESXT|PR!'MTA;WSLV;LAST'">
+          <Data ss:Type="Number">54.6300</Data>
+        </Cell>
+        <Cell ss:Index="3" ss:Formula="=DDESXT|PR!'MTA;WSLV;VARIATION'">
+          <Data ss:Type="Number">-2.08</Data>
+        </Cell>
+        <Cell ss:Index="4" ss:Formula="=DDESXT|PR!'MTA;WSLV;BID_QTY_1'">
+          <Data ss:Type="Number">426</Data>
+        </Cell>
+        <Cell ss:Index="5" ss:Formula="=DDESXT|PR!'MTA;WSLV;BID_PRICE_1'">
+          <Data ss:Type="Number">54.8400</Data>
+        </Cell>
+        <Cell ss:Index="6" ss:Formula="=DDESXT|PR!'MTA;WSLV;ASK_PRICE_1'">
+          <Data ss:Type="Number">54.8900</Data>
+        </Cell>
+        <Cell ss:Index="7" ss:Formula="=DDESXT|PR!'MTA;WSLV;ASK_QTY_1'">
+          <Data ss:Type="Number">426</Data>
+        </Cell>
+        <Cell ss:Index="8" ss:Formula="=DDESXT|PR!'MTA;WSLV;MIN_PRICE'">
+          <Data ss:Type="Number">54.3500</Data>
+        </Cell>
+        <Cell ss:Index="9" ss:Formula="=DDESXT|PR!'MTA;WSLV;MAX_PRICE'">
+          <Data ss:Type="Number">55.7400</Data>
+        </Cell>
+        <Cell ss:Index="10" ss:Formula="=DDESXT|PR!'MTA;WSLV;TIME_LAST'" ss:StyleID="Date_HH:mm:ss">
+          <Data ss:Type="DateTime">1899-12-31T14:50:55.126</Data>
+        </Cell>
+        <Cell ss:Index="11" ss:Formula="=DDESXT|PR!'MTA;WSLV;CURRENCY'">
+          <Data ss:Type="String">EUR</Data>
+        </Cell>
+        <Cell ss:Index="12" ss:Formula="=DDESXT|PR!'MTA;WSLV;COUNTERVALUE'">
+          <Data ss:Type="Number">210,360.11</Data>
+        </Cell>
+        <Cell ss:Index="13" ss:Formula="=DDESXT|PR!'MTA;WSLV;MARKET_DESCRIPTION'">
+          <Data ss:Type="String">Euronext Milan</Data>
+        </Cell>
+        <Cell ss:Index="14" ss:Formula="=DDESXT|PR!'MTA;WSLV;MARKET_SYMBOL'">
+          <Data ss:Type="String">1\12420\1243974014</Data>
+        </Cell>
+        <Cell ss:Index="15" ss:Formula="=DDESXT|PR!'MTA;WSLV;ISIN_CODE'">
+          <Data ss:Type="String">JE00BQRFDY49</Data>
+        </Cell>
+      </Row>
+      <Row>
+        <Cell ss:Index="1" ss:Formula="=DDESXT|PR!'XETRA;8PSB;DESCRIPTION'">
+          <Data ss:Type="String">Inv.phy.mkt.o.e.etc00 Xag</Data>
+        </Cell>
+        <Cell ss:Index="2" ss:Formula="=DDESXT|PR!'XETRA;8PSB;LAST'">
+          <Data ss:Type="Number">52.8150</Data>
+        </Cell>
+        <Cell ss:Index="3" ss:Formula="=DDESXT|PR!'XETRA;8PSB;VARIATION'">
+          <Data ss:Type="Number">-1.07</Data>
+        </Cell>
+        <Cell ss:Index="4" ss:Formula="=DDESXT|PR!'XETRA;8PSB;BID_QTY_1'">
+          <Data ss:Type="Number">1,066</Data>
+        </Cell>
+        <Cell ss:Index="5" ss:Formula="=DDESXT|PR!'XETRA;8PSB;BID_PRICE_1'">
+          <Data ss:Type="Number">52.7800</Data>
+        </Cell>
+        <Cell ss:Index="6" ss:Formula="=DDESXT|PR!'XETRA;8PSB;ASK_PRICE_1'">
+          <Data ss:Type="Number">52.8150</Data>
+        </Cell>
+        <Cell ss:Index="7" ss:Formula="=DDESXT|PR!'XETRA;8PSB;ASK_QTY_1'">
+          <Data ss:Type="Number">773</Data>
+        </Cell>
+        <Cell ss:Index="8" ss:Formula="=DDESXT|PR!'XETRA;8PSB;MIN_PRICE'">
+          <Data ss:Type="Number">52.7900</Data>
+        </Cell>
+        <Cell ss:Index="9" ss:Formula="=DDESXT|PR!'XETRA;8PSB;MAX_PRICE'">
+          <Data ss:Type="Number">53.3450</Data>
+        </Cell>
+        <Cell ss:Index="10" ss:Formula="=DDESXT|PR!'XETRA;8PSB;TIME_LAST'" ss:StyleID="Date_HH:mm:ss">
+          <Data ss:Type="DateTime">1899-12-31T12:58:05.287</Data>
+        </Cell>
+        <Cell ss:Index="11" ss:Formula="=DDESXT|PR!'XETRA;8PSB;CURRENCY'">
+          <Data ss:Type="String">EUR</Data>
+        </Cell>
+        <Cell ss:Index="12" ss:Formula="=DDESXT|PR!'XETRA;8PSB;COUNTERVALUE'">
+          <Data ss:Type="Number">702,106.00</Data>
+        </Cell>
+        <Cell ss:Index="13" ss:Formula="=DDESXT|PR!'XETRA;8PSB;MARKET_DESCRIPTION'">
+          <Data ss:Type="String">XETRA</Data>
+        </Cell>
+        <Cell ss:Index="14" ss:Formula="=DDESXT|PR!'XETRA;8PSB;MARKET_SYMBOL'">
+          <Data ss:Type="String">P:8PSB</Data>
+        </Cell>
+        <Cell ss:Index="15" ss:Formula="=DDESXT|PR!'XETRA;8PSB;ISIN_CODE'">
+          <Data ss:Type="String">IE00B43VDT70</Data>
+        </Cell>
+      </Row>
+      <Row>
+        <Cell ss:Index="1" ss:Formula="=DDESXT|PR!'NASDAQ;QTUM;DESCRIPTION'">
+          <Data ss:Type="String">Etf Series Solutions Defiance Quantum Etf</Data>
+        </Cell>
+        <Cell ss:Index="2" ss:Formula="=DDESXT|PR!'NASDAQ;QTUM;LAST'">
+          <Data ss:Type="Number">0</Data>
+        </Cell>
+        <Cell ss:Index="3" ss:Formula="=DDESXT|PR!'NASDAQ;QTUM;VARIATION'">
+          <Data ss:Type="Number">0</Data>
+        </Cell>
+        <Cell ss:Index="4" ss:Formula="=DDESXT|PR!'NASDAQ;QTUM;BID_QTY_1'">
+          <Data ss:Type="Number">1</Data>
+        </Cell>
+        <Cell ss:Index="5" ss:Formula="=DDESXT|PR!'NASDAQ;QTUM;BID_PRICE_1'">
+          <Data ss:Type="Number">153.7800</Data>
+        </Cell>
+        <Cell ss:Index="6" ss:Formula="=DDESXT|PR!'NASDAQ;QTUM;ASK_PRICE_1'">
+          <Data ss:Type="Number">159.5000</Data>
+        </Cell>
+        <Cell ss:Index="7" ss:Formula="=DDESXT|PR!'NASDAQ;QTUM;ASK_QTY_1'">
+          <Data ss:Type="Number">100</Data>
+        </Cell>
+        <Cell ss:Index="8" ss:Formula="=DDESXT|PR!'NASDAQ;QTUM;MIN_PRICE'">
+          <Data ss:Type="Number">0</Data>
+        </Cell>
+        <Cell ss:Index="9" ss:Formula="=DDESXT|PR!'NASDAQ;QTUM;MAX_PRICE'">
+          <Data ss:Type="Number">0</Data>
+        </Cell>
+        <Cell ss:Index="10" ss:Formula="=DDESXT|PR!'NASDAQ;QTUM;TIME_LAST'" ss:StyleID="Date_HH:mm:ss">
+          <Data ss:Type="DateTime">1899-12-31T12:57:45.987</Data>
+        </Cell>
+        <Cell ss:Index="11" ss:Formula="=DDESXT|PR!'NASDAQ;QTUM;CURRENCY'">
+          <Data ss:Type="String">USD</Data>
+        </Cell>
+        <Cell ss:Index="12" ss:Formula="=DDESXT|PR!'NASDAQ;QTUM;COUNTERVALUE'">
+          <Data ss:Type="Number">991,629.00</Data>
+        </Cell>
+        <Cell ss:Index="13" ss:Formula="=DDESXT|PR!'NASDAQ;QTUM;MARKET_DESCRIPTION'">
+          <Data ss:Type="String">NASDAQ</Data>
+        </Cell>
+        <Cell ss:Index="14" ss:Formula="=DDESXT|PR!'NASDAQ;QTUM;MARKET_SYMBOL'">
+          <Data ss:Type="String">QTUM</Data>
+        </Cell>
+        <Cell ss:Index="15" ss:Formula="=DDESXT|PR!'NASDAQ;QTUM;ISIN_CODE'">
+          <Data ss:Type="String">US26922A4206</Data>
+        </Cell>
+      </Row>
+      <Row>
+        <Cell ss:Index="1" ss:Formula="=DDESXT|PR!'MTA;IWDE;DESCRIPTION'">
+          <Data ss:Type="String">Ishares Msci World Eur Hdg Ucits Etf Acc</Data>
+        </Cell>
+        <Cell ss:Index="2" ss:Formula="=DDESXT|PR!'MTA;IWDE;LAST'">
+          <Data ss:Type="Number">114.0800</Data>
+        </Cell>
+        <Cell ss:Index="3" ss:Formula="=DDESXT|PR!'MTA;IWDE;VARIATION'">
+          <Data ss:Type="Number">0.05</Data>
+        </Cell>
+        <Cell ss:Index="4" ss:Formula="=DDESXT|PR!'MTA;IWDE;BID_QTY_1'">
+          <Data ss:Type="Number">1,823</Data>
+        </Cell>
+        <Cell ss:Index="5" ss:Formula="=DDESXT|PR!'MTA;IWDE;BID_PRICE_1'">
+          <Data ss:Type="Number">114.0400</Data>
+        </Cell>
+        <Cell ss:Index="6" ss:Formula="=DDESXT|PR!'MTA;IWDE;ASK_PRICE_1'">
+          <Data ss:Type="Number">114.1000</Data>
+        </Cell>
+        <Cell ss:Index="7" ss:Formula="=DDESXT|PR!'MTA;IWDE;ASK_QTY_1'">
+          <Data ss:Type="Number">185</Data>
+        </Cell>
+        <Cell ss:Index="8" ss:Formula="=DDESXT|PR!'MTA;IWDE;MIN_PRICE'">
+          <Data ss:Type="Number">113.7000</Data>
+        </Cell>
+        <Cell ss:Index="9" ss:Formula="=DDESXT|PR!'MTA;IWDE;MAX_PRICE'">
+          <Data ss:Type="Number">114.4200</Data>
+        </Cell>
+        <Cell ss:Index="10" ss:Formula="=DDESXT|PR!'MTA;IWDE;TIME_LAST'" ss:StyleID="Date_HH:mm:ss">
+          <Data ss:Type="DateTime">1899-12-31T14:55:05.941</Data>
+        </Cell>
+        <Cell ss:Index="11" ss:Formula="=DDESXT|PR!'MTA;IWDE;CURRENCY'">
+          <Data ss:Type="String">EUR</Data>
+        </Cell>
+        <Cell ss:Index="12" ss:Formula="=DDESXT|PR!'MTA;IWDE;COUNTERVALUE'">
+          <Data ss:Type="Number">1,412,939.24</Data>
+        </Cell>
+        <Cell ss:Index="13" ss:Formula="=DDESXT|PR!'MTA;IWDE;MARKET_DESCRIPTION'">
+          <Data ss:Type="String">Euronext Milan</Data>
+        </Cell>
+        <Cell ss:Index="14" ss:Formula="=DDESXT|PR!'MTA;IWDE;MARKET_SYMBOL'">
+          <Data ss:Type="String">1\12420\1243340998</Data>
+        </Cell>
+        <Cell ss:Index="15" ss:Formula="=DDESXT|PR!'MTA;IWDE;ISIN_CODE'">
+          <Data ss:Type="String">IE00B441G979</Data>
+        </Cell>
+      </Row>
+      <Row>
+        <Cell ss:Index="1" ss:Formula="=DDESXT|PR!'MTA;ISAC;DESCRIPTION'">
+          <Data ss:Type="String">Ishares Msci Acwi Ucits Etf</Data>
+        </Cell>
+        <Cell ss:Index="2" ss:Formula="=DDESXT|PR!'MTA;ISAC;LAST'">
+          <Data ss:Type="Number">102.0300</Data>
+        </Cell>
+        <Cell ss:Index="3" ss:Formula="=DDESXT|PR!'MTA;ISAC;VARIATION'">
+          <Data ss:Type="Number">0.09</Data>
+        </Cell>
+        <Cell ss:Index="4" ss:Formula="=DDESXT|PR!'MTA;ISAC;BID_QTY_1'">
+          <Data ss:Type="Number">1,050</Data>
+        </Cell>
+        <Cell ss:Index="5" ss:Formula="=DDESXT|PR!'MTA;ISAC;BID_PRICE_1'">
+          <Data ss:Type="Number">102.0700</Data>
+        </Cell>
+        <Cell ss:Index="6" ss:Formula="=DDESXT|PR!'MTA;ISAC;ASK_PRICE_1'">
+          <Data ss:Type="Number">102.1000</Data>
+        </Cell>
+        <Cell ss:Index="7" ss:Formula="=DDESXT|PR!'MTA;ISAC;ASK_QTY_1'">
+          <Data ss:Type="Number">272</Data>
+        </Cell>
+        <Cell ss:Index="8" ss:Formula="=DDESXT|PR!'MTA;ISAC;MIN_PRICE'">
+          <Data ss:Type="Number">101.8000</Data>
+        </Cell>
+        <Cell ss:Index="9" ss:Formula="=DDESXT|PR!'MTA;ISAC;MAX_PRICE'">
+          <Data ss:Type="Number">102.4600</Data>
+        </Cell>
+        <Cell ss:Index="10" ss:Formula="=DDESXT|PR!'MTA;ISAC;TIME_LAST'" ss:StyleID="Date_HH:mm:ss">
+          <Data ss:Type="DateTime">1899-12-31T14:46:35.840</Data>
+        </Cell>
+        <Cell ss:Index="11" ss:Formula="=DDESXT|PR!'MTA;ISAC;CURRENCY'">
+          <Data ss:Type="String">EUR</Data>
+        </Cell>
+        <Cell ss:Index="12" ss:Formula="=DDESXT|PR!'MTA;ISAC;COUNTERVALUE'">
+          <Data ss:Type="Number">1,012,301.38</Data>
+        </Cell>
+        <Cell ss:Index="13" ss:Formula="=DDESXT|PR!'MTA;ISAC;MARKET_DESCRIPTION'">
+          <Data ss:Type="String">Euronext Milan</Data>
+        </Cell>
+        <Cell ss:Index="14" ss:Formula="=DDESXT|PR!'MTA;ISAC;MARKET_SYMBOL'">
+          <Data ss:Type="String">1\12420\1243942454</Data>
+        </Cell>
+        <Cell ss:Index="15" ss:Formula="=DDESXT|PR!'MTA;ISAC;ISIN_CODE'">
+          <Data ss:Type="String">IE00B6R52259</Data>
+        </Cell>
+      </Row>
+      <Row>
+        <Cell ss:Index="1" ss:Formula="=DDESXT|PR!'MTA;COCO;DESCRIPTION'">
+          <Data ss:Type="String">Wisdomtree Cocoa</Data>
+        </Cell>
+        <Cell ss:Index="2" ss:Formula="=DDESXT|PR!'MTA;COCO;LAST'">
+          <Data ss:Type="Number">5.3850</Data>
+        </Cell>
+        <Cell ss:Index="3" ss:Formula="=DDESXT|PR!'MTA;COCO;VARIATION'">
+          <Data ss:Type="Number">-0.31</Data>
+        </Cell>
+        <Cell ss:Index="4" ss:Formula="=DDESXT|PR!'MTA;COCO;BID_QTY_1'">
+          <Data ss:Type="Number">7,050</Data>
+        </Cell>
+        <Cell ss:Index="5" ss:Formula="=DDESXT|PR!'MTA;COCO;BID_PRICE_1'">
+          <Data ss:Type="Number">5.3570</Data>
+        </Cell>
+        <Cell ss:Index="6" ss:Formula="=DDESXT|PR!'MTA;COCO;ASK_PRICE_1'">
+          <Data ss:Type="Number">5.3640</Data>
+        </Cell>
+        <Cell ss:Index="7" ss:Formula="=DDESXT|PR!'MTA;COCO;ASK_QTY_1'">
+          <Data ss:Type="Number">4,700</Data>
+        </Cell>
+        <Cell ss:Index="8" ss:Formula="=DDESXT|PR!'MTA;COCO;MIN_PRICE'">
+          <Data ss:Type="Number">5.3500</Data>
+        </Cell>
+        <Cell ss:Index="9" ss:Formula="=DDESXT|PR!'MTA;COCO;MAX_PRICE'">
+          <Data ss:Type="Number">5.4480</Data>
+        </Cell>
+        <Cell ss:Index="10" ss:Formula="=DDESXT|PR!'MTA;COCO;TIME_LAST'" ss:StyleID="Date_HH:mm:ss">
+          <Data ss:Type="DateTime">1899-12-31T14:40:53.337</Data>
+        </Cell>
+        <Cell ss:Index="11" ss:Formula="=DDESXT|PR!'MTA;COCO;CURRENCY'">
+          <Data ss:Type="String">EUR</Data>
+        </Cell>
+        <Cell ss:Index="12" ss:Formula="=DDESXT|PR!'MTA;COCO;COUNTERVALUE'">
+          <Data ss:Type="Number">217,393.71</Data>
+        </Cell>
+        <Cell ss:Index="13" ss:Formula="=DDESXT|PR!'MTA;COCO;MARKET_DESCRIPTION'">
+          <Data ss:Type="String">Euronext Milan</Data>
+        </Cell>
+        <Cell ss:Index="14" ss:Formula="=DDESXT|PR!'MTA;COCO;MARKET_SYMBOL'">
+          <Data ss:Type="String">1\12420\1243310851</Data>
+        </Cell>
+        <Cell ss:Index="15" ss:Formula="=DDESXT|PR!'MTA;COCO;ISIN_CODE'">
+          <Data ss:Type="String">JE00B2QXZK10</Data>
+        </Cell>
+      </Row>
+      <Row>
+        <Cell ss:Index="1" ss:Formula="=DDESXT|PR!'MTA;COFF;DESCRIPTION'">
+          <Data ss:Type="String">Wisdomtree Coffee</Data>
+        </Cell>
+        <Cell ss:Index="2" ss:Formula="=DDESXT|PR!'MTA;COFF;LAST'">
+          <Data ss:Type="Number">45.0500</Data>
+        </Cell>
+        <Cell ss:Index="3" ss:Formula="=DDESXT|PR!'MTA;COFF;VARIATION'">
+          <Data ss:Type="Number">1.56</Data>
+        </Cell>
+        <Cell ss:Index="4" ss:Formula="=DDESXT|PR!'MTA;COFF;BID_QTY_1'">
+          <Data ss:Type="Number">1,370</Data>
+        </Cell>
+        <Cell ss:Index="5" ss:Formula="=DDESXT|PR!'MTA;COFF;BID_PRICE_1'">
+          <Data ss:Type="Number">44.7050</Data>
+        </Cell>
+        <Cell ss:Index="6" ss:Formula="=DDESXT|PR!'MTA;COFF;ASK_PRICE_1'">
+          <Data ss:Type="Number">44.7800</Data>
+        </Cell>
+        <Cell ss:Index="7" ss:Formula="=DDESXT|PR!'MTA;COFF;ASK_QTY_1'">
+          <Data ss:Type="Number">886</Data>
+        </Cell>
+        <Cell ss:Index="8" ss:Formula="=DDESXT|PR!'MTA;COFF;MIN_PRICE'">
+          <Data ss:Type="Number">44.1000</Data>
+        </Cell>
+        <Cell ss:Index="9" ss:Formula="=DDESXT|PR!'MTA;COFF;MAX_PRICE'">
+          <Data ss:Type="Number">45.0850</Data>
+        </Cell>
+        <Cell ss:Index="10" ss:Formula="=DDESXT|PR!'MTA;COFF;TIME_LAST'" ss:StyleID="Date_HH:mm:ss">
+          <Data ss:Type="DateTime">1899-12-31T14:09:29.998</Data>
+        </Cell>
+        <Cell ss:Index="11" ss:Formula="=DDESXT|PR!'MTA;COFF;CURRENCY'">
+          <Data ss:Type="String">EUR</Data>
+        </Cell>
+        <Cell ss:Index="12" ss:Formula="=DDESXT|PR!'MTA;COFF;COUNTERVALUE'">
+          <Data ss:Type="Number">26,195.04</Data>
+        </Cell>
+        <Cell ss:Index="13" ss:Formula="=DDESXT|PR!'MTA;COFF;MARKET_DESCRIPTION'">
+          <Data ss:Type="String">Euronext Milan</Data>
+        </Cell>
+        <Cell ss:Index="14" ss:Formula="=DDESXT|PR!'MTA;COFF;MARKET_SYMBOL'">
+          <Data ss:Type="String">1\12420\1243665547</Data>
+        </Cell>
+        <Cell ss:Index="15" ss:Formula="=DDESXT|PR!'MTA;COFF;ISIN_CODE'">
+          <Data ss:Type="String">JE00BN7KB557</Data>
+        </Cell>
+      </Row>
+      <Row>
+        <Cell ss:Index="1" ss:Formula="=DDESXT|PR!'MTA;SBUL;DESCRIPTION'">
+          <Data ss:Type="String">Wisdomtree Gold 1x Daily Short</Data>
+        </Cell>
+        <Cell ss:Index="2" ss:Formula="=DDESXT|PR!'MTA;SBUL;LAST'">
+          <Data ss:Type="Number">7.2890</Data>
+        </Cell>
+        <Cell ss:Index="3" ss:Formula="=DDESXT|PR!'MTA;SBUL;VARIATION'">
+          <Data ss:Type="Number">1.41</Data>
+        </Cell>
+        <Cell ss:Index="4" ss:Formula="=DDESXT|PR!'MTA;SBUL;BID_QTY_1'">
+          <Data ss:Type="Number">10,400</Data>
+        </Cell>
+        <Cell ss:Index="5" ss:Formula="=DDESXT|PR!'MTA;SBUL;BID_PRICE_1'">
+          <Data ss:Type="Number">7.2780</Data>
+        </Cell>
+        <Cell ss:Index="6" ss:Formula="=DDESXT|PR!'MTA;SBUL;ASK_PRICE_1'">
+          <Data ss:Type="Number">7.2820</Data>
+        </Cell>
+        <Cell ss:Index="7" ss:Formula="=DDESXT|PR!'MTA;SBUL;ASK_QTY_1'">
+          <Data ss:Type="Number">17,407</Data>
+        </Cell>
+        <Cell ss:Index="8" ss:Formula="=DDESXT|PR!'MTA;SBUL;MIN_PRICE'">
+          <Data ss:Type="Number">7.2220</Data>
+        </Cell>
+        <Cell ss:Index="9" ss:Formula="=DDESXT|PR!'MTA;SBUL;MAX_PRICE'">
+          <Data ss:Type="Number">7.2950</Data>
+        </Cell>
+        <Cell ss:Index="10" ss:Formula="=DDESXT|PR!'MTA;SBUL;TIME_LAST'" ss:StyleID="Date_HH:mm:ss">
+          <Data ss:Type="DateTime">1899-12-31T14:53:44.984</Data>
+        </Cell>
+        <Cell ss:Index="11" ss:Formula="=DDESXT|PR!'MTA;SBUL;CURRENCY'">
+          <Data ss:Type="String">EUR</Data>
+        </Cell>
+        <Cell ss:Index="12" ss:Formula="=DDESXT|PR!'MTA;SBUL;COUNTERVALUE'">
+          <Data ss:Type="Number">641,435.07</Data>
+        </Cell>
+        <Cell ss:Index="13" ss:Formula="=DDESXT|PR!'MTA;SBUL;MARKET_DESCRIPTION'">
+          <Data ss:Type="String">Euronext Milan</Data>
+        </Cell>
+        <Cell ss:Index="14" ss:Formula="=DDESXT|PR!'MTA;SBUL;MARKET_SYMBOL'">
+          <Data ss:Type="String">1\12420\1243341643</Data>
+        </Cell>
+        <Cell ss:Index="15" ss:Formula="=DDESXT|PR!'MTA;SBUL;ISIN_CODE'">
+          <Data ss:Type="String">JE00B24DKC09</Data>
+        </Cell>
+      </Row>
+      <Row>
+        <Cell ss:Index="1" ss:Formula="=DDESXT|PR!'MTA;XBRMIB;DESCRIPTION'">
+          <Data ss:Type="String">Amundi Ftse Mib Dly -2x Inv Ucits Etf-a</Data>
+        </Cell>
+        <Cell ss:Index="2" ss:Formula="=DDESXT|PR!'MTA;XBRMIB;LAST'">
+          <Data ss:Type="Number">0.1586</Data>
+        </Cell>
+        <Cell ss:Index="3" ss:Formula="=DDESXT|PR!'MTA;XBRMIB;VARIATION'">
+          <Data ss:Type="Number">-2.04</Data>
+        </Cell>
+        <Cell ss:Index="4" ss:Formula="=DDESXT|PR!'MTA;XBRMIB;BID_QTY_1'">
+          <Data ss:Type="Number">4,626,742</Data>
+        </Cell>
+        <Cell ss:Index="5" ss:Formula="=DDESXT|PR!'MTA;XBRMIB;BID_PRICE_1'">
+          <Data ss:Type="Number">0.1583</Data>
+        </Cell>
+        <Cell ss:Index="6" ss:Formula="=DDESXT|PR!'MTA;XBRMIB;ASK_PRICE_1'">
+          <Data ss:Type="Number">0.1586</Data>
+        </Cell>
+        <Cell ss:Index="7" ss:Formula="=DDESXT|PR!'MTA;XBRMIB;ASK_QTY_1'">
+          <Data ss:Type="Number">5,124,396</Data>
+        </Cell>
+        <Cell ss:Index="8" ss:Formula="=DDESXT|PR!'MTA;XBRMIB;MIN_PRICE'">
+          <Data ss:Type="Number">0.1571</Data>
+        </Cell>
+        <Cell ss:Index="9" ss:Formula="=DDESXT|PR!'MTA;XBRMIB;MAX_PRICE'">
+          <Data ss:Type="Number">0.1608</Data>
+        </Cell>
+        <Cell ss:Index="10" ss:Formula="=DDESXT|PR!'MTA;XBRMIB;TIME_LAST'" ss:StyleID="Date_HH:mm:ss">
+          <Data ss:Type="DateTime">1899-12-31T14:52:38.648</Data>
+        </Cell>
+        <Cell ss:Index="11" ss:Formula="=DDESXT|PR!'MTA;XBRMIB;CURRENCY'">
+          <Data ss:Type="String">EUR</Data>
+        </Cell>
+        <Cell ss:Index="12" ss:Formula="=DDESXT|PR!'MTA;XBRMIB;COUNTERVALUE'">
+          <Data ss:Type="Number">843,771.73</Data>
+        </Cell>
+        <Cell ss:Index="13" ss:Formula="=DDESXT|PR!'MTA;XBRMIB;MARKET_DESCRIPTION'">
+          <Data ss:Type="String">Euronext Milan</Data>
+        </Cell>
+        <Cell ss:Index="14" ss:Formula="=DDESXT|PR!'MTA;XBRMIB;MARKET_SYMBOL'">
+          <Data ss:Type="String">1\12420\1243309440</Data>
+        </Cell>
+        <Cell ss:Index="15" ss:Formula="=DDESXT|PR!'MTA;XBRMIB;ISIN_CODE'">
+          <Data ss:Type="String">FR0010446666</Data>
+        </Cell>
+      </Row>
+      <Row>
+        <Cell ss:Index="1" ss:Formula="=DDESXT|PR!'MTA;DAXLEV;DESCRIPTION'">
+          <Data ss:Type="String">Amndi Levdax Daily 2x Levrged Ucits Etf</Data>
+        </Cell>
+        <Cell ss:Index="2" ss:Formula="=DDESXT|PR!'MTA;DAXLEV;LAST'">
+          <Data ss:Type="Number">239.1000</Data>
+        </Cell>
+        <Cell ss:Index="3" ss:Formula="=DDESXT|PR!'MTA;DAXLEV;VARIATION'">
+          <Data ss:Type="Number">-0.97</Data>
+        </Cell>
+        <Cell ss:Index="4" ss:Formula="=DDESXT|PR!'MTA;DAXLEV;BID_QTY_1'">
+          <Data ss:Type="Number">641</Data>
+        </Cell>
+        <Cell ss:Index="5" ss:Formula="=DDESXT|PR!'MTA;DAXLEV;BID_PRICE_1'">
+          <Data ss:Type="Number">241.2000</Data>
+        </Cell>
+        <Cell ss:Index="6" ss:Formula="=DDESXT|PR!'MTA;DAXLEV;ASK_PRICE_1'">
+          <Data ss:Type="Number">241.5000</Data>
+        </Cell>
+        <Cell ss:Index="7" ss:Formula="=DDESXT|PR!'MTA;DAXLEV;ASK_QTY_1'">
+          <Data ss:Type="Number">503</Data>
+        </Cell>
+        <Cell ss:Index="8" ss:Formula="=DDESXT|PR!'MTA;DAXLEV;MIN_PRICE'">
+          <Data ss:Type="Number">239.1000</Data>
+        </Cell>
+        <Cell ss:Index="9" ss:Formula="=DDESXT|PR!'MTA;DAXLEV;MAX_PRICE'">
+          <Data ss:Type="Number">242.5500</Data>
+        </Cell>
+        <Cell ss:Index="10" ss:Formula="=DDESXT|PR!'MTA;DAXLEV;TIME_LAST'" ss:StyleID="Date_HH:mm:ss">
+          <Data ss:Type="DateTime">1899-12-31T14:33:39.021</Data>
+        </Cell>
+        <Cell ss:Index="11" ss:Formula="=DDESXT|PR!'MTA;DAXLEV;CURRENCY'">
+          <Data ss:Type="String">EUR</Data>
+        </Cell>
+        <Cell ss:Index="12" ss:Formula="=DDESXT|PR!'MTA;DAXLEV;COUNTERVALUE'">
+          <Data ss:Type="Number">186,515.15</Data>
+        </Cell>
+        <Cell ss:Index="13" ss:Formula="=DDESXT|PR!'MTA;DAXLEV;MARKET_DESCRIPTION'">
+          <Data ss:Type="String">Euronext Milan</Data>
+        </Cell>
+        <Cell ss:Index="14" ss:Formula="=DDESXT|PR!'MTA;DAXLEV;MARKET_SYMBOL'">
+          <Data ss:Type="String">1\12420\1243340807</Data>
+        </Cell>
+        <Cell ss:Index="15" ss:Formula="=DDESXT|PR!'MTA;DAXLEV;ISIN_CODE'">
+          <Data ss:Type="String">LU0252634307</Data>
+        </Cell>
+      </Row>
+      <Row>
+        <Cell ss:Index="1" ss:Formula="=DDESXT|PR!'MCW;SMIB7L;DESCRIPTION'">
+          <Data ss:Type="String">Sge F Lev Lg X 7 Ftse Mib Net Tot Op End</Data>
+        </Cell>
+        <Cell ss:Index="2" ss:Formula="=DDESXT|PR!'MCW;SMIB7L;LAST'">
+          <Data ss:Type="Number">19.3500</Data>
+        </Cell>
+        <Cell ss:Index="3" ss:Formula="=DDESXT|PR!'MCW;SMIB7L;VARIATION'">
+          <Data ss:Type="Number">7.80</Data>
+        </Cell>
+        <Cell ss:Index="4" ss:Formula="=DDESXT|PR!'MCW;SMIB7L;BID_QTY_1'">
+          <Data ss:Type="Number">12,326</Data>
+        </Cell>
+        <Cell ss:Index="5" ss:Formula="=DDESXT|PR!'MCW;SMIB7L;BID_PRICE_1'">
+          <Data ss:Type="Number">19.4000</Data>
+        </Cell>
+        <Cell ss:Index="6" ss:Formula="=DDESXT|PR!'MCW;SMIB7L;ASK_PRICE_1'">
+          <Data ss:Type="Number">19.4300</Data>
+        </Cell>
+        <Cell ss:Index="7" ss:Formula="=DDESXT|PR!'MCW;SMIB7L;ASK_QTY_1'">
+          <Data ss:Type="Number">45</Data>
+        </Cell>
+        <Cell ss:Index="8" ss:Formula="=DDESXT|PR!'MCW;SMIB7L;MIN_PRICE'">
+          <Data ss:Type="Number">18.1000</Data>
+        </Cell>
+        <Cell ss:Index="9" ss:Formula="=DDESXT|PR!'MCW;SMIB7L;MAX_PRICE'">
+          <Data ss:Type="Number">19.9400</Data>
+        </Cell>
+        <Cell ss:Index="10" ss:Formula="=DDESXT|PR!'MCW;SMIB7L;TIME_LAST'" ss:StyleID="Date_HH:mm:ss">
+          <Data ss:Type="DateTime">1899-12-31T14:51:48.089</Data>
+        </Cell>
+        <Cell ss:Index="11" ss:Formula="=DDESXT|PR!'MCW;SMIB7L;CURRENCY'">
+          <Data ss:Type="String">EUR</Data>
+        </Cell>
+        <Cell ss:Index="12" ss:Formula="=DDESXT|PR!'MCW;SMIB7L;COUNTERVALUE'">
+          <Data ss:Type="Number">7,123,263.20</Data>
+        </Cell>
+        <Cell ss:Index="13" ss:Formula="=DDESXT|PR!'MCW;SMIB7L;MARKET_DESCRIPTION'">
+          <Data ss:Type="String">SEDEX</Data>
+        </Cell>
+        <Cell ss:Index="14" ss:Formula="=DDESXT|PR!'MCW;SMIB7L;MARKET_SYMBOL'">
+          <Data ss:Type="String">41\12440\1243499945</Data>
+        </Cell>
+        <Cell ss:Index="15" ss:Formula="=DDESXT|PR!'MCW;SMIB7L;ISIN_CODE'">
+          <Data ss:Type="String">LU2141869003</Data>
+        </Cell>
+      </Row>
+      <Row>
+        <Cell ss:Index="1" ss:Formula="=DDESXT|PR!'MTA;VHVE;DESCRIPTION'">
+          <Data ss:Type="String">Vanguard Ftse Develop World Ucits Etf A</Data>
+        </Cell>
+        <Cell ss:Index="2" ss:Formula="=DDESXT|PR!'MTA;VHVE;LAST'">
+          <Data ss:Type="Number">126.1000</Data>
+        </Cell>
+        <Cell ss:Index="3" ss:Formula="=DDESXT|PR!'MTA;VHVE;VARIATION'">
+          <Data ss:Type="Number">0.02</Data>
+        </Cell>
+        <Cell ss:Index="4" ss:Formula="=DDESXT|PR!'MTA;VHVE;BID_QTY_1'">
+          <Data ss:Type="Number">497</Data>
+        </Cell>
+        <Cell ss:Index="5" ss:Formula="=DDESXT|PR!'MTA;VHVE;BID_PRICE_1'">
+          <Data ss:Type="Number">126.2600</Data>
+        </Cell>
+        <Cell ss:Index="6" ss:Formula="=DDESXT|PR!'MTA;VHVE;ASK_PRICE_1'">
+          <Data ss:Type="Number">126.3100</Data>
+        </Cell>
+        <Cell ss:Index="7" ss:Formula="=DDESXT|PR!'MTA;VHVE;ASK_QTY_1'">
+          <Data ss:Type="Number">1,265</Data>
+        </Cell>
+        <Cell ss:Index="8" ss:Formula="=DDESXT|PR!'MTA;VHVE;MIN_PRICE'">
+          <Data ss:Type="Number">126.1000</Data>
+        </Cell>
+        <Cell ss:Index="9" ss:Formula="=DDESXT|PR!'MTA;VHVE;MAX_PRICE'">
+          <Data ss:Type="Number">126.7000</Data>
+        </Cell>
+        <Cell ss:Index="10" ss:Formula="=DDESXT|PR!'MTA;VHVE;TIME_LAST'" ss:StyleID="Date_HH:mm:ss">
+          <Data ss:Type="DateTime">1899-12-31T14:44:00.136</Data>
+        </Cell>
+        <Cell ss:Index="11" ss:Formula="=DDESXT|PR!'MTA;VHVE;CURRENCY'">
+          <Data ss:Type="String">EUR</Data>
+        </Cell>
+        <Cell ss:Index="12" ss:Formula="=DDESXT|PR!'MTA;VHVE;COUNTERVALUE'">
+          <Data ss:Type="Number">2,399,635.12</Data>
+        </Cell>
+        <Cell ss:Index="13" ss:Formula="=DDESXT|PR!'MTA;VHVE;MARKET_DESCRIPTION'">
+          <Data ss:Type="String">Euronext Milan</Data>
+        </Cell>
+        <Cell ss:Index="14" ss:Formula="=DDESXT|PR!'MTA;VHVE;MARKET_SYMBOL'">
+          <Data ss:Type="String">1\12420\1243340549</Data>
+        </Cell>
+        <Cell ss:Index="15" ss:Formula="=DDESXT|PR!'MTA;VHVE;ISIN_CODE'">
+          <Data ss:Type="String">IE00BK5BQV03</Data>
+        </Cell>
+      </Row>
+      <Row>
+        <Cell ss:Index="1" ss:Formula="=DDESXT|PR!'XETRA;EUNL;DESCRIPTION'">
+          <Data ss:Type="String">Ishsiii-core Msci Wld Dla</Data>
+        </Cell>
+        <Cell ss:Index="2" ss:Formula="=DDESXT|PR!'XETRA;EUNL;LAST'">
+          <Data ss:Type="Number">121.2200</Data>
+        </Cell>
+        <Cell ss:Index="3" ss:Formula="=DDESXT|PR!'XETRA;EUNL;VARIATION'">
+          <Data ss:Type="Number">0.44</Data>
+        </Cell>
+        <Cell ss:Index="4" ss:Formula="=DDESXT|PR!'XETRA;EUNL;BID_QTY_1'">
+          <Data ss:Type="Number">149</Data>
+        </Cell>
+        <Cell ss:Index="5" ss:Formula="=DDESXT|PR!'XETRA;EUNL;BID_PRICE_1'">
+          <Data ss:Type="Number">121.2000</Data>
+        </Cell>
+        <Cell ss:Index="6" ss:Formula="=DDESXT|PR!'XETRA;EUNL;ASK_PRICE_1'">
+          <Data ss:Type="Number">121.2150</Data>
+        </Cell>
+        <Cell ss:Index="7" ss:Formula="=DDESXT|PR!'XETRA;EUNL;ASK_QTY_1'">
+          <Data ss:Type="Number">689</Data>
+        </Cell>
+        <Cell ss:Index="8" ss:Formula="=DDESXT|PR!'XETRA;EUNL;MIN_PRICE'">
+          <Data ss:Type="Number">120.6850</Data>
+        </Cell>
+        <Cell ss:Index="9" ss:Formula="=DDESXT|PR!'XETRA;EUNL;MAX_PRICE'">
+          <Data ss:Type="Number">121.3000</Data>
+        </Cell>
+        <Cell ss:Index="10" ss:Formula="=DDESXT|PR!'XETRA;EUNL;TIME_LAST'" ss:StyleID="Date_HH:mm:ss">
+          <Data ss:Type="DateTime">1899-12-31T12:57:53.116</Data>
+        </Cell>
+        <Cell ss:Index="11" ss:Formula="=DDESXT|PR!'XETRA;EUNL;CURRENCY'">
+          <Data ss:Type="String">EUR</Data>
+        </Cell>
+        <Cell ss:Index="12" ss:Formula="=DDESXT|PR!'XETRA;EUNL;COUNTERVALUE'">
+          <Data ss:Type="Number">14,378,996.00</Data>
+        </Cell>
+        <Cell ss:Index="13" ss:Formula="=DDESXT|PR!'XETRA;EUNL;MARKET_DESCRIPTION'">
+          <Data ss:Type="String">XETRA</Data>
+        </Cell>
+        <Cell ss:Index="14" ss:Formula="=DDESXT|PR!'XETRA;EUNL;MARKET_SYMBOL'">
+          <Data ss:Type="String">E:EUNL</Data>
+        </Cell>
+        <Cell ss:Index="15" ss:Formula="=DDESXT|PR!'XETRA;EUNL;ISIN_CODE'">
+          <Data ss:Type="String">IE00B4L5Y983</Data>
+        </Cell>
+      </Row>
+      <Row>
+        <Cell ss:Index="1" ss:Formula="=DDESXT|PR!'MTA;HMWD;DESCRIPTION'">
+          <Data ss:Type="String">Hsbc Msci World Ucits Etf</Data>
+        </Cell>
+        <Cell ss:Index="2" ss:Formula="=DDESXT|PR!'MTA;HMWD;LAST'">
+          <Data ss:Type="Number">41.0150</Data>
+        </Cell>
+        <Cell ss:Index="3" ss:Formula="=DDESXT|PR!'MTA;HMWD;VARIATION'">
+          <Data ss:Type="Number">0.10</Data>
+        </Cell>
+        <Cell ss:Index="4" ss:Formula="=DDESXT|PR!'MTA;HMWD;BID_QTY_1'">
+          <Data ss:Type="Number">2,547</Data>
+        </Cell>
+        <Cell ss:Index="5" ss:Formula="=DDESXT|PR!'MTA;HMWD;BID_PRICE_1'">
+          <Data ss:Type="Number">41.0150</Data>
+        </Cell>
+        <Cell ss:Index="6" ss:Formula="=DDESXT|PR!'MTA;HMWD;ASK_PRICE_1'">
+          <Data ss:Type="Number">41.0400</Data>
+        </Cell>
+        <Cell ss:Index="7" ss:Formula="=DDESXT|PR!'MTA;HMWD;ASK_QTY_1'">
+          <Data ss:Type="Number">3,460</Data>
+        </Cell>
+        <Cell ss:Index="8" ss:Formula="=DDESXT|PR!'MTA;HMWD;MIN_PRICE'">
+          <Data ss:Type="Number">40.9800</Data>
+        </Cell>
+        <Cell ss:Index="9" ss:Formula="=DDESXT|PR!'MTA;HMWD;MAX_PRICE'">
+          <Data ss:Type="Number">41.1750</Data>
+        </Cell>
+        <Cell ss:Index="10" ss:Formula="=DDESXT|PR!'MTA;HMWD;TIME_LAST'" ss:StyleID="Date_HH:mm:ss">
+          <Data ss:Type="DateTime">1899-12-31T14:29:27.517</Data>
+        </Cell>
+        <Cell ss:Index="11" ss:Formula="=DDESXT|PR!'MTA;HMWD;CURRENCY'">
+          <Data ss:Type="String">EUR</Data>
+        </Cell>
+        <Cell ss:Index="12" ss:Formula="=DDESXT|PR!'MTA;HMWD;COUNTERVALUE'">
+          <Data ss:Type="Number">199,028.10</Data>
+        </Cell>
+        <Cell ss:Index="13" ss:Formula="=DDESXT|PR!'MTA;HMWD;MARKET_DESCRIPTION'">
+          <Data ss:Type="String">Euronext Milan</Data>
+        </Cell>
+        <Cell ss:Index="14" ss:Formula="=DDESXT|PR!'MTA;HMWD;MARKET_SYMBOL'">
+          <Data ss:Type="String">1\12420\1243341133</Data>
+        </Cell>
+        <Cell ss:Index="15" ss:Formula="=DDESXT|PR!'MTA;HMWD;ISIN_CODE'">
+          <Data ss:Type="String">IE00B4X9L533</Data>
+        </Cell>
+      </Row>
+      <Row>
+        <Cell ss:Index="1" ss:Formula="=DDESXT|PR!'MTA;XDWD;DESCRIPTION'">
+          <Data ss:Type="String">Xtrackers Msci World Ucits Etf</Data>
+        </Cell>
+        <Cell ss:Index="2" ss:Formula="=DDESXT|PR!'MTA;XDWD;LAST'">
+          <Data ss:Type="Number">132.3100</Data>
+        </Cell>
+        <Cell ss:Index="3" ss:Formula="=DDESXT|PR!'MTA;XDWD;VARIATION'">
+          <Data ss:Type="Number">0.13</Data>
+        </Cell>
+        <Cell ss:Index="4" ss:Formula="=DDESXT|PR!'MTA;XDWD;BID_QTY_1'">
+          <Data ss:Type="Number">266</Data>
+        </Cell>
+        <Cell ss:Index="5" ss:Formula="=DDESXT|PR!'MTA;XDWD;BID_PRICE_1'">
+          <Data ss:Type="Number">132.2680</Data>
+        </Cell>
+        <Cell ss:Index="6" ss:Formula="=DDESXT|PR!'MTA;XDWD;ASK_PRICE_1'">
+          <Data ss:Type="Number">132.3560</Data>
+        </Cell>
+        <Cell ss:Index="7" ss:Formula="=DDESXT|PR!'MTA;XDWD;ASK_QTY_1'">
+          <Data ss:Type="Number">266</Data>
+        </Cell>
+        <Cell ss:Index="8" ss:Formula="=DDESXT|PR!'MTA;XDWD;MIN_PRICE'">
+          <Data ss:Type="Number">132.0440</Data>
+        </Cell>
+        <Cell ss:Index="9" ss:Formula="=DDESXT|PR!'MTA;XDWD;MAX_PRICE'">
+          <Data ss:Type="Number">132.7460</Data>
+        </Cell>
+        <Cell ss:Index="10" ss:Formula="=DDESXT|PR!'MTA;XDWD;TIME_LAST'" ss:StyleID="Date_HH:mm:ss">
+          <Data ss:Type="DateTime">1899-12-31T14:55:04.690</Data>
+        </Cell>
+        <Cell ss:Index="11" ss:Formula="=DDESXT|PR!'MTA;XDWD;CURRENCY'">
+          <Data ss:Type="String">EUR</Data>
+        </Cell>
+        <Cell ss:Index="12" ss:Formula="=DDESXT|PR!'MTA;XDWD;COUNTERVALUE'">
+          <Data ss:Type="Number">921,337.89</Data>
+        </Cell>
+        <Cell ss:Index="13" ss:Formula="=DDESXT|PR!'MTA;XDWD;MARKET_DESCRIPTION'">
+          <Data ss:Type="String">Euronext Milan</Data>
+        </Cell>
+        <Cell ss:Index="14" ss:Formula="=DDESXT|PR!'MTA;XDWD;MARKET_SYMBOL'">
+          <Data ss:Type="String">1\12420\1243340898</Data>
+        </Cell>
+        <Cell ss:Index="15" ss:Formula="=DDESXT|PR!'MTA;XDWD;ISIN_CODE'">
+          <Data ss:Type="String">IE00BJ0KDQ92</Data>
+        </Cell>
+      </Row>
+      <Row>
+        <Cell ss:Index="1" ss:Formula="=DDESXT|PR!'MTA;QNTM;DESCRIPTION'">
+          <Data ss:Type="String">Vaneck Quantum Computing Ucits Etf Usd Acc</Data>
+        </Cell>
+        <Cell ss:Index="2" ss:Formula="=DDESXT|PR!'MTA;QNTM;LAST'">
+          <Data ss:Type="Number">26.3050</Data>
+        </Cell>
+        <Cell ss:Index="3" ss:Formula="=DDESXT|PR!'MTA;QNTM;VARIATION'">
+          <Data ss:Type="Number">0.34</Data>
+        </Cell>
+        <Cell ss:Index="4" ss:Formula="=DDESXT|PR!'MTA;QNTM;BID_QTY_1'">
+          <Data ss:Type="Number">692</Data>
+        </Cell>
+        <Cell ss:Index="5" ss:Formula="=DDESXT|PR!'MTA;QNTM;BID_PRICE_1'">
+          <Data ss:Type="Number">26.1750</Data>
+        </Cell>
+        <Cell ss:Index="6" ss:Formula="=DDESXT|PR!'MTA;QNTM;ASK_PRICE_1'">
+          <Data ss:Type="Number">26.3450</Data>
+        </Cell>
+        <Cell ss:Index="7" ss:Formula="=DDESXT|PR!'MTA;QNTM;ASK_QTY_1'">
+          <Data ss:Type="Number">735</Data>
+        </Cell>
+        <Cell ss:Index="8" ss:Formula="=DDESXT|PR!'MTA;QNTM;MIN_PRICE'">
+          <Data ss:Type="Number">26.0750</Data>
+        </Cell>
+        <Cell ss:Index="9" ss:Formula="=DDESXT|PR!'MTA;QNTM;MAX_PRICE'">
+          <Data ss:Type="Number">26.5150</Data>
+        </Cell>
+        <Cell ss:Index="10" ss:Formula="=DDESXT|PR!'MTA;QNTM;TIME_LAST'" ss:StyleID="Date_HH:mm:ss">
+          <Data ss:Type="DateTime">1899-12-31T14:49:22.623</Data>
+        </Cell>
+        <Cell ss:Index="11" ss:Formula="=DDESXT|PR!'MTA;QNTM;CURRENCY'">
+          <Data ss:Type="String">EUR</Data>
+        </Cell>
+        <Cell ss:Index="12" ss:Formula="=DDESXT|PR!'MTA;QNTM;COUNTERVALUE'">
+          <Data ss:Type="Number">425,585.48</Data>
+        </Cell>
+        <Cell ss:Index="13" ss:Formula="=DDESXT|PR!'MTA;QNTM;MARKET_DESCRIPTION'">
+          <Data ss:Type="String">Euronext Milan</Data>
+        </Cell>
+        <Cell ss:Index="14" ss:Formula="=DDESXT|PR!'MTA;QNTM;MARKET_SYMBOL'">
+          <Data ss:Type="String">1\12420\1244331736</Data>
+        </Cell>
+        <Cell ss:Index="15" ss:Formula="=DDESXT|PR!'MTA;QNTM;ISIN_CODE'">
+          <Data ss:Type="String">IE0007Y8Y157</Data>
+        </Cell>
+      </Row>
+      <Row>
+        <Cell ss:Index="1" ss:Formula="=DDESXT|PR!'XETRA;SC0Z;DESCRIPTION'">
+          <Data ss:Type="String">Invescomi Stxe600 Utility</Data>
+        </Cell>
+        <Cell ss:Index="2" ss:Formula="=DDESXT|PR!'XETRA;SC0Z;LAST'">
+          <Data ss:Type="Number">406.5500</Data>
+        </Cell>
+        <Cell ss:Index="3" ss:Formula="=DDESXT|PR!'XETRA;SC0Z;VARIATION'">
+          <Data ss:Type="Number">0.15</Data>
+        </Cell>
+        <Cell ss:Index="4" ss:Formula="=DDESXT|PR!'XETRA;SC0Z;BID_QTY_1'">
+          <Data ss:Type="Number">547</Data>
+        </Cell>
+        <Cell ss:Index="5" ss:Formula="=DDESXT|PR!'XETRA;SC0Z;BID_PRICE_1'">
+          <Data ss:Type="Number">410.8000</Data>
+        </Cell>
+        <Cell ss:Index="6" ss:Formula="=DDESXT|PR!'XETRA;SC0Z;ASK_PRICE_1'">
+          <Data ss:Type="Number">411.2000</Data>
+        </Cell>
+        <Cell ss:Index="7" ss:Formula="=DDESXT|PR!'XETRA;SC0Z;ASK_QTY_1'">
+          <Data ss:Type="Number">8</Data>
+        </Cell>
+        <Cell ss:Index="8" ss:Formula="=DDESXT|PR!'XETRA;SC0Z;MIN_PRICE'">
+          <Data ss:Type="Number">406.5500</Data>
+        </Cell>
+        <Cell ss:Index="9" ss:Formula="=DDESXT|PR!'XETRA;SC0Z;MAX_PRICE'">
+          <Data ss:Type="Number">406.5500</Data>
+        </Cell>
+        <Cell ss:Index="10" ss:Formula="=DDESXT|PR!'XETRA;SC0Z;TIME_LAST'" ss:StyleID="Date_HH:mm:ss">
+          <Data ss:Type="DateTime">1899-12-31T09:05:14.054</Data>
+        </Cell>
+        <Cell ss:Index="11" ss:Formula="=DDESXT|PR!'XETRA;SC0Z;CURRENCY'">
+          <Data ss:Type="String">EUR</Data>
+        </Cell>
+        <Cell ss:Index="12" ss:Formula="=DDESXT|PR!'XETRA;SC0Z;COUNTERVALUE'">
+          <Data ss:Type="Number">0.00</Data>
+        </Cell>
+        <Cell ss:Index="13" ss:Formula="=DDESXT|PR!'XETRA;SC0Z;MARKET_DESCRIPTION'">
+          <Data ss:Type="String">XETRA</Data>
+        </Cell>
+        <Cell ss:Index="14" ss:Formula="=DDESXT|PR!'XETRA;SC0Z;MARKET_SYMBOL'">
+          <Data ss:Type="String">E:SC0Z</Data>
+        </Cell>
+        <Cell ss:Index="15" ss:Formula="=DDESXT|PR!'XETRA;SC0Z;ISIN_CODE'">
+          <Data ss:Type="String">IE00B5MTXK03</Data>
+        </Cell>
+      </Row>
+      <Row>
+        <Cell ss:Index="1" ss:Formula="=DDESXT|PR!'MTA;NCLR;DESCRIPTION'">
+          <Data ss:Type="String">Wisdomtree Uranium And Nuclear Energy Ucits Etf Usd Acc</Data>
+        </Cell>
+        <Cell ss:Index="2" ss:Formula="=DDESXT|PR!'MTA;NCLR;LAST'">
+          <Data ss:Type="Number">44.2550</Data>
+        </Cell>
+        <Cell ss:Index="3" ss:Formula="=DDESXT|PR!'MTA;NCLR;VARIATION'">
+          <Data ss:Type="Number">1.00</Data>
+        </Cell>
+        <Cell ss:Index="4" ss:Formula="=DDESXT|PR!'MTA;NCLR;BID_QTY_1'">
+          <Data ss:Type="Number">302</Data>
+        </Cell>
+        <Cell ss:Index="5" ss:Formula="=DDESXT|PR!'MTA;NCLR;BID_PRICE_1'">
+          <Data ss:Type="Number">44.1150</Data>
+        </Cell>
+        <Cell ss:Index="6" ss:Formula="=DDESXT|PR!'MTA;NCLR;ASK_PRICE_1'">
+          <Data ss:Type="Number">44.3100</Data>
+        </Cell>
+        <Cell ss:Index="7" ss:Formula="=DDESXT|PR!'MTA;NCLR;ASK_QTY_1'">
+          <Data ss:Type="Number">358</Data>
+        </Cell>
+        <Cell ss:Index="8" ss:Formula="=DDESXT|PR!'MTA;NCLR;MIN_PRICE'">
+          <Data ss:Type="Number">44.1000</Data>
+        </Cell>
+        <Cell ss:Index="9" ss:Formula="=DDESXT|PR!'MTA;NCLR;MAX_PRICE'">
+          <Data ss:Type="Number">44.6750</Data>
+        </Cell>
+        <Cell ss:Index="10" ss:Formula="=DDESXT|PR!'MTA;NCLR;TIME_LAST'" ss:StyleID="Date_HH:mm:ss">
+          <Data ss:Type="DateTime">1899-12-31T14:43:47.398</Data>
+        </Cell>
+        <Cell ss:Index="11" ss:Formula="=DDESXT|PR!'MTA;NCLR;CURRENCY'">
+          <Data ss:Type="String">EUR</Data>
+        </Cell>
+        <Cell ss:Index="12" ss:Formula="=DDESXT|PR!'MTA;NCLR;COUNTERVALUE'">
+          <Data ss:Type="Number">187,078.54</Data>
+        </Cell>
+        <Cell ss:Index="13" ss:Formula="=DDESXT|PR!'MTA;NCLR;MARKET_DESCRIPTION'">
+          <Data ss:Type="String">Euronext Milan</Data>
+        </Cell>
+        <Cell ss:Index="14" ss:Formula="=DDESXT|PR!'MTA;NCLR;MARKET_SYMBOL'">
+          <Data ss:Type="String">1\12420\1244200410</Data>
+        </Cell>
+        <Cell ss:Index="15" ss:Formula="=DDESXT|PR!'MTA;NCLR;ISIN_CODE'">
+          <Data ss:Type="String">IE0003BJ2JS4</Data>
+        </Cell>
+      </Row>
+      <Row>
+        <Cell ss:Index="1" ss:Formula="=DDESXT|PR!'MTA;STUX;DESCRIPTION'">
+          <Data ss:Type="String">State Street Spdr Msci Europe Utilities Ucits Etf</Data>
+        </Cell>
+        <Cell ss:Index="2" ss:Formula="=DDESXT|PR!'MTA;STUX;LAST'">
+          <Data ss:Type="Number">258.8500</Data>
+        </Cell>
+        <Cell ss:Index="3" ss:Formula="=DDESXT|PR!'MTA;STUX;VARIATION'">
+          <Data ss:Type="Number">1.47</Data>
+        </Cell>
+        <Cell ss:Index="4" ss:Formula="=DDESXT|PR!'MTA;STUX;BID_QTY_1'">
+          <Data ss:Type="Number">1,138</Data>
+        </Cell>
+        <Cell ss:Index="5" ss:Formula="=DDESXT|PR!'MTA;STUX;BID_PRICE_1'">
+          <Data ss:Type="Number">259.2000</Data>
+        </Cell>
+        <Cell ss:Index="6" ss:Formula="=DDESXT|PR!'MTA;STUX;ASK_PRICE_1'">
+          <Data ss:Type="Number">259.6000</Data>
+        </Cell>
+        <Cell ss:Index="7" ss:Formula="=DDESXT|PR!'MTA;STUX;ASK_QTY_1'">
+          <Data ss:Type="Number">1,521</Data>
+        </Cell>
+        <Cell ss:Index="8" ss:Formula="=DDESXT|PR!'MTA;STUX;MIN_PRICE'">
+          <Data ss:Type="Number">256.5000</Data>
+        </Cell>
+        <Cell ss:Index="9" ss:Formula="=DDESXT|PR!'MTA;STUX;MAX_PRICE'">
+          <Data ss:Type="Number">258.8500</Data>
+        </Cell>
+        <Cell ss:Index="10" ss:Formula="=DDESXT|PR!'MTA;STUX;TIME_LAST'" ss:StyleID="Date_HH:mm:ss">
+          <Data ss:Type="DateTime">1899-12-31T13:38:10.082</Data>
+        </Cell>
+        <Cell ss:Index="11" ss:Formula="=DDESXT|PR!'MTA;STUX;CURRENCY'">
+          <Data ss:Type="String">EUR</Data>
+        </Cell>
+        <Cell ss:Index="12" ss:Formula="=DDESXT|PR!'MTA;STUX;COUNTERVALUE'">
+          <Data ss:Type="Number">66,885.15</Data>
+        </Cell>
+        <Cell ss:Index="13" ss:Formula="=DDESXT|PR!'MTA;STUX;MARKET_DESCRIPTION'">
+          <Data ss:Type="String">Euronext Milan</Data>
+        </Cell>
+        <Cell ss:Index="14" ss:Formula="=DDESXT|PR!'MTA;STUX;MARKET_SYMBOL'">
+          <Data ss:Type="String">1\12420\1243341125</Data>
+        </Cell>
+        <Cell ss:Index="15" ss:Formula="=DDESXT|PR!'MTA;STUX;ISIN_CODE'">
+          <Data ss:Type="String">IE00BKWQ0P07</Data>
+        </Cell>
+      </Row>
+      <Row>
+        <Cell ss:Index="1" ss:Formula="=DDESXT|PR!'MTA;WNRG;DESCRIPTION'">
+          <Data ss:Type="String">State Street Spdr Msci World Energy Ucits Etf</Data>
+        </Cell>
+        <Cell ss:Index="2" ss:Formula="=DDESXT|PR!'MTA;WNRG;LAST'">
+          <Data ss:Type="Number">63.3100</Data>
+        </Cell>
+        <Cell ss:Index="3" ss:Formula="=DDESXT|PR!'MTA;WNRG;VARIATION'">
+          <Data ss:Type="Number">0.73</Data>
+        </Cell>
+        <Cell ss:Index="4" ss:Formula="=DDESXT|PR!'MTA;WNRG;BID_QTY_1'">
+          <Data ss:Type="Number">377</Data>
+        </Cell>
+        <Cell ss:Index="5" ss:Formula="=DDESXT|PR!'MTA;WNRG;BID_PRICE_1'">
+          <Data ss:Type="Number">63.3000</Data>
+        </Cell>
+        <Cell ss:Index="6" ss:Formula="=DDESXT|PR!'MTA;WNRG;ASK_PRICE_1'">
+          <Data ss:Type="Number">63.4200</Data>
+        </Cell>
+        <Cell ss:Index="7" ss:Formula="=DDESXT|PR!'MTA;WNRG;ASK_QTY_1'">
+          <Data ss:Type="Number">130</Data>
+        </Cell>
+        <Cell ss:Index="8" ss:Formula="=DDESXT|PR!'MTA;WNRG;MIN_PRICE'">
+          <Data ss:Type="Number">63.0500</Data>
+        </Cell>
+        <Cell ss:Index="9" ss:Formula="=DDESXT|PR!'MTA;WNRG;MAX_PRICE'">
+          <Data ss:Type="Number">63.3100</Data>
+        </Cell>
+        <Cell ss:Index="10" ss:Formula="=DDESXT|PR!'MTA;WNRG;TIME_LAST'" ss:StyleID="Date_HH:mm:ss">
+          <Data ss:Type="DateTime">1899-12-31T14:22:12.605</Data>
+        </Cell>
+        <Cell ss:Index="11" ss:Formula="=DDESXT|PR!'MTA;WNRG;CURRENCY'">
+          <Data ss:Type="String">EUR</Data>
+        </Cell>
+        <Cell ss:Index="12" ss:Formula="=DDESXT|PR!'MTA;WNRG;COUNTERVALUE'">
+          <Data ss:Type="Number">89,320.48</Data>
+        </Cell>
+        <Cell ss:Index="13" ss:Formula="=DDESXT|PR!'MTA;WNRG;MARKET_DESCRIPTION'">
+          <Data ss:Type="String">Euronext Milan</Data>
+        </Cell>
+        <Cell ss:Index="14" ss:Formula="=DDESXT|PR!'MTA;WNRG;MARKET_SYMBOL'">
+          <Data ss:Type="String">1\12420\1243339809</Data>
+        </Cell>
+        <Cell ss:Index="15" ss:Formula="=DDESXT|PR!'MTA;WNRG;ISIN_CODE'">
+          <Data ss:Type="String">IE00BYTRR863</Data>
+        </Cell>
+      </Row>
+      <Row>
+        <Cell ss:Index="1" ss:Formula="=DDESXT|PR!'MTA;UTI;DESCRIPTION'">
+          <Data ss:Type="String">Amundi Stoxx Eur 600 Util Ucits Etf A</Data>
+        </Cell>
+        <Cell ss:Index="2" ss:Formula="=DDESXT|PR!'MTA;UTI;LAST'">
+          <Data ss:Type="Number">102.7200</Data>
+        </Cell>
+        <Cell ss:Index="3" ss:Formula="=DDESXT|PR!'MTA;UTI;VARIATION'">
+          <Data ss:Type="Number">1.30</Data>
+        </Cell>
+        <Cell ss:Index="4" ss:Formula="=DDESXT|PR!'MTA;UTI;BID_QTY_1'">
+          <Data ss:Type="Number">739</Data>
+        </Cell>
+        <Cell ss:Index="5" ss:Formula="=DDESXT|PR!'MTA;UTI;BID_PRICE_1'">
+          <Data ss:Type="Number">103.0800</Data>
+        </Cell>
+        <Cell ss:Index="6" ss:Formula="=DDESXT|PR!'MTA;UTI;ASK_PRICE_1'">
+          <Data ss:Type="Number">103.1400</Data>
+        </Cell>
+        <Cell ss:Index="7" ss:Formula="=DDESXT|PR!'MTA;UTI;ASK_QTY_1'">
+          <Data ss:Type="Number">739</Data>
+        </Cell>
+        <Cell ss:Index="8" ss:Formula="=DDESXT|PR!'MTA;UTI;MIN_PRICE'">
+          <Data ss:Type="Number">102.0600</Data>
+        </Cell>
+        <Cell ss:Index="9" ss:Formula="=DDESXT|PR!'MTA;UTI;MAX_PRICE'">
+          <Data ss:Type="Number">102.9600</Data>
+        </Cell>
+        <Cell ss:Index="10" ss:Formula="=DDESXT|PR!'MTA;UTI;TIME_LAST'" ss:StyleID="Date_HH:mm:ss">
+          <Data ss:Type="DateTime">1899-12-31T14:20:36.281</Data>
+        </Cell>
+        <Cell ss:Index="11" ss:Formula="=DDESXT|PR!'MTA;UTI;CURRENCY'">
+          <Data ss:Type="String">EUR</Data>
+        </Cell>
+        <Cell ss:Index="12" ss:Formula="=DDESXT|PR!'MTA;UTI;COUNTERVALUE'">
+          <Data ss:Type="Number">44,193.92</Data>
+        </Cell>
+        <Cell ss:Index="13" ss:Formula="=DDESXT|PR!'MTA;UTI;MARKET_DESCRIPTION'">
+          <Data ss:Type="String">Euronext Milan</Data>
+        </Cell>
+        <Cell ss:Index="14" ss:Formula="=DDESXT|PR!'MTA;UTI;MARKET_SYMBOL'">
+          <Data ss:Type="String">1\12420\1243341147</Data>
+        </Cell>
+        <Cell ss:Index="15" ss:Formula="=DDESXT|PR!'MTA;UTI;ISIN_CODE'">
+          <Data ss:Type="String">LU1834988864</Data>
+        </Cell>
+      </Row>
+      <Row>
+        <Cell ss:Index="1" ss:Formula="=DDESXT|PR!'MTA;BNKE;DESCRIPTION'">
+          <Data ss:Type="String">Amundi Euro Stoxx Banks Ucits Etf Acc</Data>
+        </Cell>
+        <Cell ss:Index="2" ss:Formula="=DDESXT|PR!'MTA;BNKE;LAST'">
+          <Data ss:Type="Number">335.9000</Data>
+        </Cell>
+        <Cell ss:Index="3" ss:Formula="=DDESXT|PR!'MTA;BNKE;VARIATION'">
+          <Data ss:Type="Number">0.64</Data>
+        </Cell>
+        <Cell ss:Index="4" ss:Formula="=DDESXT|PR!'MTA;BNKE;BID_QTY_1'">
+          <Data ss:Type="Number">11</Data>
+        </Cell>
+        <Cell ss:Index="5" ss:Formula="=DDESXT|PR!'MTA;BNKE;BID_PRICE_1'">
+          <Data ss:Type="Number">335.8500</Data>
+        </Cell>
+        <Cell ss:Index="6" ss:Formula="=DDESXT|PR!'MTA;BNKE;ASK_PRICE_1'">
+          <Data ss:Type="Number">336.0000</Data>
+        </Cell>
+        <Cell ss:Index="7" ss:Formula="=DDESXT|PR!'MTA;BNKE;ASK_QTY_1'">
+          <Data ss:Type="Number">42</Data>
+        </Cell>
+        <Cell ss:Index="8" ss:Formula="=DDESXT|PR!'MTA;BNKE;MIN_PRICE'">
+          <Data ss:Type="Number">334.9000</Data>
+        </Cell>
+        <Cell ss:Index="9" ss:Formula="=DDESXT|PR!'MTA;BNKE;MAX_PRICE'">
+          <Data ss:Type="Number">338.9500</Data>
+        </Cell>
+        <Cell ss:Index="10" ss:Formula="=DDESXT|PR!'MTA;BNKE;TIME_LAST'" ss:StyleID="Date_HH:mm:ss">
+          <Data ss:Type="DateTime">1899-12-31T14:55:13.215</Data>
+        </Cell>
+        <Cell ss:Index="11" ss:Formula="=DDESXT|PR!'MTA;BNKE;CURRENCY'">
+          <Data ss:Type="String">EUR</Data>
+        </Cell>
+        <Cell ss:Index="12" ss:Formula="=DDESXT|PR!'MTA;BNKE;COUNTERVALUE'">
+          <Data ss:Type="Number">725,317.60</Data>
+        </Cell>
+        <Cell ss:Index="13" ss:Formula="=DDESXT|PR!'MTA;BNKE;MARKET_DESCRIPTION'">
+          <Data ss:Type="String">Euronext Milan</Data>
+        </Cell>
+        <Cell ss:Index="14" ss:Formula="=DDESXT|PR!'MTA;BNKE;MARKET_SYMBOL'">
+          <Data ss:Type="String">1\12420\1243341512</Data>
+        </Cell>
+        <Cell ss:Index="15" ss:Formula="=DDESXT|PR!'MTA;BNKE;ISIN_CODE'">
+          <Data ss:Type="String">LU1829219390</Data>
+        </Cell>
+      </Row>
+      <Row>
+        <Cell ss:Index="1" ss:Formula="=DDESXT|PR!'MTA;3HCL;DESCRIPTION'">
+          <Data ss:Type="String">Wisdomtree Copper 3x Daily Leveraged</Data>
+        </Cell>
+        <Cell ss:Index="2" ss:Formula="=DDESXT|PR!'MTA;3HCL;LAST'">
+          <Data ss:Type="Number">15.3760</Data>
+        </Cell>
+        <Cell ss:Index="3" ss:Formula="=DDESXT|PR!'MTA;3HCL;VARIATION'">
+          <Data ss:Type="Number">-2.18</Data>
+        </Cell>
+        <Cell ss:Index="4" ss:Formula="=DDESXT|PR!'MTA;3HCL;BID_QTY_1'">
+          <Data ss:Type="Number">1,000</Data>
+        </Cell>
+        <Cell ss:Index="5" ss:Formula="=DDESXT|PR!'MTA;3HCL;BID_PRICE_1'">
+          <Data ss:Type="Number">15.3720</Data>
+        </Cell>
+        <Cell ss:Index="6" ss:Formula="=DDESXT|PR!'MTA;3HCL;ASK_PRICE_1'">
+          <Data ss:Type="Number">15.4080</Data>
+        </Cell>
+        <Cell ss:Index="7" ss:Formula="=DDESXT|PR!'MTA;3HCL;ASK_QTY_1'">
+          <Data ss:Type="Number">1,000</Data>
+        </Cell>
+        <Cell ss:Index="8" ss:Formula="=DDESXT|PR!'MTA;3HCL;MIN_PRICE'">
+          <Data ss:Type="Number">15.1200</Data>
+        </Cell>
+        <Cell ss:Index="9" ss:Formula="=DDESXT|PR!'MTA;3HCL;MAX_PRICE'">
+          <Data ss:Type="Number">15.5300</Data>
+        </Cell>
+        <Cell ss:Index="10" ss:Formula="=DDESXT|PR!'MTA;3HCL;TIME_LAST'" ss:StyleID="Date_HH:mm:ss">
+          <Data ss:Type="DateTime">1899-12-31T14:53:31.855</Data>
+        </Cell>
+        <Cell ss:Index="11" ss:Formula="=DDESXT|PR!'MTA;3HCL;CURRENCY'">
+          <Data ss:Type="String">EUR</Data>
+        </Cell>
+        <Cell ss:Index="12" ss:Formula="=DDESXT|PR!'MTA;3HCL;COUNTERVALUE'">
+          <Data ss:Type="Number">371,179.27</Data>
+        </Cell>
+        <Cell ss:Index="13" ss:Formula="=DDESXT|PR!'MTA;3HCL;MARKET_DESCRIPTION'">
+          <Data ss:Type="String">Euronext Milan</Data>
+        </Cell>
+        <Cell ss:Index="14" ss:Formula="=DDESXT|PR!'MTA;3HCL;MARKET_SYMBOL'">
+          <Data ss:Type="String">1\12420\1243316618</Data>
+        </Cell>
+        <Cell ss:Index="15" ss:Formula="=DDESXT|PR!'MTA;3HCL;ISIN_CODE'">
+          <Data ss:Type="String">IE00B8JVMZ80</Data>
+        </Cell>
+      </Row>
+      <Row>
+        <Cell ss:Index="1" ss:Formula="=DDESXT|PR!'MTA;3SIL;DESCRIPTION'">
+          <Data ss:Type="String">Wisdomtree Silver 3x Daily Leveraged</Data>
+        </Cell>
+        <Cell ss:Index="2" ss:Formula="=DDESXT|PR!'MTA;3SIL;LAST'">
+          <Data ss:Type="Number">8.3590</Data>
+        </Cell>
+        <Cell ss:Index="3" ss:Formula="=DDESXT|PR!'MTA;3SIL;VARIATION'">
+          <Data ss:Type="Number">-5.65</Data>
+        </Cell>
+        <Cell ss:Index="4" ss:Formula="=DDESXT|PR!'MTA;3SIL;BID_QTY_1'">
+          <Data ss:Type="Number">21,115</Data>
+        </Cell>
+        <Cell ss:Index="5" ss:Formula="=DDESXT|PR!'MTA;3SIL;BID_PRICE_1'">
+          <Data ss:Type="Number">8.3600</Data>
+        </Cell>
+        <Cell ss:Index="6" ss:Formula="=DDESXT|PR!'MTA;3SIL;ASK_PRICE_1'">
+          <Data ss:Type="Number">8.3780</Data>
+        </Cell>
+        <Cell ss:Index="7" ss:Formula="=DDESXT|PR!'MTA;3SIL;ASK_QTY_1'">
+          <Data ss:Type="Number">10</Data>
+        </Cell>
+        <Cell ss:Index="8" ss:Formula="=DDESXT|PR!'MTA;3SIL;MIN_PRICE'">
+          <Data ss:Type="Number">8.1000</Data>
+        </Cell>
+        <Cell ss:Index="9" ss:Formula="=DDESXT|PR!'MTA;3SIL;MAX_PRICE'">
+          <Data ss:Type="Number">8.8410</Data>
+        </Cell>
+        <Cell ss:Index="10" ss:Formula="=DDESXT|PR!'MTA;3SIL;TIME_LAST'" ss:StyleID="Date_HH:mm:ss">
+          <Data ss:Type="DateTime">1899-12-31T14:55:17.287</Data>
+        </Cell>
+        <Cell ss:Index="11" ss:Formula="=DDESXT|PR!'MTA;3SIL;CURRENCY'">
+          <Data ss:Type="String">EUR</Data>
+        </Cell>
+        <Cell ss:Index="12" ss:Formula="=DDESXT|PR!'MTA;3SIL;COUNTERVALUE'">
+          <Data ss:Type="Number">2,683,478.37</Data>
+        </Cell>
+        <Cell ss:Index="13" ss:Formula="=DDESXT|PR!'MTA;3SIL;MARKET_DESCRIPTION'">
+          <Data ss:Type="String">Euronext Milan</Data>
+        </Cell>
+        <Cell ss:Index="14" ss:Formula="=DDESXT|PR!'MTA;3SIL;MARKET_SYMBOL'">
+          <Data ss:Type="String">1\12420\1244741196</Data>
+        </Cell>
+        <Cell ss:Index="15" ss:Formula="=DDESXT|PR!'MTA;3SIL;ISIN_CODE'">
+          <Data ss:Type="String">XS3306516876</Data>
+        </Cell>
+      </Row>
+      <Row>
+        <Cell ss:Index="1" ss:Formula="=DDESXT|PR!'MTA;3SIS;DESCRIPTION'">
+          <Data ss:Type="String">Wisdomtree Silver 3x Daily Short</Data>
+        </Cell>
+        <Cell ss:Index="2" ss:Formula="=DDESXT|PR!'MTA;3SIS;LAST'">
+          <Data ss:Type="Number">22.4450</Data>
+        </Cell>
+        <Cell ss:Index="3" ss:Formula="=DDESXT|PR!'MTA;3SIS;VARIATION'">
+          <Data ss:Type="Number">5.52</Data>
+        </Cell>
+        <Cell ss:Index="4" ss:Formula="=DDESXT|PR!'MTA;3SIS;BID_QTY_1'">
+          <Data ss:Type="Number">2,520</Data>
+        </Cell>
+        <Cell ss:Index="5" ss:Formula="=DDESXT|PR!'MTA;3SIS;BID_PRICE_1'">
+          <Data ss:Type="Number">22.3450</Data>
+        </Cell>
+        <Cell ss:Index="6" ss:Formula="=DDESXT|PR!'MTA;3SIS;ASK_PRICE_1'">
+          <Data ss:Type="Number">22.4300</Data>
+        </Cell>
+        <Cell ss:Index="7" ss:Formula="=DDESXT|PR!'MTA;3SIS;ASK_QTY_1'">
+          <Data ss:Type="Number">2,510</Data>
+        </Cell>
+        <Cell ss:Index="8" ss:Formula="=DDESXT|PR!'MTA;3SIS;MIN_PRICE'">
+          <Data ss:Type="Number">21.2400</Data>
+        </Cell>
+        <Cell ss:Index="9" ss:Formula="=DDESXT|PR!'MTA;3SIS;MAX_PRICE'">
+          <Data ss:Type="Number">23.5700</Data>
+        </Cell>
+        <Cell ss:Index="10" ss:Formula="=DDESXT|PR!'MTA;3SIS;TIME_LAST'" ss:StyleID="Date_HH:mm:ss">
+          <Data ss:Type="DateTime">1899-12-31T14:54:26.616</Data>
+        </Cell>
+        <Cell ss:Index="11" ss:Formula="=DDESXT|PR!'MTA;3SIS;CURRENCY'">
+          <Data ss:Type="String">EUR</Data>
+        </Cell>
+        <Cell ss:Index="12" ss:Formula="=DDESXT|PR!'MTA;3SIS;COUNTERVALUE'">
+          <Data ss:Type="Number">1,142,686.73</Data>
+        </Cell>
+        <Cell ss:Index="13" ss:Formula="=DDESXT|PR!'MTA;3SIS;MARKET_DESCRIPTION'">
+          <Data ss:Type="String">Euronext Milan</Data>
+        </Cell>
+        <Cell ss:Index="14" ss:Formula="=DDESXT|PR!'MTA;3SIS;MARKET_SYMBOL'">
+          <Data ss:Type="String">1\12420\1244712691</Data>
+        </Cell>
+        <Cell ss:Index="15" ss:Formula="=DDESXT|PR!'MTA;3SIS;ISIN_CODE'">
+          <Data ss:Type="String">XS3306517924</Data>
+        </Cell>
+      </Row>
+      <Row>
+        <Cell ss:Index="1" ss:Formula="=DDESXT|PR!'XETRA;BNQ9;DESCRIPTION'">
+          <Data ss:Type="String">Bnp Par.iss. O.e. Etc</Data>
+        </Cell>
+        <Cell ss:Index="2" ss:Formula="=DDESXT|PR!'XETRA;BNQ9;LAST'">
+          <Data ss:Type="Number">2.4000</Data>
+        </Cell>
+        <Cell ss:Index="3" ss:Formula="=DDESXT|PR!'XETRA;BNQ9;VARIATION'">
+          <Data ss:Type="Number">-1.19</Data>
+        </Cell>
+        <Cell ss:Index="4" ss:Formula="=DDESXT|PR!'XETRA;BNQ9;BID_QTY_1'">
+          <Data ss:Type="Number">2,513</Data>
+        </Cell>
+        <Cell ss:Index="5" ss:Formula="=DDESXT|PR!'XETRA;BNQ9;BID_PRICE_1'">
+          <Data ss:Type="Number">2.3776</Data>
+        </Cell>
+        <Cell ss:Index="6" ss:Formula="=DDESXT|PR!'XETRA;BNQ9;ASK_PRICE_1'">
+          <Data ss:Type="Number">2.3950</Data>
+        </Cell>
+        <Cell ss:Index="7" ss:Formula="=DDESXT|PR!'XETRA;BNQ9;ASK_QTY_1'">
+          <Data ss:Type="Number">30,000</Data>
+        </Cell>
+        <Cell ss:Index="8" ss:Formula="=DDESXT|PR!'XETRA;BNQ9;MIN_PRICE'">
+          <Data ss:Type="Number">2.4000</Data>
+        </Cell>
+        <Cell ss:Index="9" ss:Formula="=DDESXT|PR!'XETRA;BNQ9;MAX_PRICE'">
+          <Data ss:Type="Number">2.4086</Data>
+        </Cell>
+        <Cell ss:Index="10" ss:Formula="=DDESXT|PR!'XETRA;BNQ9;TIME_LAST'" ss:StyleID="Date_HH:mm:ss">
+          <Data ss:Type="DateTime">1899-12-31T10:17:11.398</Data>
+        </Cell>
+        <Cell ss:Index="11" ss:Formula="=DDESXT|PR!'XETRA;BNQ9;CURRENCY'">
+          <Data ss:Type="String">EUR</Data>
+        </Cell>
+        <Cell ss:Index="12" ss:Formula="=DDESXT|PR!'XETRA;BNQ9;COUNTERVALUE'">
+          <Data ss:Type="Number">499.00</Data>
+        </Cell>
+        <Cell ss:Index="13" ss:Formula="=DDESXT|PR!'XETRA;BNQ9;MARKET_DESCRIPTION'">
+          <Data ss:Type="String">XETRA</Data>
+        </Cell>
+        <Cell ss:Index="14" ss:Formula="=DDESXT|PR!'XETRA;BNQ9;MARKET_SYMBOL'">
+          <Data ss:Type="String">P:BNQ9</Data>
+        </Cell>
+        <Cell ss:Index="15" ss:Formula="=DDESXT|PR!'XETRA;BNQ9;ISIN_CODE'">
+          <Data ss:Type="String">DE000PB6GAS5</Data>
+        </Cell>
+      </Row>
+      <Row>
+        <Cell ss:Index="1" ss:Formula="=DDESXT|PR!'XETRA;SGS3;DESCRIPTION'">
+          <Data ss:Type="String">Sgis O.e. Etc Natural Gas</Data>
+        </Cell>
+        <Cell ss:Index="2" ss:Formula="=DDESXT|PR!'XETRA;SGS3;LAST'">
+          <Data ss:Type="Number">1.4901</Data>
+        </Cell>
+        <Cell ss:Index="3" ss:Formula="=DDESXT|PR!'XETRA;SGS3;VARIATION'">
+          <Data ss:Type="Number">-2.29</Data>
+        </Cell>
+        <Cell ss:Index="4" ss:Formula="=DDESXT|PR!'XETRA;SGS3;BID_QTY_1'">
+          <Data ss:Type="Number">50,000</Data>
+        </Cell>
+        <Cell ss:Index="5" ss:Formula="=DDESXT|PR!'XETRA;SGS3;BID_PRICE_1'">
+          <Data ss:Type="Number">1.4900</Data>
+        </Cell>
+        <Cell ss:Index="6" ss:Formula="=DDESXT|PR!'XETRA;SGS3;ASK_PRICE_1'">
+          <Data ss:Type="Number">1.5000</Data>
+        </Cell>
+        <Cell ss:Index="7" ss:Formula="=DDESXT|PR!'XETRA;SGS3;ASK_QTY_1'">
+          <Data ss:Type="Number">44,650</Data>
+        </Cell>
+        <Cell ss:Index="8" ss:Formula="=DDESXT|PR!'XETRA;SGS3;MIN_PRICE'">
+          <Data ss:Type="Number">1.4901</Data>
+        </Cell>
+        <Cell ss:Index="9" ss:Formula="=DDESXT|PR!'XETRA;SGS3;MAX_PRICE'">
+          <Data ss:Type="Number">1.5050</Data>
+        </Cell>
+        <Cell ss:Index="10" ss:Formula="=DDESXT|PR!'XETRA;SGS3;TIME_LAST'" ss:StyleID="Date_HH:mm:ss">
+          <Data ss:Type="DateTime">1899-12-31T11:56:13.065</Data>
+        </Cell>
+        <Cell ss:Index="11" ss:Formula="=DDESXT|PR!'XETRA;SGS3;CURRENCY'">
+          <Data ss:Type="String">EUR</Data>
+        </Cell>
+        <Cell ss:Index="12" ss:Formula="=DDESXT|PR!'XETRA;SGS3;COUNTERVALUE'">
+          <Data ss:Type="Number">7,999.00</Data>
+        </Cell>
+        <Cell ss:Index="13" ss:Formula="=DDESXT|PR!'XETRA;SGS3;MARKET_DESCRIPTION'">
+          <Data ss:Type="String">XETRA</Data>
+        </Cell>
+        <Cell ss:Index="14" ss:Formula="=DDESXT|PR!'XETRA;SGS3;MARKET_SYMBOL'">
+          <Data ss:Type="String">P:SGS3</Data>
+        </Cell>
+        <Cell ss:Index="15" ss:Formula="=DDESXT|PR!'XETRA;SGS3;ISIN_CODE'">
+          <Data ss:Type="String">DE000ETC0704</Data>
+        </Cell>
+      </Row>
+      <Row>
+        <Cell ss:Index="1" ss:Formula="=DDESXT|PR!'MTA;VIXL;DESCRIPTION'">
+          <Data ss:Type="String">Wisdomtree S&amp;p 500 Vix 2.25x Daily Lev</Data>
+        </Cell>
+        <Cell ss:Index="2" ss:Formula="=DDESXT|PR!'MTA;VIXL;LAST'">
+          <Data ss:Type="Number">1.5502</Data>
+        </Cell>
+        <Cell ss:Index="3" ss:Formula="=DDESXT|PR!'MTA;VIXL;VARIATION'">
+          <Data ss:Type="Number">-0.95</Data>
+        </Cell>
+        <Cell ss:Index="4" ss:Formula="=DDESXT|PR!'MTA;VIXL;BID_QTY_1'">
+          <Data ss:Type="Number">17,550</Data>
+        </Cell>
+        <Cell ss:Index="5" ss:Formula="=DDESXT|PR!'MTA;VIXL;BID_PRICE_1'">
+          <Data ss:Type="Number">1.5470</Data>
+        </Cell>
+        <Cell ss:Index="6" ss:Formula="=DDESXT|PR!'MTA;VIXL;ASK_PRICE_1'">
+          <Data ss:Type="Number">1.5598</Data>
+        </Cell>
+        <Cell ss:Index="7" ss:Formula="=DDESXT|PR!'MTA;VIXL;ASK_QTY_1'">
+          <Data ss:Type="Number">2,592</Data>
+        </Cell>
+        <Cell ss:Index="8" ss:Formula="=DDESXT|PR!'MTA;VIXL;MIN_PRICE'">
+          <Data ss:Type="Number">1.5086</Data>
+        </Cell>
+        <Cell ss:Index="9" ss:Formula="=DDESXT|PR!'MTA;VIXL;MAX_PRICE'">
+          <Data ss:Type="Number">1.5908</Data>
+        </Cell>
+        <Cell ss:Index="10" ss:Formula="=DDESXT|PR!'MTA;VIXL;TIME_LAST'" ss:StyleID="Date_HH:mm:ss">
+          <Data ss:Type="DateTime">1899-12-31T14:53:24.590</Data>
+        </Cell>
+        <Cell ss:Index="11" ss:Formula="=DDESXT|PR!'MTA;VIXL;CURRENCY'">
+          <Data ss:Type="String">EUR</Data>
+        </Cell>
+        <Cell ss:Index="12" ss:Formula="=DDESXT|PR!'MTA;VIXL;COUNTERVALUE'">
+          <Data ss:Type="Number">384,304.49</Data>
+        </Cell>
+        <Cell ss:Index="13" ss:Formula="=DDESXT|PR!'MTA;VIXL;MARKET_DESCRIPTION'">
+          <Data ss:Type="String">Euronext Milan</Data>
+        </Cell>
+        <Cell ss:Index="14" ss:Formula="=DDESXT|PR!'MTA;VIXL;MARKET_SYMBOL'">
+          <Data ss:Type="String">1\12420\1243933973</Data>
+        </Cell>
+        <Cell ss:Index="15" ss:Formula="=DDESXT|PR!'MTA;VIXL;ISIN_CODE'">
+          <Data ss:Type="String">XS2819843736</Data>
+        </Cell>
+      </Row>
+      <Row>
+        <Cell ss:Index="1" ss:Formula="=DDESXT|PR!'MTA;XSPS;DESCRIPTION'">
+          <Data ss:Type="String">Xtrackers S&amp;p500 Inv Day Swap Ucits Etf</Data>
+        </Cell>
+        <Cell ss:Index="2" ss:Formula="=DDESXT|PR!'MTA;XSPS;LAST'">
+          <Data ss:Type="Number">5.0130</Data>
+        </Cell>
+        <Cell ss:Index="3" ss:Formula="=DDESXT|PR!'MTA;XSPS;VARIATION'">
+          <Data ss:Type="Number">0.67</Data>
+        </Cell>
+        <Cell ss:Index="4" ss:Formula="=DDESXT|PR!'MTA;XSPS;BID_QTY_1'">
+          <Data ss:Type="Number">45,264</Data>
+        </Cell>
+        <Cell ss:Index="5" ss:Formula="=DDESXT|PR!'MTA;XSPS;BID_PRICE_1'">
+          <Data ss:Type="Number">4.9980</Data>
+        </Cell>
+        <Cell ss:Index="6" ss:Formula="=DDESXT|PR!'MTA;XSPS;ASK_PRICE_1'">
+          <Data ss:Type="Number">5.0000</Data>
+        </Cell>
+        <Cell ss:Index="7" ss:Formula="=DDESXT|PR!'MTA;XSPS;ASK_QTY_1'">
+          <Data ss:Type="Number">54,179</Data>
+        </Cell>
+        <Cell ss:Index="8" ss:Formula="=DDESXT|PR!'MTA;XSPS;MIN_PRICE'">
+          <Data ss:Type="Number">4.9870</Data>
+        </Cell>
+        <Cell ss:Index="9" ss:Formula="=DDESXT|PR!'MTA;XSPS;MAX_PRICE'">
+          <Data ss:Type="Number">5.0130</Data>
+        </Cell>
+        <Cell ss:Index="10" ss:Formula="=DDESXT|PR!'MTA;XSPS;TIME_LAST'" ss:StyleID="Date_HH:mm:ss">
+          <Data ss:Type="DateTime">1899-12-31T14:28:55.008</Data>
+        </Cell>
+        <Cell ss:Index="11" ss:Formula="=DDESXT|PR!'MTA;XSPS;CURRENCY'">
+          <Data ss:Type="String">EUR</Data>
+        </Cell>
+        <Cell ss:Index="12" ss:Formula="=DDESXT|PR!'MTA;XSPS;COUNTERVALUE'">
+          <Data ss:Type="Number">876,055.72</Data>
+        </Cell>
+        <Cell ss:Index="13" ss:Formula="=DDESXT|PR!'MTA;XSPS;MARKET_DESCRIPTION'">
+          <Data ss:Type="String">Euronext Milan</Data>
+        </Cell>
+        <Cell ss:Index="14" ss:Formula="=DDESXT|PR!'MTA;XSPS;MARKET_SYMBOL'">
+          <Data ss:Type="String">1\12420\1243309424</Data>
+        </Cell>
+        <Cell ss:Index="15" ss:Formula="=DDESXT|PR!'MTA;XSPS;ISIN_CODE'">
+          <Data ss:Type="String">LU0322251520</Data>
+        </Cell>
+      </Row>
+      <Row>
+        <Cell ss:Index="1" ss:Formula="=DDESXT|PR!'MTA;SPX2S;DESCRIPTION'">
+          <Data ss:Type="String">Amundi Nasdaq-100 Daily (-1x) Inverse Ucits Etf Acc</Data>
+        </Cell>
+        <Cell ss:Index="2" ss:Formula="=DDESXT|PR!'MTA;SPX2S;LAST'">
+          <Data ss:Type="Number">4.7900</Data>
+        </Cell>
+        <Cell ss:Index="3" ss:Formula="=DDESXT|PR!'MTA;SPX2S;VARIATION'">
+          <Data ss:Type="Number">0.44</Data>
+        </Cell>
+        <Cell ss:Index="4" ss:Formula="=DDESXT|PR!'MTA;SPX2S;BID_QTY_1'">
+          <Data ss:Type="Number">9,435</Data>
+        </Cell>
+        <Cell ss:Index="5" ss:Formula="=DDESXT|PR!'MTA;SPX2S;BID_PRICE_1'">
+          <Data ss:Type="Number">4.7670</Data>
+        </Cell>
+        <Cell ss:Index="6" ss:Formula="=DDESXT|PR!'MTA;SPX2S;ASK_PRICE_1'">
+          <Data ss:Type="Number">4.7905</Data>
+        </Cell>
+        <Cell ss:Index="7" ss:Formula="=DDESXT|PR!'MTA;SPX2S;ASK_QTY_1'">
+          <Data ss:Type="Number">3,762</Data>
+        </Cell>
+        <Cell ss:Index="8" ss:Formula="=DDESXT|PR!'MTA;SPX2S;MIN_PRICE'">
+          <Data ss:Type="Number">4.7520</Data>
+        </Cell>
+        <Cell ss:Index="9" ss:Formula="=DDESXT|PR!'MTA;SPX2S;MAX_PRICE'">
+          <Data ss:Type="Number">4.8105</Data>
+        </Cell>
+        <Cell ss:Index="10" ss:Formula="=DDESXT|PR!'MTA;SPX2S;TIME_LAST'" ss:StyleID="Date_HH:mm:ss">
+          <Data ss:Type="DateTime">1899-12-31T14:40:53.949</Data>
+        </Cell>
+        <Cell ss:Index="11" ss:Formula="=DDESXT|PR!'MTA;SPX2S;CURRENCY'">
+          <Data ss:Type="String">EUR</Data>
+        </Cell>
+        <Cell ss:Index="12" ss:Formula="=DDESXT|PR!'MTA;SPX2S;COUNTERVALUE'">
+          <Data ss:Type="Number">1,567,743.52</Data>
+        </Cell>
+        <Cell ss:Index="13" ss:Formula="=DDESXT|PR!'MTA;SPX2S;MARKET_DESCRIPTION'">
+          <Data ss:Type="String">Euronext Milan</Data>
+        </Cell>
+        <Cell ss:Index="14" ss:Formula="=DDESXT|PR!'MTA;SPX2S;MARKET_SYMBOL'">
+          <Data ss:Type="String">1\12420\1243340904</Data>
+        </Cell>
+        <Cell ss:Index="15" ss:Formula="=DDESXT|PR!'MTA;SPX2S;ISIN_CODE'">
+          <Data ss:Type="String">LU1327051279</Data>
+        </Cell>
+      </Row>
+      <Row>
+        <Cell ss:Index="1" ss:Formula="=DDESXT|PR!'MTA;3USS;DESCRIPTION'">
+          <Data ss:Type="String">Wisdomtree S&amp;p 500 3x Daily Short</Data>
+        </Cell>
+        <Cell ss:Index="2" ss:Formula="=DDESXT|PR!'MTA;3USS;LAST'">
+          <Data ss:Type="Number">6.8990</Data>
+        </Cell>
+        <Cell ss:Index="3" ss:Formula="=DDESXT|PR!'MTA;3USS;VARIATION'">
+          <Data ss:Type="Number">1.58</Data>
+        </Cell>
+        <Cell ss:Index="4" ss:Formula="=DDESXT|PR!'MTA;3USS;BID_QTY_1'">
+          <Data ss:Type="Number">35,438</Data>
+        </Cell>
+        <Cell ss:Index="5" ss:Formula="=DDESXT|PR!'MTA;3USS;BID_PRICE_1'">
+          <Data ss:Type="Number">6.8490</Data>
+        </Cell>
+        <Cell ss:Index="6" ss:Formula="=DDESXT|PR!'MTA;3USS;ASK_PRICE_1'">
+          <Data ss:Type="Number">6.8570</Data>
+        </Cell>
+        <Cell ss:Index="7" ss:Formula="=DDESXT|PR!'MTA;3USS;ASK_QTY_1'">
+          <Data ss:Type="Number">7,071</Data>
+        </Cell>
+        <Cell ss:Index="8" ss:Formula="=DDESXT|PR!'MTA;3USS;MIN_PRICE'">
+          <Data ss:Type="Number">6.7990</Data>
+        </Cell>
+        <Cell ss:Index="9" ss:Formula="=DDESXT|PR!'MTA;3USS;MAX_PRICE'">
+          <Data ss:Type="Number">6.9310</Data>
+        </Cell>
+        <Cell ss:Index="10" ss:Formula="=DDESXT|PR!'MTA;3USS;TIME_LAST'" ss:StyleID="Date_HH:mm:ss">
+          <Data ss:Type="DateTime">1899-12-31T14:40:41.450</Data>
+        </Cell>
+        <Cell ss:Index="11" ss:Formula="=DDESXT|PR!'MTA;3USS;CURRENCY'">
+          <Data ss:Type="String">EUR</Data>
+        </Cell>
+        <Cell ss:Index="12" ss:Formula="=DDESXT|PR!'MTA;3USS;COUNTERVALUE'">
+          <Data ss:Type="Number">162,495.69</Data>
+        </Cell>
+        <Cell ss:Index="13" ss:Formula="=DDESXT|PR!'MTA;3USS;MARKET_DESCRIPTION'">
+          <Data ss:Type="String">Euronext Milan</Data>
+        </Cell>
+        <Cell ss:Index="14" ss:Formula="=DDESXT|PR!'MTA;3USS;MARKET_SYMBOL'">
+          <Data ss:Type="String">1\12420\1243316556</Data>
+        </Cell>
+        <Cell ss:Index="15" ss:Formula="=DDESXT|PR!'MTA;3USS;ISIN_CODE'">
+          <Data ss:Type="String">IE00B8K7KM88</Data>
+        </Cell>
+      </Row>
+      <Row>
+        <Cell ss:Index="1" ss:Formula="=DDESXT|PR!'MTA;MAGS;DESCRIPTION'">
+          <Data ss:Type="String">Leverage Shares -3x Short Magnific 7 Etp</Data>
+        </Cell>
+        <Cell ss:Index="2" ss:Formula="=DDESXT|PR!'MTA;MAGS;LAST'">
+          <Data ss:Type="Number">1.4726</Data>
+        </Cell>
+        <Cell ss:Index="3" ss:Formula="=DDESXT|PR!'MTA;MAGS;VARIATION'">
+          <Data ss:Type="Number">-1.17</Data>
+        </Cell>
+        <Cell ss:Index="4" ss:Formula="=DDESXT|PR!'MTA;MAGS;BID_QTY_1'">
+          <Data ss:Type="Number">25,000</Data>
+        </Cell>
+        <Cell ss:Index="5" ss:Formula="=DDESXT|PR!'MTA;MAGS;BID_PRICE_1'">
+          <Data ss:Type="Number">1.4926</Data>
+        </Cell>
+        <Cell ss:Index="6" ss:Formula="=DDESXT|PR!'MTA;MAGS;ASK_PRICE_1'">
+          <Data ss:Type="Number">1.5058</Data>
+        </Cell>
+        <Cell ss:Index="7" ss:Formula="=DDESXT|PR!'MTA;MAGS;ASK_QTY_1'">
+          <Data ss:Type="Number">25,000</Data>
+        </Cell>
+        <Cell ss:Index="8" ss:Formula="=DDESXT|PR!'MTA;MAGS;MIN_PRICE'">
+          <Data ss:Type="Number">1.4726</Data>
+        </Cell>
+        <Cell ss:Index="9" ss:Formula="=DDESXT|PR!'MTA;MAGS;MAX_PRICE'">
+          <Data ss:Type="Number">1.4726</Data>
+        </Cell>
+        <Cell ss:Index="10" ss:Formula="=DDESXT|PR!'MTA;MAGS;TIME_LAST'" ss:StyleID="Date_HH:mm:ss">
+          <Data ss:Type="DateTime">1899-12-31T09:30:41.841</Data>
+        </Cell>
+        <Cell ss:Index="11" ss:Formula="=DDESXT|PR!'MTA;MAGS;CURRENCY'">
+          <Data ss:Type="String">EUR</Data>
+        </Cell>
+        <Cell ss:Index="12" ss:Formula="=DDESXT|PR!'MTA;MAGS;COUNTERVALUE'">
+          <Data ss:Type="Number">88.36</Data>
+        </Cell>
+        <Cell ss:Index="13" ss:Formula="=DDESXT|PR!'MTA;MAGS;MARKET_DESCRIPTION'">
+          <Data ss:Type="String">Euronext Milan</Data>
+        </Cell>
+        <Cell ss:Index="14" ss:Formula="=DDESXT|PR!'MTA;MAGS;MARKET_SYMBOL'">
+          <Data ss:Type="String">1\12420\1243841099</Data>
+        </Cell>
+        <Cell ss:Index="15" ss:Formula="=DDESXT|PR!'MTA;MAGS;ISIN_CODE'">
+          <Data ss:Type="String">XS2779861595</Data>
+        </Cell>
+      </Row>
+      <Row>
+        <Cell ss:Index="1" ss:Formula="=DDESXT|PR!'MTA;SGLD;DESCRIPTION'">
+          <Data ss:Type="String">Invesco Physical Gold Etc</Data>
+        </Cell>
+        <Cell ss:Index="2" ss:Formula="=DDESXT|PR!'MTA;SGLD;LAST'">
+          <Data ss:Type="Number">340.3800</Data>
+        </Cell>
+        <Cell ss:Index="3" ss:Formula="=DDESXT|PR!'MTA;SGLD;VARIATION'">
+          <Data ss:Type="Number">-0.97</Data>
+        </Cell>
+        <Cell ss:Index="4" ss:Formula="=DDESXT|PR!'MTA;SGLD;BID_QTY_1'">
+          <Data ss:Type="Number">75</Data>
+        </Cell>
+        <Cell ss:Index="5" ss:Formula="=DDESXT|PR!'MTA;SGLD;BID_PRICE_1'">
+          <Data ss:Type="Number">340.2600</Data>
+        </Cell>
+        <Cell ss:Index="6" ss:Formula="=DDESXT|PR!'MTA;SGLD;ASK_PRICE_1'">
+          <Data ss:Type="Number">340.4100</Data>
+        </Cell>
+        <Cell ss:Index="7" ss:Formula="=DDESXT|PR!'MTA;SGLD;ASK_QTY_1'">
+          <Data ss:Type="Number">14</Data>
+        </Cell>
+        <Cell ss:Index="8" ss:Formula="=DDESXT|PR!'MTA;SGLD;MIN_PRICE'">
+          <Data ss:Type="Number">338.8400</Data>
+        </Cell>
+        <Cell ss:Index="9" ss:Formula="=DDESXT|PR!'MTA;SGLD;MAX_PRICE'">
+          <Data ss:Type="Number">342.7700</Data>
+        </Cell>
+        <Cell ss:Index="10" ss:Formula="=DDESXT|PR!'MTA;SGLD;TIME_LAST'" ss:StyleID="Date_HH:mm:ss">
+          <Data ss:Type="DateTime">1899-12-31T14:54:48.869</Data>
+        </Cell>
+        <Cell ss:Index="11" ss:Formula="=DDESXT|PR!'MTA;SGLD;CURRENCY'">
+          <Data ss:Type="String">EUR</Data>
+        </Cell>
+        <Cell ss:Index="12" ss:Formula="=DDESXT|PR!'MTA;SGLD;COUNTERVALUE'">
+          <Data ss:Type="Number">6,293,814.28</Data>
+        </Cell>
+        <Cell ss:Index="13" ss:Formula="=DDESXT|PR!'MTA;SGLD;MARKET_DESCRIPTION'">
+          <Data ss:Type="String">Euronext Milan</Data>
+        </Cell>
+        <Cell ss:Index="14" ss:Formula="=DDESXT|PR!'MTA;SGLD;MARKET_SYMBOL'">
+          <Data ss:Type="String">1\12420\1243340659</Data>
+        </Cell>
+        <Cell ss:Index="15" ss:Formula="=DDESXT|PR!'MTA;SGLD;ISIN_CODE'">
+          <Data ss:Type="String">IE00B579F325</Data>
+        </Cell>
+      </Row>
+      <Row>
+        <Cell ss:Index="1" ss:Formula="=DDESXT|PR!'MTA;CRUD;DESCRIPTION'">
+          <Data ss:Type="String">Wisdomtree Wti Crude Oil</Data>
+        </Cell>
+        <Cell ss:Index="2" ss:Formula="=DDESXT|PR!'MTA;CRUD;LAST'">
+          <Data ss:Type="Number">13.3420</Data>
+        </Cell>
+        <Cell ss:Index="3" ss:Formula="=DDESXT|PR!'MTA;CRUD;VARIATION'">
+          <Data ss:Type="Number">0.77</Data>
+        </Cell>
+        <Cell ss:Index="4" ss:Formula="=DDESXT|PR!'MTA;CRUD;BID_QTY_1'">
+          <Data ss:Type="Number">4,910</Data>
+        </Cell>
+        <Cell ss:Index="5" ss:Formula="=DDESXT|PR!'MTA;CRUD;BID_PRICE_1'">
+          <Data ss:Type="Number">13.3320</Data>
+        </Cell>
+        <Cell ss:Index="6" ss:Formula="=DDESXT|PR!'MTA;CRUD;ASK_PRICE_1'">
+          <Data ss:Type="Number">13.3420</Data>
+        </Cell>
+        <Cell ss:Index="7" ss:Formula="=DDESXT|PR!'MTA;CRUD;ASK_QTY_1'">
+          <Data ss:Type="Number">20,945</Data>
+        </Cell>
+        <Cell ss:Index="8" ss:Formula="=DDESXT|PR!'MTA;CRUD;MIN_PRICE'">
+          <Data ss:Type="Number">13.1560</Data>
+        </Cell>
+        <Cell ss:Index="9" ss:Formula="=DDESXT|PR!'MTA;CRUD;MAX_PRICE'">
+          <Data ss:Type="Number">13.4780</Data>
+        </Cell>
+        <Cell ss:Index="10" ss:Formula="=DDESXT|PR!'MTA;CRUD;TIME_LAST'" ss:StyleID="Date_HH:mm:ss">
+          <Data ss:Type="DateTime">1899-12-31T14:55:18.278</Data>
+        </Cell>
+        <Cell ss:Index="11" ss:Formula="=DDESXT|PR!'MTA;CRUD;CURRENCY'">
+          <Data ss:Type="String">EUR</Data>
+        </Cell>
+        <Cell ss:Index="12" ss:Formula="=DDESXT|PR!'MTA;CRUD;COUNTERVALUE'">
+          <Data ss:Type="Number">10,723,498.98</Data>
+        </Cell>
+        <Cell ss:Index="13" ss:Formula="=DDESXT|PR!'MTA;CRUD;MARKET_DESCRIPTION'">
+          <Data ss:Type="String">Euronext Milan</Data>
+        </Cell>
+        <Cell ss:Index="14" ss:Formula="=DDESXT|PR!'MTA;CRUD;MARKET_SYMBOL'">
+          <Data ss:Type="String">1\12420\1243340808</Data>
+        </Cell>
+        <Cell ss:Index="15" ss:Formula="=DDESXT|PR!'MTA;CRUD;ISIN_CODE'">
+          <Data ss:Type="String">GB00B15KXV33</Data>
+        </Cell>
+      </Row>
+      <Row>
+        <Cell ss:Index="1" ss:Formula="=DDESXT|PR!'MTA;SOIL;DESCRIPTION'">
+          <Data ss:Type="String">Wisdomtree Wti Crude Oil 1x Daily Short</Data>
+        </Cell>
+        <Cell ss:Index="2" ss:Formula="=DDESXT|PR!'MTA;SOIL;LAST'">
+          <Data ss:Type="Number">7.8120</Data>
+        </Cell>
+        <Cell ss:Index="3" ss:Formula="=DDESXT|PR!'MTA;SOIL;VARIATION'">
+          <Data ss:Type="Number">-0.59</Data>
+        </Cell>
+        <Cell ss:Index="4" ss:Formula="=DDESXT|PR!'MTA;SOIL;BID_QTY_1'">
+          <Data ss:Type="Number">3,300</Data>
+        </Cell>
+        <Cell ss:Index="5" ss:Formula="=DDESXT|PR!'MTA;SOIL;BID_PRICE_1'">
+          <Data ss:Type="Number">7.8170</Data>
+        </Cell>
+        <Cell ss:Index="6" ss:Formula="=DDESXT|PR!'MTA;SOIL;ASK_PRICE_1'">
+          <Data ss:Type="Number">7.8240</Data>
+        </Cell>
+        <Cell ss:Index="7" ss:Formula="=DDESXT|PR!'MTA;SOIL;ASK_QTY_1'">
+          <Data ss:Type="Number">3,300</Data>
+        </Cell>
+        <Cell ss:Index="8" ss:Formula="=DDESXT|PR!'MTA;SOIL;MIN_PRICE'">
+          <Data ss:Type="Number">7.7520</Data>
+        </Cell>
+        <Cell ss:Index="9" ss:Formula="=DDESXT|PR!'MTA;SOIL;MAX_PRICE'">
+          <Data ss:Type="Number">7.9250</Data>
+        </Cell>
+        <Cell ss:Index="10" ss:Formula="=DDESXT|PR!'MTA;SOIL;TIME_LAST'" ss:StyleID="Date_HH:mm:ss">
+          <Data ss:Type="DateTime">1899-12-31T14:53:03.693</Data>
+        </Cell>
+        <Cell ss:Index="11" ss:Formula="=DDESXT|PR!'MTA;SOIL;CURRENCY'">
+          <Data ss:Type="String">EUR</Data>
+        </Cell>
+        <Cell ss:Index="12" ss:Formula="=DDESXT|PR!'MTA;SOIL;COUNTERVALUE'">
+          <Data ss:Type="Number">2,244,559.23</Data>
+        </Cell>
+        <Cell ss:Index="13" ss:Formula="=DDESXT|PR!'MTA;SOIL;MARKET_DESCRIPTION'">
+          <Data ss:Type="String">Euronext Milan</Data>
+        </Cell>
+        <Cell ss:Index="14" ss:Formula="=DDESXT|PR!'MTA;SOIL;MARKET_SYMBOL'">
+          <Data ss:Type="String">1\12420\1243316597</Data>
+        </Cell>
+        <Cell ss:Index="15" ss:Formula="=DDESXT|PR!'MTA;SOIL;ISIN_CODE'">
+          <Data ss:Type="String">JE00B24DK975</Data>
+        </Cell>
+      </Row>
+      <Row>
+        <Cell ss:Index="1" ss:Formula="=DDESXT|PR!'MTA;3OIS;DESCRIPTION'">
+          <Data ss:Type="String">Wisdomtree Wti Crude Oil 3x Daily Sho</Data>
+        </Cell>
+        <Cell ss:Index="2" ss:Formula="=DDESXT|PR!'MTA;3OIS;LAST'">
+          <Data ss:Type="Number">1.5050</Data>
+        </Cell>
+        <Cell ss:Index="3" ss:Formula="=DDESXT|PR!'MTA;3OIS;VARIATION'">
+          <Data ss:Type="Number">-1.40</Data>
+        </Cell>
+        <Cell ss:Index="4" ss:Formula="=DDESXT|PR!'MTA;3OIS;BID_QTY_1'">
+          <Data ss:Type="Number">20</Data>
+        </Cell>
+        <Cell ss:Index="5" ss:Formula="=DDESXT|PR!'MTA;3OIS;BID_PRICE_1'">
+          <Data ss:Type="Number">1.4946</Data>
+        </Cell>
+        <Cell ss:Index="6" ss:Formula="=DDESXT|PR!'MTA;3OIS;ASK_PRICE_1'">
+          <Data ss:Type="Number">1.5002</Data>
+        </Cell>
+        <Cell ss:Index="7" ss:Formula="=DDESXT|PR!'MTA;3OIS;ASK_QTY_1'">
+          <Data ss:Type="Number">10</Data>
+        </Cell>
+        <Cell ss:Index="8" ss:Formula="=DDESXT|PR!'MTA;3OIS;MIN_PRICE'">
+          <Data ss:Type="Number">1.4500</Data>
+        </Cell>
+        <Cell ss:Index="9" ss:Formula="=DDESXT|PR!'MTA;3OIS;MAX_PRICE'">
+          <Data ss:Type="Number">1.5624</Data>
+        </Cell>
+        <Cell ss:Index="10" ss:Formula="=DDESXT|PR!'MTA;3OIS;TIME_LAST'" ss:StyleID="Date_HH:mm:ss">
+          <Data ss:Type="DateTime">1899-12-31T14:55:05.986</Data>
+        </Cell>
+        <Cell ss:Index="11" ss:Formula="=DDESXT|PR!'MTA;3OIS;CURRENCY'">
+          <Data ss:Type="String">EUR</Data>
+        </Cell>
+        <Cell ss:Index="12" ss:Formula="=DDESXT|PR!'MTA;3OIS;COUNTERVALUE'">
+          <Data ss:Type="Number">6,976,235.77</Data>
+        </Cell>
+        <Cell ss:Index="13" ss:Formula="=DDESXT|PR!'MTA;3OIS;MARKET_DESCRIPTION'">
+          <Data ss:Type="String">Euronext Milan</Data>
+        </Cell>
+        <Cell ss:Index="14" ss:Formula="=DDESXT|PR!'MTA;3OIS;MARKET_SYMBOL'">
+          <Data ss:Type="String">1\12420\1243933972</Data>
+        </Cell>
+        <Cell ss:Index="15" ss:Formula="=DDESXT|PR!'MTA;3OIS;ISIN_CODE'">
+          <Data ss:Type="String">XS2819844387</Data>
+        </Cell>
+      </Row>
+      <Row>
+        <Cell ss:Index="1" ss:Formula="=DDESXT|PR!'MTA;FLXK;DESCRIPTION'">
+          <Data ss:Type="String">Franklin Ftse Korea Ucits Etf</Data>
+        </Cell>
+        <Cell ss:Index="2" ss:Formula="=DDESXT|PR!'MTA;FLXK;LAST'">
+          <Data ss:Type="Number">88.0000</Data>
+        </Cell>
+        <Cell ss:Index="3" ss:Formula="=DDESXT|PR!'MTA;FLXK;VARIATION'">
+          <Data ss:Type="Number">2.05</Data>
+        </Cell>
+        <Cell ss:Index="4" ss:Formula="=DDESXT|PR!'MTA;FLXK;BID_QTY_1'">
+          <Data ss:Type="Number">600</Data>
+        </Cell>
+        <Cell ss:Index="5" ss:Formula="=DDESXT|PR!'MTA;FLXK;BID_PRICE_1'">
+          <Data ss:Type="Number">87.8800</Data>
+        </Cell>
+        <Cell ss:Index="6" ss:Formula="=DDESXT|PR!'MTA;FLXK;ASK_PRICE_1'">
+          <Data ss:Type="Number">88.0300</Data>
+        </Cell>
+        <Cell ss:Index="7" ss:Formula="=DDESXT|PR!'MTA;FLXK;ASK_QTY_1'">
+          <Data ss:Type="Number">1,246</Data>
+        </Cell>
+        <Cell ss:Index="8" ss:Formula="=DDESXT|PR!'MTA;FLXK;MIN_PRICE'">
+          <Data ss:Type="Number">87.0100</Data>
+        </Cell>
+        <Cell ss:Index="9" ss:Formula="=DDESXT|PR!'MTA;FLXK;MAX_PRICE'">
+          <Data ss:Type="Number">89.0300</Data>
+        </Cell>
+        <Cell ss:Index="10" ss:Formula="=DDESXT|PR!'MTA;FLXK;TIME_LAST'" ss:StyleID="Date_HH:mm:ss">
+          <Data ss:Type="DateTime">1899-12-31T14:55:06.712</Data>
+        </Cell>
+        <Cell ss:Index="11" ss:Formula="=DDESXT|PR!'MTA;FLXK;CURRENCY'">
+          <Data ss:Type="String">EUR</Data>
+        </Cell>
+        <Cell ss:Index="12" ss:Formula="=DDESXT|PR!'MTA;FLXK;COUNTERVALUE'">
+          <Data ss:Type="Number">896,119.99</Data>
+        </Cell>
+        <Cell ss:Index="13" ss:Formula="=DDESXT|PR!'MTA;FLXK;MARKET_DESCRIPTION'">
+          <Data ss:Type="String">Euronext Milan</Data>
+        </Cell>
+        <Cell ss:Index="14" ss:Formula="=DDESXT|PR!'MTA;FLXK;MARKET_SYMBOL'">
+          <Data ss:Type="String">1\12420\1243341044</Data>
+        </Cell>
+        <Cell ss:Index="15" ss:Formula="=DDESXT|PR!'MTA;FLXK;ISIN_CODE'">
+          <Data ss:Type="String">IE00BHZRR030</Data>
+        </Cell>
+      </Row>
+      <Row>
+        <Cell ss:Index="1" ss:Formula="=DDESXT|PR!'MTA;XMKO;DESCRIPTION'">
+          <Data ss:Type="String">Xtrackers Msci Korea Ucits Etf</Data>
+        </Cell>
+        <Cell ss:Index="2" ss:Formula="=DDESXT|PR!'MTA;XMKO;LAST'">
+          <Data ss:Type="Number">199.9000</Data>
+        </Cell>
+        <Cell ss:Index="3" ss:Formula="=DDESXT|PR!'MTA;XMKO;VARIATION'">
+          <Data ss:Type="Number">0.22</Data>
+        </Cell>
+        <Cell ss:Index="4" ss:Formula="=DDESXT|PR!'MTA;XMKO;BID_QTY_1'">
+          <Data ss:Type="Number">260</Data>
+        </Cell>
+        <Cell ss:Index="5" ss:Formula="=DDESXT|PR!'MTA;XMKO;BID_PRICE_1'">
+          <Data ss:Type="Number">203.4600</Data>
+        </Cell>
+        <Cell ss:Index="6" ss:Formula="=DDESXT|PR!'MTA;XMKO;ASK_PRICE_1'">
+          <Data ss:Type="Number">203.9200</Data>
+        </Cell>
+        <Cell ss:Index="7" ss:Formula="=DDESXT|PR!'MTA;XMKO;ASK_QTY_1'">
+          <Data ss:Type="Number">260</Data>
+        </Cell>
+        <Cell ss:Index="8" ss:Formula="=DDESXT|PR!'MTA;XMKO;MIN_PRICE'">
+          <Data ss:Type="Number">199.9000</Data>
+        </Cell>
+        <Cell ss:Index="9" ss:Formula="=DDESXT|PR!'MTA;XMKO;MAX_PRICE'">
+          <Data ss:Type="Number">204.7400</Data>
+        </Cell>
+        <Cell ss:Index="10" ss:Formula="=DDESXT|PR!'MTA;XMKO;TIME_LAST'" ss:StyleID="Date_HH:mm:ss">
+          <Data ss:Type="DateTime">1899-12-31T14:23:21.632</Data>
+        </Cell>
+        <Cell ss:Index="11" ss:Formula="=DDESXT|PR!'MTA;XMKO;CURRENCY'">
+          <Data ss:Type="String">EUR</Data>
+        </Cell>
+        <Cell ss:Index="12" ss:Formula="=DDESXT|PR!'MTA;XMKO;COUNTERVALUE'">
+          <Data ss:Type="Number">478,862.86</Data>
+        </Cell>
+        <Cell ss:Index="13" ss:Formula="=DDESXT|PR!'MTA;XMKO;MARKET_DESCRIPTION'">
+          <Data ss:Type="String">Euronext Milan</Data>
+        </Cell>
+        <Cell ss:Index="14" ss:Formula="=DDESXT|PR!'MTA;XMKO;MARKET_SYMBOL'">
+          <Data ss:Type="String">1\12420\1243309429</Data>
+        </Cell>
+        <Cell ss:Index="15" ss:Formula="=DDESXT|PR!'MTA;XMKO;ISIN_CODE'">
+          <Data ss:Type="String">LU0292100046</Data>
+        </Cell>
+      </Row>
+      <Row>
+        <Cell ss:Index="1" ss:Formula="=DDESXT|PR!'MTA;CSKR;DESCRIPTION'">
+          <Data ss:Type="String">Ishares Msci Korea Ucits Etf Usd Acc</Data>
+        </Cell>
+        <Cell ss:Index="2" ss:Formula="=DDESXT|PR!'MTA;CSKR;LAST'">
+          <Data ss:Type="Number">440.8700</Data>
+        </Cell>
+        <Cell ss:Index="3" ss:Formula="=DDESXT|PR!'MTA;CSKR;VARIATION'">
+          <Data ss:Type="Number">1.34</Data>
+        </Cell>
+        <Cell ss:Index="4" ss:Formula="=DDESXT|PR!'MTA;CSKR;BID_QTY_1'">
+          <Data ss:Type="Number">16</Data>
+        </Cell>
+        <Cell ss:Index="5" ss:Formula="=DDESXT|PR!'MTA;CSKR;BID_PRICE_1'">
+          <Data ss:Type="Number">441.2700</Data>
+        </Cell>
+        <Cell ss:Index="6" ss:Formula="=DDESXT|PR!'MTA;CSKR;ASK_PRICE_1'">
+          <Data ss:Type="Number">441.8700</Data>
+        </Cell>
+        <Cell ss:Index="7" ss:Formula="=DDESXT|PR!'MTA;CSKR;ASK_QTY_1'">
+          <Data ss:Type="Number">11</Data>
+        </Cell>
+        <Cell ss:Index="8" ss:Formula="=DDESXT|PR!'MTA;CSKR;MIN_PRICE'">
+          <Data ss:Type="Number">435.1500</Data>
+        </Cell>
+        <Cell ss:Index="9" ss:Formula="=DDESXT|PR!'MTA;CSKR;MAX_PRICE'">
+          <Data ss:Type="Number">445.1100</Data>
+        </Cell>
+        <Cell ss:Index="10" ss:Formula="=DDESXT|PR!'MTA;CSKR;TIME_LAST'" ss:StyleID="Date_HH:mm:ss">
+          <Data ss:Type="DateTime">1899-12-31T14:53:47.526</Data>
+        </Cell>
+        <Cell ss:Index="11" ss:Formula="=DDESXT|PR!'MTA;CSKR;CURRENCY'">
+          <Data ss:Type="String">EUR</Data>
+        </Cell>
+        <Cell ss:Index="12" ss:Formula="=DDESXT|PR!'MTA;CSKR;COUNTERVALUE'">
+          <Data ss:Type="Number">2,088,579.60</Data>
+        </Cell>
+        <Cell ss:Index="13" ss:Formula="=DDESXT|PR!'MTA;CSKR;MARKET_DESCRIPTION'">
+          <Data ss:Type="String">Euronext Milan</Data>
+        </Cell>
+        <Cell ss:Index="14" ss:Formula="=DDESXT|PR!'MTA;CSKR;MARKET_SYMBOL'">
+          <Data ss:Type="String">1\12420\1243316662</Data>
+        </Cell>
+        <Cell ss:Index="15" ss:Formula="=DDESXT|PR!'MTA;CSKR;ISIN_CODE'">
+          <Data ss:Type="String">IE00B5W4TY14</Data>
+        </Cell>
+      </Row>
+      <Row>
+        <Cell ss:Index="1" ss:Formula="=DDESXT|PR!'MTA;SWDA;DESCRIPTION'">
+          <Data ss:Type="String">Ishares Core Msci World Ucits Etf Acc</Data>
+        </Cell>
+        <Cell ss:Index="2" ss:Formula="=DDESXT|PR!'MTA;SWDA;LAST'">
+          <Data ss:Type="Number">120.8600</Data>
+        </Cell>
+        <Cell ss:Index="3" ss:Formula="=DDESXT|PR!'MTA;SWDA;VARIATION'">
+          <Data ss:Type="Number">0.11</Data>
+        </Cell>
+        <Cell ss:Index="4" ss:Formula="=DDESXT|PR!'MTA;SWDA;BID_QTY_1'">
+          <Data ss:Type="Number">292</Data>
+        </Cell>
+        <Cell ss:Index="5" ss:Formula="=DDESXT|PR!'MTA;SWDA;BID_PRICE_1'">
+          <Data ss:Type="Number">120.8600</Data>
+        </Cell>
+        <Cell ss:Index="6" ss:Formula="=DDESXT|PR!'MTA;SWDA;ASK_PRICE_1'">
+          <Data ss:Type="Number">120.9000</Data>
+        </Cell>
+        <Cell ss:Index="7" ss:Formula="=DDESXT|PR!'MTA;SWDA;ASK_QTY_1'">
+          <Data ss:Type="Number">292</Data>
+        </Cell>
+        <Cell ss:Index="8" ss:Formula="=DDESXT|PR!'MTA;SWDA;MIN_PRICE'">
+          <Data ss:Type="Number">120.5900</Data>
+        </Cell>
+        <Cell ss:Index="9" ss:Formula="=DDESXT|PR!'MTA;SWDA;MAX_PRICE'">
+          <Data ss:Type="Number">121.5000</Data>
+        </Cell>
+        <Cell ss:Index="10" ss:Formula="=DDESXT|PR!'MTA;SWDA;TIME_LAST'" ss:StyleID="Date_HH:mm:ss">
+          <Data ss:Type="DateTime">1899-12-31T14:52:00.238</Data>
+        </Cell>
+        <Cell ss:Index="11" ss:Formula="=DDESXT|PR!'MTA;SWDA;CURRENCY'">
+          <Data ss:Type="String">EUR</Data>
+        </Cell>
+        <Cell ss:Index="12" ss:Formula="=DDESXT|PR!'MTA;SWDA;COUNTERVALUE'">
+          <Data ss:Type="Number">7,531,054.94</Data>
+        </Cell>
+        <Cell ss:Index="13" ss:Formula="=DDESXT|PR!'MTA;SWDA;MARKET_DESCRIPTION'">
+          <Data ss:Type="String">Euronext Milan</Data>
+        </Cell>
+        <Cell ss:Index="14" ss:Formula="=DDESXT|PR!'MTA;SWDA;MARKET_SYMBOL'">
+          <Data ss:Type="String">1\12420\1243340814</Data>
+        </Cell>
+        <Cell ss:Index="15" ss:Formula="=DDESXT|PR!'MTA;SWDA;ISIN_CODE'">
+          <Data ss:Type="String">IE00B4L5Y983</Data>
+        </Cell>
+      </Row>
+      <Row>
+        <Cell ss:Index="1" ss:Formula="=DDESXT|PR!'MTA;INFL;DESCRIPTION'">
+          <Data ss:Type="String">Amndi Eur Infl Expt 2-10y Ucits Etf Acc</Data>
+        </Cell>
+        <Cell ss:Index="2" ss:Formula="=DDESXT|PR!'MTA;INFL;LAST'">
+          <Data ss:Type="Number">120.4300</Data>
+        </Cell>
+        <Cell ss:Index="3" ss:Formula="=DDESXT|PR!'MTA;INFL;VARIATION'">
+          <Data ss:Type="Number">-0.01</Data>
+        </Cell>
+        <Cell ss:Index="4" ss:Formula="=DDESXT|PR!'MTA;INFL;BID_QTY_1'">
+          <Data ss:Type="Number">1,312</Data>
+        </Cell>
+        <Cell ss:Index="5" ss:Formula="=DDESXT|PR!'MTA;INFL;BID_PRICE_1'">
+          <Data ss:Type="Number">120.2600</Data>
+        </Cell>
+        <Cell ss:Index="6" ss:Formula="=DDESXT|PR!'MTA;INFL;ASK_PRICE_1'">
+          <Data ss:Type="Number">120.5500</Data>
+        </Cell>
+        <Cell ss:Index="7" ss:Formula="=DDESXT|PR!'MTA;INFL;ASK_QTY_1'">
+          <Data ss:Type="Number">50</Data>
+        </Cell>
+        <Cell ss:Index="8" ss:Formula="=DDESXT|PR!'MTA;INFL;MIN_PRICE'">
+          <Data ss:Type="Number">120.2800</Data>
+        </Cell>
+        <Cell ss:Index="9" ss:Formula="=DDESXT|PR!'MTA;INFL;MAX_PRICE'">
+          <Data ss:Type="Number">120.6400</Data>
+        </Cell>
+        <Cell ss:Index="10" ss:Formula="=DDESXT|PR!'MTA;INFL;TIME_LAST'" ss:StyleID="Date_HH:mm:ss">
+          <Data ss:Type="DateTime">1899-12-31T14:26:35.153</Data>
+        </Cell>
+        <Cell ss:Index="11" ss:Formula="=DDESXT|PR!'MTA;INFL;CURRENCY'">
+          <Data ss:Type="String">EUR</Data>
+        </Cell>
+        <Cell ss:Index="12" ss:Formula="=DDESXT|PR!'MTA;INFL;COUNTERVALUE'">
+          <Data ss:Type="Number">203,158.02</Data>
+        </Cell>
+        <Cell ss:Index="13" ss:Formula="=DDESXT|PR!'MTA;INFL;MARKET_DESCRIPTION'">
+          <Data ss:Type="String">Euronext Milan</Data>
+        </Cell>
+        <Cell ss:Index="14" ss:Formula="=DDESXT|PR!'MTA;INFL;MARKET_SYMBOL'">
+          <Data ss:Type="String">1\12420\1243340712</Data>
+        </Cell>
+        <Cell ss:Index="15" ss:Formula="=DDESXT|PR!'MTA;INFL;ISIN_CODE'">
+          <Data ss:Type="String">LU1390062245</Data>
+        </Cell>
+      </Row>
+      <Row>
+        <Cell ss:Index="1" ss:Formula="=DDESXT|PR!'ETFPAR;INFL;DESCRIPTION'">
+          <Data ss:Type="String">Amundi Euro Inflation Expectations 2-10y Ucits Etf Acc</Data>
+        </Cell>
+        <Cell ss:Index="2" ss:Formula="=DDESXT|PR!'ETFPAR;INFL;LAST'">
+          <Data ss:Type="Number">120.6400</Data>
+        </Cell>
+        <Cell ss:Index="3" ss:Formula="=DDESXT|PR!'ETFPAR;INFL;VARIATION'">
+          <Data ss:Type="Number">0.26</Data>
+        </Cell>
+        <Cell ss:Index="4" ss:Formula="=DDESXT|PR!'ETFPAR;INFL;BID_QTY_1'">
+          <Data ss:Type="Number">207</Data>
+        </Cell>
+        <Cell ss:Index="5" ss:Formula="=DDESXT|PR!'ETFPAR;INFL;BID_PRICE_1'">
+          <Data ss:Type="Number">120.2800</Data>
+        </Cell>
+        <Cell ss:Index="6" ss:Formula="=DDESXT|PR!'ETFPAR;INFL;ASK_PRICE_1'">
+          <Data ss:Type="Number">120.6200</Data>
+        </Cell>
+        <Cell ss:Index="7" ss:Formula="=DDESXT|PR!'ETFPAR;INFL;ASK_QTY_1'">
+          <Data ss:Type="Number">122</Data>
+        </Cell>
+        <Cell ss:Index="8" ss:Formula="=DDESXT|PR!'ETFPAR;INFL;MIN_PRICE'">
+          <Data ss:Type="Number">120.6400</Data>
+        </Cell>
+        <Cell ss:Index="9" ss:Formula="=DDESXT|PR!'ETFPAR;INFL;MAX_PRICE'">
+          <Data ss:Type="Number">120.6400</Data>
+        </Cell>
+        <Cell ss:Index="10" ss:Formula="=DDESXT|PR!'ETFPAR;INFL;TIME_LAST'" ss:StyleID="Date_HH:mm:ss">
+          <Data ss:Type="DateTime">1899-12-31T09:04:26.314</Data>
+        </Cell>
+        <Cell ss:Index="11" ss:Formula="=DDESXT|PR!'ETFPAR;INFL;CURRENCY'">
+          <Data ss:Type="String">EUR</Data>
+        </Cell>
+        <Cell ss:Index="12" ss:Formula="=DDESXT|PR!'ETFPAR;INFL;COUNTERVALUE'">
+          <Data ss:Type="Number">12,064.00</Data>
+        </Cell>
+        <Cell ss:Index="13" ss:Formula="=DDESXT|PR!'ETFPAR;INFL;MARKET_DESCRIPTION'">
+          <Data ss:Type="String">Euronext ETF Europe - Parigi</Data>
+        </Cell>
+        <Cell ss:Index="14" ss:Formula="=DDESXT|PR!'ETFPAR;INFL;MARKET_SYMBOL'">
+          <Data ss:Type="String">1\12420\1241180527</Data>
+        </Cell>
+        <Cell ss:Index="15" ss:Formula="=DDESXT|PR!'ETFPAR;INFL;ISIN_CODE'">
+          <Data ss:Type="String">LU1390062245</Data>
+        </Cell>
+      </Row>
+      <Row>
+        <Cell ss:Index="1" ss:Formula="=DDESXT|PR!'MOT;IT0005707689;DESCRIPTION'">
+          <Data ss:Type="String">Cct-eu Fr Eur6m+0.8% Apr36 Eur</Data>
+        </Cell>
+        <Cell ss:Index="2" ss:Formula="=DDESXT|PR!'MOT;IT0005707689;LAST'">
+          <Data ss:Type="Number">99.8000</Data>
+        </Cell>
+        <Cell ss:Index="3" ss:Formula="=DDESXT|PR!'MOT;IT0005707689;VARIATION'">
+          <Data ss:Type="Number">0.05</Data>
+        </Cell>
+        <Cell ss:Index="4" ss:Formula="=DDESXT|PR!'MOT;IT0005707689;BID_QTY_1'">
+          <Data ss:Type="Number">203,000</Data>
+        </Cell>
+        <Cell ss:Index="5" ss:Formula="=DDESXT|PR!'MOT;IT0005707689;BID_PRICE_1'">
+          <Data ss:Type="Number">99.7600</Data>
+        </Cell>
+        <Cell ss:Index="6" ss:Formula="=DDESXT|PR!'MOT;IT0005707689;ASK_PRICE_1'">
+          <Data ss:Type="Number">99.8000</Data>
+        </Cell>
+        <Cell ss:Index="7" ss:Formula="=DDESXT|PR!'MOT;IT0005707689;ASK_QTY_1'">
+          <Data ss:Type="Number">2,500,000</Data>
+        </Cell>
+        <Cell ss:Index="8" ss:Formula="=DDESXT|PR!'MOT;IT0005707689;MIN_PRICE'">
+          <Data ss:Type="Number">99.7800</Data>
+        </Cell>
+        <Cell ss:Index="9" ss:Formula="=DDESXT|PR!'MOT;IT0005707689;MAX_PRICE'">
+          <Data ss:Type="Number">100.0400</Data>
+        </Cell>
+        <Cell ss:Index="10" ss:Formula="=DDESXT|PR!'MOT;IT0005707689;TIME_LAST'" ss:StyleID="Date_HH:mm:ss">
+          <Data ss:Type="DateTime">1899-12-31T14:34:41.347</Data>
+        </Cell>
+        <Cell ss:Index="11" ss:Formula="=DDESXT|PR!'MOT;IT0005707689;CURRENCY'">
+          <Data ss:Type="String">EUR</Data>
+        </Cell>
+        <Cell ss:Index="12" ss:Formula="=DDESXT|PR!'MOT;IT0005707689;COUNTERVALUE'">
+          <Data ss:Type="Number">1,522,368.70</Data>
+        </Cell>
+        <Cell ss:Index="13" ss:Formula="=DDESXT|PR!'MOT;IT0005707689;MARKET_DESCRIPTION'">
+          <Data ss:Type="String">MOT</Data>
+        </Cell>
+        <Cell ss:Index="14" ss:Formula="=DDESXT|PR!'MOT;IT0005707689;MARKET_SYMBOL'">
+          <Data ss:Type="String">40\12430\1244728908</Data>
+        </Cell>
+        <Cell ss:Index="15" ss:Formula="=DDESXT|PR!'MOT;IT0005707689;ISIN_CODE'">
+          <Data ss:Type="String">IT0005707689</Data>
+        </Cell>
+      </Row>
+      <Row>
+        <Cell ss:Index="1" ss:Formula="=DDESXT|PR!'ETFPAR;INRE;DESCRIPTION'">
+          <Data ss:Type="String">Ishares Global Clean Energy Transition Ucits Etf  Usd (acc)</Data>
+        </Cell>
+        <Cell ss:Index="2" ss:Formula="=DDESXT|PR!'ETFPAR;INRE;LAST'">
+          <Data ss:Type="Number">25.6067</Data>
+        </Cell>
+        <Cell ss:Index="3" ss:Formula="=DDESXT|PR!'ETFPAR;INRE;VARIATION'">
+          <Data ss:Type="Number">0.73</Data>
+        </Cell>
+        <Cell ss:Index="4" ss:Formula="=DDESXT|PR!'ETFPAR;INRE;BID_QTY_1'">
+          <Data ss:Type="Number">79</Data>
+        </Cell>
+        <Cell ss:Index="5" ss:Formula="=DDESXT|PR!'ETFPAR;INRE;BID_PRICE_1'">
+          <Data ss:Type="Number">25.5277</Data>
+        </Cell>
+        <Cell ss:Index="6" ss:Formula="=DDESXT|PR!'ETFPAR;INRE;ASK_PRICE_1'">
+          <Data ss:Type="Number">25.5742</Data>
+        </Cell>
+        <Cell ss:Index="7" ss:Formula="=DDESXT|PR!'ETFPAR;INRE;ASK_QTY_1'">
+          <Data ss:Type="Number">79</Data>
+        </Cell>
+        <Cell ss:Index="8" ss:Formula="=DDESXT|PR!'ETFPAR;INRE;MIN_PRICE'">
+          <Data ss:Type="Number">25.4975</Data>
+        </Cell>
+        <Cell ss:Index="9" ss:Formula="=DDESXT|PR!'ETFPAR;INRE;MAX_PRICE'">
+          <Data ss:Type="Number">25.8133</Data>
+        </Cell>
+        <Cell ss:Index="10" ss:Formula="=DDESXT|PR!'ETFPAR;INRE;TIME_LAST'" ss:StyleID="Date_HH:mm:ss">
+          <Data ss:Type="DateTime">1899-12-31T14:52:32.818</Data>
+        </Cell>
+        <Cell ss:Index="11" ss:Formula="=DDESXT|PR!'ETFPAR;INRE;CURRENCY'">
+          <Data ss:Type="String">EUR</Data>
+        </Cell>
+        <Cell ss:Index="12" ss:Formula="=DDESXT|PR!'ETFPAR;INRE;COUNTERVALUE'">
+          <Data ss:Type="Number">109,740.20</Data>
+        </Cell>
+        <Cell ss:Index="13" ss:Formula="=DDESXT|PR!'ETFPAR;INRE;MARKET_DESCRIPTION'">
+          <Data ss:Type="String">Euronext ETF Europe - Parigi</Data>
+        </Cell>
+        <Cell ss:Index="14" ss:Formula="=DDESXT|PR!'ETFPAR;INRE;MARKET_SYMBOL'">
+          <Data ss:Type="String">1\12420\1242844883</Data>
+        </Cell>
+        <Cell ss:Index="15" ss:Formula="=DDESXT|PR!'ETFPAR;INRE;ISIN_CODE'">
+          <Data ss:Type="String">IE000U58J0M1</Data>
+        </Cell>
+      </Row>
+      <Row>
+        <Cell ss:Index="1" ss:Formula="=DDESXT|PR!'XETRA;Q8Y0;DESCRIPTION'">
+          <Data ss:Type="String">Ishsii-gl.cl.en.tr. Dla</Data>
+        </Cell>
+        <Cell ss:Index="2" ss:Formula="=DDESXT|PR!'XETRA;Q8Y0;LAST'">
+          <Data ss:Type="Number">25.7350</Data>
+        </Cell>
+        <Cell ss:Index="3" ss:Formula="=DDESXT|PR!'XETRA;Q8Y0;VARIATION'">
+          <Data ss:Type="Number">1.28</Data>
+        </Cell>
+        <Cell ss:Index="4" ss:Formula="=DDESXT|PR!'XETRA;Q8Y0;BID_QTY_1'">
+          <Data ss:Type="Number">1,147</Data>
+        </Cell>
+        <Cell ss:Index="5" ss:Formula="=DDESXT|PR!'XETRA;Q8Y0;BID_PRICE_1'">
+          <Data ss:Type="Number">25.6900</Data>
+        </Cell>
+        <Cell ss:Index="6" ss:Formula="=DDESXT|PR!'XETRA;Q8Y0;ASK_PRICE_1'">
+          <Data ss:Type="Number">25.7200</Data>
+        </Cell>
+        <Cell ss:Index="7" ss:Formula="=DDESXT|PR!'XETRA;Q8Y0;ASK_QTY_1'">
+          <Data ss:Type="Number">900</Data>
+        </Cell>
+        <Cell ss:Index="8" ss:Formula="=DDESXT|PR!'XETRA;Q8Y0;MIN_PRICE'">
+          <Data ss:Type="Number">25.5000</Data>
+        </Cell>
+        <Cell ss:Index="9" ss:Formula="=DDESXT|PR!'XETRA;Q8Y0;MAX_PRICE'">
+          <Data ss:Type="Number">25.8100</Data>
+        </Cell>
+        <Cell ss:Index="10" ss:Formula="=DDESXT|PR!'XETRA;Q8Y0;TIME_LAST'" ss:StyleID="Date_HH:mm:ss">
+          <Data ss:Type="DateTime">1899-12-31T12:49:02.705</Data>
+        </Cell>
+        <Cell ss:Index="11" ss:Formula="=DDESXT|PR!'XETRA;Q8Y0;CURRENCY'">
+          <Data ss:Type="String">EUR</Data>
+        </Cell>
+        <Cell ss:Index="12" ss:Formula="=DDESXT|PR!'XETRA;Q8Y0;COUNTERVALUE'">
+          <Data ss:Type="Number">317,434.00</Data>
+        </Cell>
+        <Cell ss:Index="13" ss:Formula="=DDESXT|PR!'XETRA;Q8Y0;MARKET_DESCRIPTION'">
+          <Data ss:Type="String">XETRA</Data>
+        </Cell>
+        <Cell ss:Index="14" ss:Formula="=DDESXT|PR!'XETRA;Q8Y0;MARKET_SYMBOL'">
+          <Data ss:Type="String">E:Q8Y0</Data>
+        </Cell>
+        <Cell ss:Index="15" ss:Formula="=DDESXT|PR!'XETRA;Q8Y0;ISIN_CODE'">
+          <Data ss:Type="String">IE000U58J0M1</Data>
+        </Cell>
+      </Row>
+      <Row>
+        <Cell ss:Index="1" ss:Formula="=DDESXT|PR!'MTA;SPXS;DESCRIPTION'">
+          <Data ss:Type="String">Invesco S&amp;p 500 Ucits Etf</Data>
+        </Cell>
+        <Cell ss:Index="2" ss:Formula="=DDESXT|PR!'MTA;SPXS;LAST'">
+          <Data ss:Type="Number">12.6920</Data>
+        </Cell>
+        <Cell ss:Index="3" ss:Formula="=DDESXT|PR!'MTA;SPXS;VARIATION'">
+          <Data ss:Type="Number">-0.13</Data>
+        </Cell>
+        <Cell ss:Index="4" ss:Formula="=DDESXT|PR!'MTA;SPXS;BID_QTY_1'">
+          <Data ss:Type="Number">11,698</Data>
+        </Cell>
+        <Cell ss:Index="5" ss:Formula="=DDESXT|PR!'MTA;SPXS;BID_PRICE_1'">
+          <Data ss:Type="Number">12.6900</Data>
+        </Cell>
+        <Cell ss:Index="6" ss:Formula="=DDESXT|PR!'MTA;SPXS;ASK_PRICE_1'">
+          <Data ss:Type="Number">12.6960</Data>
+        </Cell>
+        <Cell ss:Index="7" ss:Formula="=DDESXT|PR!'MTA;SPXS;ASK_QTY_1'">
+          <Data ss:Type="Number">7,196</Data>
+        </Cell>
+        <Cell ss:Index="8" ss:Formula="=DDESXT|PR!'MTA;SPXS;MIN_PRICE'">
+          <Data ss:Type="Number">12.6820</Data>
+        </Cell>
+        <Cell ss:Index="9" ss:Formula="=DDESXT|PR!'MTA;SPXS;MAX_PRICE'">
+          <Data ss:Type="Number">12.7440</Data>
+        </Cell>
+        <Cell ss:Index="10" ss:Formula="=DDESXT|PR!'MTA;SPXS;TIME_LAST'" ss:StyleID="Date_HH:mm:ss">
+          <Data ss:Type="DateTime">1899-12-31T14:43:14.771</Data>
+        </Cell>
+        <Cell ss:Index="11" ss:Formula="=DDESXT|PR!'MTA;SPXS;CURRENCY'">
+          <Data ss:Type="String">EUR</Data>
+        </Cell>
+        <Cell ss:Index="12" ss:Formula="=DDESXT|PR!'MTA;SPXS;COUNTERVALUE'">
+          <Data ss:Type="Number">609,448.29</Data>
+        </Cell>
+        <Cell ss:Index="13" ss:Formula="=DDESXT|PR!'MTA;SPXS;MARKET_DESCRIPTION'">
+          <Data ss:Type="String">Euronext Milan</Data>
+        </Cell>
+        <Cell ss:Index="14" ss:Formula="=DDESXT|PR!'MTA;SPXS;MARKET_SYMBOL'">
+          <Data ss:Type="String">1\12420\1243340895</Data>
+        </Cell>
+        <Cell ss:Index="15" ss:Formula="=DDESXT|PR!'MTA;SPXS;ISIN_CODE'">
+          <Data ss:Type="String">IE00B3YCGJ38</Data>
+        </Cell>
+      </Row>
+      <Row>
+        <Cell ss:Index="1" ss:Formula="=DDESXT|PR!'MTA;GRID;DESCRIPTION'">
+          <Data ss:Type="String">First Trust Clean Smart Infras Ucits Etf</Data>
+        </Cell>
+        <Cell ss:Index="2" ss:Formula="=DDESXT|PR!'MTA;GRID;LAST'">
+          <Data ss:Type="Number">55.2900</Data>
+        </Cell>
+        <Cell ss:Index="3" ss:Formula="=DDESXT|PR!'MTA;GRID;VARIATION'">
+          <Data ss:Type="Number">0.51</Data>
+        </Cell>
+        <Cell ss:Index="4" ss:Formula="=DDESXT|PR!'MTA;GRID;BID_QTY_1'">
+          <Data ss:Type="Number">936</Data>
+        </Cell>
+        <Cell ss:Index="5" ss:Formula="=DDESXT|PR!'MTA;GRID;BID_PRICE_1'">
+          <Data ss:Type="Number">55.3500</Data>
+        </Cell>
+        <Cell ss:Index="6" ss:Formula="=DDESXT|PR!'MTA;GRID;ASK_PRICE_1'">
+          <Data ss:Type="Number">55.4700</Data>
+        </Cell>
+        <Cell ss:Index="7" ss:Formula="=DDESXT|PR!'MTA;GRID;ASK_QTY_1'">
+          <Data ss:Type="Number">1,476</Data>
+        </Cell>
+        <Cell ss:Index="8" ss:Formula="=DDESXT|PR!'MTA;GRID;MIN_PRICE'">
+          <Data ss:Type="Number">55.0200</Data>
+        </Cell>
+        <Cell ss:Index="9" ss:Formula="=DDESXT|PR!'MTA;GRID;MAX_PRICE'">
+          <Data ss:Type="Number">55.6100</Data>
+        </Cell>
+        <Cell ss:Index="10" ss:Formula="=DDESXT|PR!'MTA;GRID;TIME_LAST'" ss:StyleID="Date_HH:mm:ss">
+          <Data ss:Type="DateTime">1899-12-31T14:43:49.221</Data>
+        </Cell>
+        <Cell ss:Index="11" ss:Formula="=DDESXT|PR!'MTA;GRID;CURRENCY'">
+          <Data ss:Type="String">EUR</Data>
+        </Cell>
+        <Cell ss:Index="12" ss:Formula="=DDESXT|PR!'MTA;GRID;COUNTERVALUE'">
+          <Data ss:Type="Number">402,781.79</Data>
+        </Cell>
+        <Cell ss:Index="13" ss:Formula="=DDESXT|PR!'MTA;GRID;MARKET_DESCRIPTION'">
+          <Data ss:Type="String">Euronext Milan</Data>
+        </Cell>
+        <Cell ss:Index="14" ss:Formula="=DDESXT|PR!'MTA;GRID;MARKET_SYMBOL'">
+          <Data ss:Type="String">1\12420\1243340537</Data>
+        </Cell>
+        <Cell ss:Index="15" ss:Formula="=DDESXT|PR!'MTA;GRID;ISIN_CODE'">
+          <Data ss:Type="String">IE000J80JTL1</Data>
+        </Cell>
+      </Row>
+    </Table>
+  </Worksheet>
+</Workbook>
