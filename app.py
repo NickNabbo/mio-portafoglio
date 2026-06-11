@@ -80,3 +80,6 @@ else:
 if st.button("Ricarica Dati"):
     st.cache_data.clear()
     st.rerun()
+if st.button("Ricarica Dati"):
+    st.cache_data.clear()
+    st.rerun()
